@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Mi primer Bebras — Manual para concursantes de primera vez</title>
+<meta name="author" content="BebrasCuba · Universidad Central «Marta Abreu» de Las Villas">
+<meta name="description" content="Manual de estudio y preparación para estudiantes que participan por primera vez en el Desafío BebrasCuba 2026, Edición 5.">
+<meta name="keywords" content="Bebras, BebrasCuba 2026, pensamiento computacional, ViLLE, concurso, estudiantes">
+<style>
+  @page {
+    size: A4;
+    margin: 20mm 17mm 18mm 17mm;
+    @top-left {
+      content: "BebrasCuba 2026 · Edición 5";
+      font-family: "Lato", sans-serif;
+      font-size: 8pt;
+      color: #7b8794;
+    }
+    @top-right {
+      content: "Manual para concursantes de primera vez";
+      font-family: "Lato", sans-serif;
+      font-size: 8pt;
+      color: #7b8794;
+    }
+    @bottom-center {
+      content: counter(page);
+      font-family: "Lato", sans-serif;
+      font-size: 9pt;
+      font-weight: 700;
+      color: #1e5aa8;
+    }
+  }
+  @page cover {
+    margin: 0;
+    @top-left { content: none; }
+    @top-right { content: none; }
+    @bottom-center { content: none; }
+  }
+  @page toc {
+    @top-left { content: none; }
+    @top-right { content: none; }
+  }
+
+  * { box-sizing: border-box; }
+  html { font-size: 10.5pt; }
+  body {
+    margin: 0;
+    font-family: "Lato", "DejaVu Sans", sans-serif;
+    color: #24313d;
+    line-height: 1.45;
+  }
+  p { margin: 0 0 6pt 0; orphans: 3; widows: 3; }
+  strong { color: #16283a; }
+  a { color: #1e5aa8; text-decoration: none; }
+  ul, ol { margin: 4pt 0 8pt 0; padding-left: 16pt; }
+  li { margin-bottom: 3pt; }
+
+  /* ---------- Cover ---------- */
+  .cover {
+    page: cover;
+    position: relative;
+    width: 210mm;
+    height: 297mm;
+    background: #fff8ec;
+    overflow: hidden;
+    break-after: page;
+  }
+  .cover .band {
+    position: absolute;
+    top: 0; left: 0;
+    width: 210mm; height: 13mm;
+    background: #1e5aa8;
+  }
+  .cover .band-orange {
+    position: absolute;
+    top: 13mm; left: 0;
+    width: 210mm; height: 3mm;
+    background: #e8491d;
+  }
+  .cover .kicker {
+    position: absolute;
+    top: 28mm; left: 20mm;
+    font-size: 11pt;
+    letter-spacing: 2.2pt;
+    font-weight: 700;
+    color: #1e5aa8;
+  }
+  .cover h1 {
+    position: absolute;
+    top: 42mm; left: 20mm;
+    width: 130mm;
+    margin: 0;
+    font-size: 50pt;
+    line-height: 0.95;
+    color: #1e5aa8;
+    letter-spacing: -1pt;
+  }
+  .cover h1 .orange { color: #e8491d; }
+  .cover .sub {
+    position: absolute;
+    top: 106mm; left: 20mm;
+    width: 104mm;
+    font-size: 14.5pt;
+    line-height: 1.3;
+    color: #33475b;
+  }
+  .cover .sub strong { color: #1e5aa8; }
+  .cover .mascot {
+    position: absolute;
+    right: 4mm; bottom: 30mm;
+    width: 88mm;
+  }
+  .cover .edition {
+    position: absolute;
+    top: 28mm; right: 20mm;
+    width: 26mm; height: 26mm;
+    border-radius: 50%;
+    background: #f6c445;
+    color: #1e5aa8;
+    text-align: center;
+    padding-top: 3.5mm;
+    font-weight: 900;
+    font-size: 9pt;
+    line-height: 1.05;
+  }
+  .cover .edition span {
+    display: block;
+    font-size: 20pt;
+  }
+  .cover .bottom {
+    position: absolute;
+    bottom: 14mm; left: 20mm; right: 20mm;
+    border-top: 2.5pt solid #e8491d;
+    padding-top: 5mm;
+    font-size: 9.5pt;
+    color: #33475b;
+  }
+  .cover .bottom .big {
+    font-size: 11.5pt;
+    font-weight: 700;
+    color: #1e5aa8;
+    margin-bottom: 2mm;
+  }
+  .cover .bottom .right {
+    position: absolute;
+    right: 0; bottom: 0;
+    text-align: right;
+    font-size: 8.5pt;
+    color: #6b7a89;
+  }
+
+  /* ---------- TOC ---------- */
+  .toc-page {
+    page: toc;
+    break-after: page;
+  }
+  .toc-page h2 {
+    font-size: 24pt;
+    color: #1e5aa8;
+    margin: 0 0 4mm 0;
+  }
+  .toc-intro {
+    background: #eef5fc;
+    border-left: 5pt solid #1e5aa8;
+    padding: 5mm 6mm;
+    margin-bottom: 7mm;
+    font-size: 10.5pt;
+  }
+  .toc {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .toc li {
+    border-bottom: 0.6pt dotted #b9c7d5;
+    padding: 1.8mm 0;
+    font-size: 10.2pt;
+  }
+  .toc a {
+    color: #24313d;
+    display: block;
+  }
+  .toc a::after {
+    content: target-counter(attr(href), page);
+    float: right;
+    color: #1e5aa8;
+    font-weight: 700;
+  }
+  .toc .num {
+    display: inline-block;
+    width: 8mm;
+    color: #e8491d;
+    font-weight: 900;
+  }
+  .toc .part {
+    margin-top: 4mm;
+    padding-top: 3mm;
+    border-top: 1.5pt solid #1e5aa8;
+    border-bottom: none;
+    font-size: 8.5pt;
+    letter-spacing: 1.5pt;
+    color: #1e5aa8;
+    font-weight: 700;
+  }
+
+  /* ---------- Chapters ---------- */
+  .chapter { break-before: page; }
+  .chapter-head {
+    display: table;
+    width: 100%;
+    margin-bottom: 5mm;
+  }
+  .chapter-head .n {
+    display: table-cell;
+    width: 17mm;
+    height: 17mm;
+    background: #1e5aa8;
+    color: #ffffff;
+    border-radius: 50%;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 17pt;
+    font-weight: 900;
+  }
+  .chapter-head .t {
+    display: table-cell;
+    vertical-align: middle;
+    padding-left: 5mm;
+  }
+  .chapter-head .kicker {
+    margin: 0 0 1mm 0;
+    font-size: 8pt;
+    letter-spacing: 1.8pt;
+    font-weight: 700;
+    color: #e8491d;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font-size: 25pt;
+    line-height: 1.05;
+    color: #1e5aa8;
+  }
+  h2 {
+    margin: 7mm 0 3mm 0;
+    font-size: 14.5pt;
+    color: #1e5aa8;
+    border-bottom: 1.2pt solid #d7e2ee;
+    padding-bottom: 1.5mm;
+    break-after: avoid;
+  }
+  h3 {
+    margin: 5mm 0 2mm 0;
+    font-size: 11.5pt;
+    color: #c94a1c;
+    break-after: avoid;
+  }
+  .lead {
+    font-size: 12pt;
+    line-height: 1.45;
+    color: #33475b;
+  }
+  .small { font-size: 9pt; color: #5d6d7c; }
+  .center { text-align: center; }
+
+  /* ---------- Boxes ---------- */
+  .box {
+    border-radius: 2.5mm;
+    padding: 4mm 5mm;
+    margin: 4mm 0 5mm 0;
+    break-inside: avoid;
+    font-size: 10pt;
+  }
+  .box p:last-child { margin-bottom: 0; }
+  .box .bt {
+    margin: 0 0 1.5mm 0;
+    font-size: 9pt;
+    font-weight: 900;
+    letter-spacing: 1pt;
+    text-transform: uppercase;
+  }
+  .tip { background: #eaf4ff; border-left: 5pt solid #1e5aa8; }
+  .tip .bt { color: #1e5aa8; }
+  .warn { background: #fff1ec; border-left: 5pt solid #e8491d; }
+  .warn .bt { color: #c53d14; }
+  .key { background: #fff8e6; border-left: 5pt solid #f6c445; }
+  .key .bt { color: #9a6b00; }
+  .ok { background: #eaf7f0; border-left: 5pt solid #2a9d8f; }
+  .ok .bt { color: #1f7a6e; }
+  .rule {
+    background: #1e5aa8;
+    color: #ffffff;
+    border-radius: 3mm;
+    padding: 5mm 6mm;
+    margin: 5mm 0;
+    break-inside: avoid;
+  }
+  .rule .bt { color: #f6c445; }
+  .rule p { color: #ffffff; }
+  .rule strong { color: #ffffff; }
+
+  /* ---------- Tables ---------- */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 3mm 0 5mm 0;
+    font-size: 9.3pt;
+    break-inside: auto;
+  }
+  tr { break-inside: avoid; }
+  th {
+    background: #1e5aa8;
+    color: #ffffff;
+    text-align: left;
+    padding: 2.4mm 2.6mm;
+    font-size: 8.8pt;
+    font-weight: 700;
+  }
+  td {
+    padding: 2.2mm 2.6mm;
+    border-bottom: 0.6pt solid #d7e2ee;
+    vertical-align: top;
+  }
+  tr:nth-child(even) td { background: #f6f9fc; }
+  td.c, th.c { text-align: center; }
+  .table-note { font-size: 8.3pt; color: #5d6d7c; margin-top: -3mm; }
+
+  /* ---------- Figures ---------- */
+  figure {
+    margin: 4mm 0 5mm 0;
+    break-inside: avoid;
+    text-align: center;
+  }
+  figure img {
+    max-width: 100%;
+    border: 0.7pt solid #c9d6e2;
+    border-radius: 1.5mm;
+  }
+  figcaption {
+    margin-top: 2mm;
+    font-size: 8.4pt;
+    line-height: 1.35;
+    color: #5d6d7c;
+    text-align: left;
+  }
+  figcaption b { color: #1e5aa8; }
+  .shot-wide { width: 100%; }
+  .shot-medium { width: 78%; }
+  .shot-route { width: 62%; }
+  .shot-seats { width: 72%; }
+  .shot-small { width: 56mm; }
+  .legend {
+    margin: -2mm 0 5mm 0;
+    font-size: 8.8pt;
+    color: #33475b;
+  }
+  .legend table { margin: 0; font-size: 8.8pt; }
+  .legend td { padding: 1.2mm 2mm; border: none; background: transparent !important; }
+  .legend .num {
+    display: inline-block;
+    width: 4.6mm; height: 4.6mm;
+    border-radius: 50%;
+    background: #e8491d;
+    color: #ffffff;
+    text-align: center;
+    font-weight: 900;
+    font-size: 8pt;
+    line-height: 4.6mm;
+  }
+
+  /* ---------- Step cards ---------- */
+  .steps { margin: 3mm 0 5mm 0; }
+  .step {
+    display: table;
+    width: 100%;
+    margin-bottom: 3mm;
+    break-inside: avoid;
+  }
+  .step .sn {
+    display: table-cell;
+    width: 11mm;
+    vertical-align: top;
+  }
+  .step .sn span {
+    display: block;
+    width: 8mm; height: 8mm;
+    border-radius: 50%;
+    background: #e8491d;
+    color: #ffffff;
+    text-align: center;
+    font-weight: 900;
+    font-size: 11pt;
+    line-height: 8mm;
+  }
+  .step .sc {
+    display: table-cell;
+    vertical-align: top;
+    padding-left: 2mm;
+  }
+  .step .sc b { color: #1e5aa8; font-size: 11pt; }
+  .step .sc p { margin: 0.5mm 0 0 0; }
+
+  /* ---------- Tips ---------- */
+  .tip-grid { margin: 3mm 0; }
+  .tip-item {
+    border-left: 4pt solid #e8491d;
+    background: #fffaf5;
+    padding: 3mm 4mm;
+    margin-bottom: 2.5mm;
+    break-inside: avoid;
+  }
+  .tip-item .tn {
+    display: inline-block;
+    width: 6.5mm; height: 6.5mm;
+    border-radius: 50%;
+    background: #1e5aa8;
+    color: #fff;
+    text-align: center;
+    font-weight: 900;
+    font-size: 8.5pt;
+    line-height: 6.5mm;
+    margin-right: 2mm;
+  }
+  .tip-item b { color: #1e5aa8; }
+  .tip-item p { margin: 1mm 0 0 8.5mm; font-size: 9.8pt; }
+
+  /* ---------- Two columns via table ---------- */
+  .cols { display: table; width: 100%; border-spacing: 4mm 0; margin: 0 -4mm; }
+  .col { display: table-cell; width: 50%; vertical-align: top; }
+
+  /* ---------- Checklist ---------- */
+  .checklist { list-style: none; padding-left: 0; margin: 3mm 0; }
+  .checklist li {
+    position: relative;
+    padding-left: 8mm;
+    margin-bottom: 2.6mm;
+    font-size: 10pt;
+  }
+  .checklist li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 0.4mm;
+    width: 4.5mm; height: 4.5mm;
+    border: 1.2pt solid #1e5aa8;
+    border-radius: 1mm;
+    background: #ffffff;
+  }
+
+  /* ---------- Data card ---------- */
+  .datacard {
+    border: 1.5pt solid #1e5aa8;
+    border-radius: 3mm;
+    padding: 5mm 6mm;
+    margin: 4mm 0;
+    background: #f7fbff;
+    break-inside: avoid;
+  }
+  .datacard .line {
+    border-bottom: 0.8pt solid #9fb3c8;
+    height: 8mm;
+    margin-bottom: 2mm;
+  }
+  .datacard label { font-size: 8.5pt; color: #1e5aa8; font-weight: 700; }
+
+  /* ---------- Answers ---------- */
+  .answer {
+    background: #eaf7f0;
+    border-left: 4pt solid #2a9d8f;
+    padding: 3mm 4mm;
+    margin-bottom: 3mm;
+    break-inside: avoid;
+  }
+  .answer b { color: #1f7a6e; }
+
+  /* ---------- Misc ---------- */
+  .page-break { break-before: page; }
+  .avoid { break-inside: avoid; }
+  .no-margin { margin: 0; }
+  .mt { margin-top: 4mm; }
+  .mb { margin-bottom: 4mm; }
+  .tag {
+    display: inline-block;
+    background: #eef5fc;
+    color: #1e5aa8;
+    border: 0.7pt solid #b9cfe6;
+    border-radius: 8mm;
+    padding: 0.6mm 2.5mm;
+    font-size: 8pt;
+    font-weight: 700;
+    margin-right: 1.5mm;
+  }
+  .footer-note {
+    margin-top: 8mm;
+    padding-top: 3mm;
+    border-top: 1pt solid #d7e2ee;
+    font-size: 8.5pt;
+    color: #6b7a89;
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= COVER ================= -->
+<section class="cover">
+  <div class="band"></div>
+  <div class="band-orange"></div>
+  <div class="kicker">BEBRASCUBA 2026 · EDICIÓN 5</div>
+  <div class="edition">EDICIÓN<span>5</span></div>
+  <h1>Mi primer<br><span class="orange">Bebras</span></h1>
+  <p class="sub">Manual de estudio y preparación para <strong>concursantes que participan por primera vez</strong>.</p>
+  <img class="mascot" src="assets/mascota.png" alt="Castor de Bebras">
+  <div class="bottom">
+    <div class="big">Desafío de pensamiento computacional · Plataforma ViLLE</div>
+    <div>Organiza: Universidad Central «Marta Abreu» de Las Villas</div>
+    <div class="right">Material de apoyo para estudiantes<br>Diciembre de 2026</div>
+  </div>
+</section>
+
+<!-- ================= TOC ================= -->
+<section class="toc-page">
+  <h2>Contenido</h2>
+  <div class="toc-intro">
+    <strong>Si es tu primera vez, este manual es para ti.</strong> No es un examen de memoria ni hace falta saber programar. Aquí encontrarás qué es Bebras, cómo funciona la plataforma, cómo pensar las tareas y un grupo de consejos para el día del concurso. Léelo con calma, prueba los ejercicios y llega tranquilo. <strong>Al final están las respuestas</strong> de los retos y del mini-simulacro.
+  </div>
+  <ul class="toc">
+    <li class="part">PARTE 1 · CONOCE EL DESAFÍO</li>
+    <li><a href="#s1"><span class="num">1</span> ¿Qué es Bebras y qué se evalúa?</a></li>
+    <li><a href="#s2"><span class="num">2</span> Tu categoría y el formato del desafío</a></li>
+    <li class="part">PARTE 2 · PREPÁRATE</li>
+    <li><a href="#s3"><span class="num">3</span> Antes de empezar: equipo y acceso</a></li>
+    <li><a href="#s4"><span class="num">4</span> La plataforma ViLLE, paso a paso</a></li>
+    <li><a href="#s5"><span class="num">5</span> Cómo se resuelve una tarea Bebras</a></li>
+    <li><a href="#s6"><span class="num">6</span> Estrategias de pensamiento</a></li>
+    <li><a href="#s7"><span class="num">7</span> Practica: tres retos guiados</a></li>
+    <li class="part">PARTE 3 · EL DÍA DEL CONCURSO</li>
+    <li><a href="#s8"><span class="num">8</span> Consejos para la ejecución</a></li>
+    <li><a href="#s9"><span class="num">9</span> Plan de 7 días y mini-simulacro</a></li>
+    <li><a href="#s10"><span class="num">10</span> Checklist final, preguntas frecuentes y glosario</a></li>
+    <li class="part">ANEXOS</li>
+    <li><a href="#s11"><span class="num">11</span> Respuestas y explicaciones</a></li>
+    <li><a href="#s12"><span class="num">12</span> Fuentes, créditos y contacto</a></li>
+  </ul>
+</section>
+
+<!-- ================= 1 ================= -->
+<section class="chapter" id="s1">
+  <div class="chapter-head">
+    <div class="n">1</div>
+    <div class="t">
+      <p class="kicker">Parte 1 · Conoce el desafío</p>
+      <h1>¿Qué es Bebras y qué se evalúa?</h1>
+    </div>
+  </div>
+
+  <p class="lead">Bebras es un desafío internacional de <strong>pensamiento computacional</strong>. Nació en Lituania en 2004 y hoy reúne a estudiantes de más de 80 países. En Cuba se celebra desde 2022 y en 2026 llega a su quinta edición.</p>
+
+  <p>No es un examen de memoria. Tampoco es una prueba de programación. Las tareas te cuentan una historia breve, te dan datos o imágenes y te hacen una pregunta. Para resolverlas hay que <strong>leer, razonar, probar y comprobar</strong>.</p>
+
+  <h2>¿Qué es el pensamiento computacional?</h2>
+  <p>Es la capacidad de resolver problemas de forma ordenada. Se apoya en cuatro ideas sencillas:</p>
+  <table>
+    <tr><th style="width:28%">Idea</th><th>Qué significa en la práctica</th></tr>
+    <tr><td><strong>Descomponer</strong></td><td>Dividir un problema grande en partes más pequeñas y manejables.</td></tr>
+    <tr><td><strong>Encontrar patrones</strong></td><td>Descubrir qué se repite, qué cambia y qué regla sigue la información.</td></tr>
+    <tr><td><strong>Abstraer</strong></td><td>Quedarte con lo importante e ignorar los detalles que no afectan la respuesta.</td></tr>
+    <tr><td><strong>Diseñar pasos</strong></td><td>Construir una secuencia de acciones (un algoritmo) y comprobar que funciona.</td></tr>
+  </table>
+
+  <div class="box ok">
+    <p class="bt">No necesitas saber programar</p>
+    <p>En Bebras no escribes código. No hay que recordar fórmulas ni usar un lenguaje de programación. Solo necesitas <strong>lógica, lectura atenta y ganas de resolver retos</strong>. Si sabes jugar, comparar, ordenar o dibujar, ya tienes las herramientas básicas.</p>
+  </div>
+
+  <h2>¿Cómo es una tarea Bebras?</h2>
+  <p>La mayoría de las tareas tiene tres partes:</p>
+  <table>
+    <tr><th style="width:33%">1. Una situación</th><th style="width:33%">2. Datos o reglas</th><th>3. Una pregunta</th></tr>
+    <tr>
+      <td>Una historia corta con castores, robots, animales, objetos o situaciones cotidianas.</td>
+      <td>Imágenes, tablas, secuencias, mapas o instrucciones que debes interpretar.</td>
+      <td>Algo concreto que debes responder: elegir, ordenar, colorear, arrastrar o escribir.</td>
+    </tr>
+  </table>
+
+  <p>Algunas tareas se responden con un clic; otras piden arrastrar objetos, escribir una palabra, ordenar pasos o colorear una imagen. <strong>Lee siempre las instrucciones de la tarea</strong>: no todas se responden de la misma forma.</p>
+
+  <h2>¿Qué se evalúa?</h2>
+  <p>Se evalúa tu capacidad para <strong>entender un problema nuevo y encontrar una solución</strong>, no tu memoria. Las tareas están diseñadas para tu edad y no requieren conocimientos previos de informática. Lo que más ayuda es:</p>
+  <ul>
+    <li>Leer con calma y hasta el final.</li>
+    <li>Probar con ejemplos pequeños.</li>
+    <li>Dibujar o anotar para no perder información.</li>
+    <li>Comprobar la respuesta contra todas las reglas.</li>
+    <li>No rendirse ante la primera dificultad: cambiar de estrategia.</li>
+  </ul>
+
+  <div class="box key">
+    <p class="bt">Una idea para llevarte</p>
+    <p>Bebras no premia al que responde más rápido, sino al que <strong>piensa mejor con el tiempo que tiene</strong>. Trabaja ordenado, revisa y no dejes tareas en blanco.</p>
+  </div>
+</section>
+
+<!-- ================= 2 ================= -->
+<section class="chapter" id="s2">
+  <div class="chapter-head">
+    <div class="n">2</div>
+    <div class="t">
+      <p class="kicker">Parte 1 · Conoce el desafío</p>
+      <h1>Tu categoría y el formato del desafío</h1>
+    </div>
+  </div>
+
+  <p class="lead">Cada estudiante compite en la categoría que corresponde a su grado. Las tareas, la cantidad de preguntas y el tiempo cambian según la categoría.</p>
+
+  <h2>Las seis categorías</h2>
+  <table>
+    <tr><th style="width:22%">Categoría</th><th>Grados</th></tr>
+    <tr><td><strong>SuperPeque</strong></td><td>1.º y 2.º grados de primaria</td></tr>
+    <tr><td><strong>Peque</strong></td><td>3.º y 4.º grados de primaria</td></tr>
+    <tr><td><strong>Benjamín</strong></td><td>5.º y 6.º grados de primaria</td></tr>
+    <tr><td><strong>Cadete</strong></td><td>7.º y 8.º grados de secundaria básica</td></tr>
+    <tr><td><strong>Junior</strong></td><td>9.º grado y 10.º de preuniversitario, o 1.º año de ETP</td></tr>
+    <tr><td><strong>Senior</strong></td><td>11.º y 12.º de preuniversitario, o 2.º, 3.º y 4.º año de ETP</td></tr>
+  </table>
+
+  <h2>Tareas, puntos y tiempo</h2>
+  <table>
+    <tr>
+      <th>Categoría</th>
+      <th class="c">Tareas</th>
+      <th class="c">Fáciles</th>
+      <th class="c">Medias</th>
+      <th class="c">Difíciles</th>
+      <th class="c">Puntos</th>
+      <th class="c">Tiempo</th>
+    </tr>
+    <tr><td><strong>SuperPeque</strong></td><td class="c">8</td><td class="c">2 × 8</td><td class="c">3 × 12</td><td class="c">3 × 16</td><td class="c"><strong>100</strong></td><td class="c">40 min</td></tr>
+    <tr><td><strong>Peque</strong></td><td class="c">10</td><td class="c">4 × 7</td><td class="c">3 × 10</td><td class="c">3 × 14</td><td class="c"><strong>100</strong></td><td class="c">40 min</td></tr>
+    <tr><td><strong>Benjamín</strong></td><td class="c">10</td><td class="c">3 × 7</td><td class="c">3 × 11</td><td class="c">4 × 14</td><td class="c"><strong>110</strong></td><td class="c">40 min</td></tr>
+    <tr><td><strong>Cadete</strong></td><td class="c">12</td><td class="c">4 × 6</td><td class="c">4 × 10</td><td class="c">4 × 14</td><td class="c"><strong>120</strong></td><td class="c">45 min</td></tr>
+    <tr><td><strong>Junior</strong></td><td class="c">12</td><td class="c">4 × 6</td><td class="c">4 × 10</td><td class="c">4 × 14</td><td class="c"><strong>120</strong></td><td class="c">45 min</td></tr>
+    <tr><td><strong>Senior</strong></td><td class="c">12</td><td class="c">4 × 6</td><td class="c">4 × 10</td><td class="c">4 × 14</td><td class="c"><strong>120</strong></td><td class="c">45 min</td></tr>
+  </table>
+  <p class="table-note">La cantidad exacta de tareas y el tiempo pueden ajustarse según la organización. Tu maestro te confirmará la variante de tu grupo.</p>
+
+  <h2>Cómo se suman los puntos</h2>
+  <p>Cada tarea vale según su dificultad. Por ejemplo, en <strong>Peque</strong>:</p>
+  <table class="avoid">
+    <tr><th>Tipo</th><th class="c">Cantidad</th><th class="c">Valor</th><th class="c">Subtotal</th></tr>
+    <tr><td>Fáciles</td><td class="c">4</td><td class="c">7</td><td class="c">28</td></tr>
+    <tr><td>Medias</td><td class="c">3</td><td class="c">10</td><td class="c">30</td></tr>
+    <tr><td>Difíciles</td><td class="c">3</td><td class="c">14</td><td class="c">42</td></tr>
+    <tr><td><strong>Total</strong></td><td class="c">10</td><td class="c">—</td><td class="c"><strong>100</strong></td></tr>
+  </table>
+  <p>En <strong>Cadete, Junior y Senior</strong> son 12 tareas: 4 fáciles de 6 puntos (24), 4 medias de 10 (40) y 4 difíciles de 14 (56), para un total de <strong>120 puntos</strong>.</p>
+
+  <div class="box warn">
+    <p class="bt">No dejes tareas en blanco</p>
+    <p>En este formato <strong>no se descuentan puntos por responder mal</strong>. Una tarea sin enviar vale 0; una respuesta enviada, aunque no sea perfecta, puede darte puntos. Responde todas y deja todas las casillas de evaluación marcadas.</p>
+  </div>
+
+  <h2>El reloj</h2>
+  <ul>
+    <li>El tiempo es <strong>individual</strong>: empieza cuando abres y confirmas el desafío.</li>
+    <li>El reloj <strong>no se detiene</strong> si te quedas pensando, si cambias de tarea o si cierras la ventana.</li>
+    <li>Cuando el tiempo termina, el desafío se cierra automáticamente. Lo que hayas enviado queda guardado.</li>
+    <li>Puedes hacer las tareas en el orden que quieras. No están ordenadas de fácil a difícil.</li>
+  </ul>
+
+  <div class="box tip">
+    <p class="bt">Fechas de la edición 5</p>
+    <p><strong>Concurso:</strong> del 1 de diciembre de 2026 al 20 de enero de 2027.<br>
+    <strong>Resultados:</strong> 5 de febrero de 2027.<br>
+    Tu maestro coordina el día y la hora exactos de tu grupo dentro de ese período.</p>
+  </div>
+</section>
+
+<!-- ================= 3 ================= -->
+<section class="chapter" id="s3">
+  <div class="chapter-head">
+    <div class="n">3</div>
+    <div class="t">
+      <p class="kicker">Parte 2 · Prepárate</p>
+      <h1>Antes de empezar: equipo y acceso</h1>
+    </div>
+  </div>
+
+  <p class="lead">La mayoría de los problemas técnicos se evitan con una revisión de dos minutos. Hazla antes de abrir el desafío.</p>
+
+  <h2>Lo que necesitas</h2>
+  <table>
+    <tr><th style="width:30%">Elemento</th><th>Qué revisar</th></tr>
+    <tr><td><strong>Equipo</strong></td><td>Computadora de escritorio, laptop o tableta. Los teléfonos inteligentes no están garantizados: pueden fallar o mostrar mal las tareas.</td></tr>
+    <tr><td><strong>Navegador</strong></td><td>Google Chrome, Mozilla Firefox, Microsoft Edge o Safari, actualizado. <strong>Internet Explorer no funciona.</strong></td></tr>
+    <tr><td><strong>Usuario y contraseña</strong></td><td>La tira de papel que te entrega tu maestro, con tu nombre, usuario, contraseña y, si está disponible, un código QR.</td></tr>
+    <tr><td><strong>Lápiz y papel</strong></td><td>Para dibujar, hacer tablas y anotar. No se permite calculadora, teléfono ni apuntes externos.</td></tr>
+    <tr><td><strong>Tu maestro</strong></td><td>Es quien puede ayudarte si hay un problema técnico o si no entiendes cómo usar la plataforma.</td></tr>
+  </table>
+
+  <h2>Cómo entrar a ViLLE</h2>
+  <div class="cols">
+    <div class="col">
+      <figure>
+        <img class="shot-small" src="assets/fig-login.png" alt="Pantalla de inicio de sesión de ViLLE">
+        <figcaption><b>Figura 1.</b> Pantalla de inicio de sesión. Los números indican dónde escribir tu usuario, tu contraseña y dónde pulsar para entrar.</figcaption>
+      </figure>
+      <div class="legend">
+        <p><span class="num">1</span> <strong>Usuario</strong>: el nombre que aparece en tu tira.</p>
+        <p><span class="num">2</span> <strong>Contraseña</strong>: tal como aparece en tu tira, respetando mayúsculas y minúsculas.</p>
+        <p><span class="num">3</span> <strong>Login</strong>: entra a la plataforma.</p>
+      </div>
+    </div>
+    <div class="col">
+      <p><strong>Opción A: con código QR.</strong> Escanea el código QR de tu tira con la cámara del equipo. Se abrirá la pantalla de acceso; escribe tu contraseña.</p>
+      <p><strong>Opción B: escribiendo la dirección.</strong> Abre el navegador, entra a <strong>ville.utu.fi</strong> y escribe tu usuario y contraseña.</p>
+      <p><strong>Si olvidas la contraseña</strong>, no crees otra cuenta ni intentes adivinarla muchas veces. Levanta la mano y pide ayuda a tu maestro.</p>
+      <div class="box tip">
+        <p class="bt">La tira de acceso</p>
+        <p>Guarda tu tira a la vista durante todo el desafío. No se la prestes a nadie: tu usuario es personal. Al terminar, devuélvela o sigue las instrucciones de tu maestro.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>Revisión de dos minutos</h2>
+  <ul class="checklist">
+    <li>El equipo enciende y el navegador abre una página web.</li>
+    <li>El teclado y el ratón (o la pantalla táctil) responden bien.</li>
+    <li>Puedo entrar a ViLLE con mi usuario y contraseña.</li>
+    <li>Tengo lápiz y papel limpios, sin apuntes del desafío.</li>
+    <li>No tengo el teléfono ni otros dispositivos a la vista.</li>
+    <li>La pantalla está a una altura cómoda y con buen brillo.</li>
+    <li>Sé dónde está mi maestro si necesito ayuda.</li>
+  </ul>
+
+  <div class="box warn">
+    <p class="bt">Para los más pequeños (SuperPeque y Peque)</p>
+    <p>Tu maestro puede leerte el enunciado en voz alta y ayudarte a entender qué te piden. <strong>No te puede decir la respuesta.</strong> Si no entendiste, pide que te lo lea otra vez; es mejor preguntar que quedarse en blanco.</p>
+  </div>
+</section>
+
+<!-- ================= 4 ================= -->
+<section class="chapter" id="s4">
+  <div class="chapter-head">
+    <div class="n">4</div>
+    <div class="t">
+      <p class="kicker">Parte 2 · Prepárate</p>
+      <h1>La plataforma ViLLE, paso a paso</h1>
+    </div>
+  </div>
+
+  <p class="lead">Las capturas de este capítulo son de la plataforma ViLLE. Pueden mostrar la interfaz en inglés o nombres de desafíos de ediciones anteriores; lo importante es <strong>la posición y la función de cada botón</strong>, no el texto exacto.</p>
+
+  <h2>4.1 La pantalla de inicio del desafío</h2>
+  <figure>
+    <img class="shot-wide" src="assets/fig-panel.png" alt="Pantalla con la lista de desafíos a la izquierda y la descripción a la derecha">
+    <figcaption><b>Figura 2.</b> Al entrar verás dos paneles: a la izquierda, la lista de desafíos; a la derecha, la descripción del desafío seleccionado.</figcaption>
+  </figure>
+  <div class="legend">
+    <p><span class="num">1</span> <strong>Nombre del desafío</strong>: haz clic aquí para abrirlo. El punto de la izquierda indica el estado.</p>
+    <p><span class="num">2</span> <strong>Descripción</strong>: explica cuánto tiempo tienes y cómo se responde. Léela antes de empezar.</p>
+  </div>
+
+  <h2>4.2 Iniciar el desafío</h2>
+  <div class="cols">
+    <div class="col">
+      <figure>
+        <img class="shot-small" src="assets/fig-start.png" alt="Ventana de confirmación para iniciar el desafío">
+        <figcaption><b>Figura 3.</b> La plataforma te pregunta si quieres empezar. Pulsa <strong>Yes</strong> (Sí) solo cuando estés listo.</figcaption>
+      </figure>
+    </div>
+    <div class="col">
+      <div class="box warn">
+        <p class="bt">El reloj empieza aquí</p>
+        <p>Al confirmar, el cronómetro comienza y <strong>no se detiene</strong>. No abras el desafío para “mirar” antes de tiempo: espera a que tu maestro dé la señal y a tener tu lápiz y papel listos.</p>
+      </div>
+      <p><strong>Paso 1.</strong> Haz clic en el nombre del desafío, a la izquierda.</p>
+      <p><strong>Paso 2.</strong> Lee la descripción de la derecha.</p>
+      <p><strong>Paso 3.</strong> Pulsa <strong>Yes</strong> en la ventana de confirmación.</p>
+    </div>
+  </div>
+
+  <h2>4.3 La lista de tareas</h2>
+  <figure>
+    <img class="shot-wide" src="assets/fig-list.png" alt="Lista de tareas con cronómetro y botón para finalizar el desafío">
+    <figcaption><b>Figura 4.</b> La lista muestra todas las tareas. El cronómetro está arriba y el botón verde para terminar, abajo.</figcaption>
+  </figure>
+  <div class="legend">
+    <p><span class="num">1</span> <strong>Cronómetro</strong>: tiempo que te queda. Míralo de vez en cuando, sin obsesionarte.</p>
+    <p><span class="num">2</span> <strong>Lista de tareas</strong>: puedes abrirlas en cualquier orden. El punto naranja significa que aún no has enviado esa tarea.</p>
+    <p><span class="num">3</span> <strong>Finish challenge</strong> (Finalizar desafío): cierra el desafío y bloquea tus respuestas. Úsalo solo al terminar.</p>
+  </div>
+
+  <h2>4.4 Dentro de una tarea</h2>
+  <figure>
+    <img class="shot-wide" src="assets/fig-task.png" alt="Pantalla de una tarea con la barra superior, el cronómetro y el área de respuesta">
+    <figcaption><b>Figura 5.</b> Ejemplo de tarea. La barra superior tiene los botones de navegación y de envío; el cronómetro sigue visible.</figcaption>
+  </figure>
+  <div class="legend">
+    <p><span class="num">1</span> <strong>Castor de Bebras</strong>: es la mascota. Cuando aparece junto al mensaje <em>Assignment submitted!</em>, tu respuesta quedó guardada.</p>
+    <p><span class="num">2</span> <strong>Enviar ejercicio</strong>: el icono de flecha hacia arriba guarda tu respuesta. En algunas tareas el botón se llama <strong>OK</strong> y está debajo de la caja de respuesta.</p>
+    <p><span class="num">3</span> <strong>Tiempo restante</strong>: sigue corriendo mientras resuelves.</p>
+  </div>
+
+  <div class="box warn">
+    <p class="bt">Usa el botón correcto</p>
+    <p>No todas las tareas se envían igual. En las tareas de seleccionar o arrastrar, usa el botón de <strong>enviar</strong> de la barra superior. En las tareas de escribir, la propia tarea puede pedir <strong>OK</strong> debajo de la caja. Si después de responder no ves la confirmación del castor, tu respuesta <strong>no se guardó</strong>: vuelve a intentarlo o llama a tu maestro.</p>
+  </div>
+
+  <h2>4.5 La confirmación del envío</h2>
+  <figure>
+    <img class="shot-wide" src="assets/fig-submitted.png" alt="Ventana de confirmación con el castor y el mensaje Assignment submitted">
+    <figcaption><b>Figura 6.</b> Cuando veas al castor y el mensaje <em>Assignment submitted!</em>, tu respuesta se guardó. Puedes enviar otra vez: <strong>la última respuesta es la que se evalúa</strong>.</figcaption>
+  </figure>
+  <div class="legend">
+    <p><span class="num">1</span> <strong>Siguiente tarea</strong>: pasa a la próxima. También puedes volver a la lista con el icono de la izquierda o cerrar con la X.</p>
+  </div>
+
+  <h2>4.6 Estados y casillas de evaluación</h2>
+  <figure>
+    <img class="shot-wide" src="assets/fig-check.png" alt="Lista de tareas con círculos verdes y naranjas y casillas de evaluación">
+    <figcaption><b>Figura 7.</b> La lista te dice qué tareas ya enviaste y cuáles quieres que se evalúen.</figcaption>
+  </figure>
+  <div class="legend">
+    <p><span class="num">1</span> <strong>Cronómetro</strong>: controla el tiempo que queda.</p>
+    <p><span class="num">2</span> <strong>Círculo verde con cheque</strong>: ya enviaste una respuesta a esa tarea. No significa que sea correcta; significa que llegó.</p>
+    <p><span class="num">3</span> <strong>Círculo naranja</strong>: todavía no has enviado esa tarea. ¡No la dejes así!</p>
+    <p><span class="num">4</span> <strong>Casilla “Evaluate this exercise”</strong>: si está marcada, la tarea se evalúa. Déjala marcada en <strong>todas</strong> las tareas.</p>
+  </div>
+
+  <div class="box key">
+    <p class="bt">La regla de las casillas</p>
+    <p>Marca todas las casillas, incluso en las tareas que no estés seguro. Si desmarcas una, la plataforma puede no evaluarla y perderías los puntos aunque la respuesta sea correcta. <strong>Todas marcadas, siempre.</strong></p>
+  </div>
+
+  <h2>4.7 Terminar el desafío</h2>
+  <div class="cols">
+    <div class="col">
+      <figure>
+        <img class="shot-medium" src="assets/fig-finish.png" alt="Ventana de confirmación para finalizar el desafío">
+        <figcaption><b>Figura 8.</b> Al pulsar <strong>Finish challenge</strong>, la plataforma pide confirmación. Pulsa <strong>Yes</strong> solo si ya revisaste.</figcaption>
+      </figure>
+    </div>
+    <div class="col">
+      <div class="box warn">
+        <p class="bt">Después de finalizar no hay vuelta atrás</p>
+        <p>Tus respuestas se bloquean y ya no podrás ver ni cambiar las tareas. Si el tiempo se acaba, el desafío se cierra solo. No pulses <strong>Finish</strong> para “ver qué pasa”.</p>
+      </div>
+      <p><strong>Antes de finalizar:</strong> revisa que todas las tareas tengan el cheque verde y la casilla marcada. Si te queda tiempo, vuelve a las dudosas.</p>
+      <p><strong>Cuando termines:</strong> entrega tus anotaciones a tu maestro. No las compartas ni las dejes a la vista.</p>
+    </div>
+  </div>
+
+  <h2>4.8 Resumen de botones</h2>
+  <table>
+    <tr><th style="width:34%">Botón o símbolo</th><th>Qué hace</th></tr>
+    <tr><td><strong>Nombre del desafío</strong></td><td>Abre el desafío e inicia el reloj.</td></tr>
+    <tr><td><strong>Flecha izquierda</strong></td><td>Vuelve a la lista de tareas.</td></tr>
+    <tr><td><strong>Flecha circular</strong></td><td>Actualiza o recarga la tarea. Úsala solo si es necesario.</td></tr>
+    <tr><td><strong>Flecha hacia arriba</strong></td><td>Envía la respuesta (Submit).</td></tr>
+    <tr><td><strong>Castor + “Assignment submitted!”</strong></td><td>Confirmación de que la respuesta se guardó.</td></tr>
+    <tr><td><strong>Círculo verde</strong></td><td>Tarea enviada.</td></tr>
+    <tr><td><strong>Círculo naranja</strong></td><td>Tarea sin enviar.</td></tr>
+    <tr><td><strong>Casilla “Evaluate this exercise”</strong></td><td>Indica que la tarea se evalúa. Déjala marcada.</td></tr>
+    <tr><td><strong>Finish challenge</strong></td><td>Termina el desafío y bloquea las respuestas.</td></tr>
+  </table>
+</section>
+
+<!-- ================= 5 ================= -->
+<section class="chapter" id="s5">
+  <div class="chapter-head">
+    <div class="n">5</div>
+    <div class="t">
+      <p class="kicker">Parte 2 · Prepárate</p>
+      <h1>Cómo se resuelve una tarea Bebras</h1>
+    </div>
+  </div>
+
+  <p class="lead">No hay una fórmula única, pero sí un método que funciona para casi todas las tareas. Úsalo hasta que se vuelva automático.</p>
+
+  <div class="steps">
+    <div class="step"><div class="sn"><span>1</span></div><div class="sc"><b>Lee el enunciado completo, dos veces.</b><p>La primera vez, para entender la historia. La segunda, para detectar los datos y las reglas. No mires las opciones de respuesta todavía.</p></div></div>
+    <div class="step"><div class="sn"><span>2</span></div><div class="sc"><b>Identifica qué te piden.</b><p>Subraya o repite en tus palabras la pregunta final. Muchas tareas tienen datos de más; la pregunta te dice qué necesitas de verdad.</p></div></div>
+    <div class="step"><div class="sn"><span>3</span></div><div class="sc"><b>Ordena los datos y las reglas.</b><p>Escribe qué tienes, qué restricciones hay y qué no está permitido. Una lista corta en el papel evita olvidos.</p></div></div>
+    <div class="step"><div class="sn"><span>4</span></div><div class="sc"><b>Representa el problema.</b><p>Dibuja, haz una tabla, usa flechas, colores o números. Cambiar la forma de representar ayuda a ver la solución.</p></div></div>
+    <div class="step"><div class="sn"><span>5</span></div><div class="sc"><b>Prueba y comprueba.</b><p>Simula paso a paso, busca el patrón, prueba un caso pequeño. Antes de responder, verifica que tu solución cumple <strong>todas</strong> las reglas, no solo la primera.</p></div></div>
+    <div class="step"><div class="sn"><span>6</span></div><div class="sc"><b>Envía y confirma.</b><p>Usa el botón correcto, espera la confirmación del castor y revisa que la tarea quede con el cheque verde y la casilla marcada.</p></div></div>
+  </div>
+
+  <h2>Los tipos de tareas que puedes encontrar</h2>
+  <table>
+    <tr><th style="width:26%">Tipo</th><th>Qué suele pedir</th></tr>
+    <tr><td><strong>Lógica y deducción</strong></td><td>Deducir quién es quién, qué objeto falta o qué afirmación es verdadera a partir de pistas.</td></tr>
+    <tr><td><strong>Patrones y secuencias</strong></td><td>Descubrir la regla que sigue una serie de figuras, números, colores o sonidos.</td></tr>
+    <tr><td><strong>Algoritmos y secuencias de pasos</strong></td><td>Ordenar instrucciones, seguir un recorrido o encontrar el error en un procedimiento.</td></tr>
+    <tr><td><strong>Espacial y visual</strong></td><td>Rotar, reflejar, encajar piezas, leer mapas o imaginar una figura desde otro punto de vista.</td></tr>
+    <tr><td><strong>Datos y tablas</strong></td><td>Comparar información, contar casos, encontrar el máximo, el mínimo o el que cumple una condición.</td></tr>
+    <tr><td><strong>Redes y relaciones</strong></td><td>Seguir conexiones entre personas, lugares o objetos; encontrar el camino más corto o el grupo conectado.</td></tr>
+    <tr><td><strong>Optimización</strong></td><td>Elegir la mejor combinación: el menor costo, el menor tiempo, la mayor cantidad.</td></tr>
+    <tr><td><strong>Seguridad y códigos</strong></td><td>Descifrar mensajes, detectar trampas o proteger información con reglas sencillas.</td></tr>
+  </table>
+
+  <div class="box tip">
+    <p class="bt">No te asustes si la tarea parece rara</p>
+    <p>Las tareas Bebras suelen tener un contexto nuevo que nunca viste. Eso es intencional: no evalúan si memorizaste, sino si puedes <strong>entender una situación nueva y razonar</strong>. Lee despacio y busca lo que ya sabes hacer.</p>
+  </div>
+
+  <h2>Qué hace un buen solucionador</h2>
+  <div class="cols">
+    <div class="col">
+      <ul>
+        <li><strong>Lee</strong> antes de tocar la pantalla.</li>
+        <li><strong>Dibuja</strong> aunque no sepa dibujar bien.</li>
+        <li><strong>Prueba</strong> con casos pequeños.</li>
+        <li><strong>Comprueba</strong> todas las reglas.</li>
+      </ul>
+    </div>
+    <div class="col">
+      <ul>
+        <li><strong>Cambia</strong> de estrategia si se traba.</li>
+        <li><strong>Administra</strong> el tiempo.</li>
+        <li><strong>Envía</strong> aunque no esté seguro.</li>
+        <li><strong>Revisa</strong> antes de terminar.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 6 ================= -->
+<section class="chapter" id="s6">
+  <div class="chapter-head">
+    <div class="n">6</div>
+    <div class="t">
+      <p class="kicker">Parte 2 · Prepárate</p>
+      <h1>Estrategias de pensamiento</h1>
+    </div>
+  </div>
+
+  <p class="lead">Cuando no veas la solución de inmediato, prueba una de estas seis estrategias. No son trucos mágicos: son formas de mirar el problema desde otro ángulo.</p>
+
+  <h2>1. Simula paso a paso</h2>
+  <p>Haz de cuenta que eres el robot, el castor o la ficha. Sigue las instrucciones una por una, sin saltarte ninguna, y anota dónde estás después de cada paso. Es la mejor estrategia para tareas de recorridos, algoritmos y secuencias.</p>
+
+  <h2>2. Busca el patrón</h2>
+  <p>Pregúntate: <strong>¿qué se repite? ¿cuánto cambia? ¿qué parte no encaja?</strong> Sirve para series de números, figuras, colores, sonidos y movimientos. A veces el patrón es de dos elementos; a veces de tres; a veces cambia el tamaño y no el color.</p>
+
+  <h2>3. Divide el problema en partes</h2>
+  <p>Si el problema es grande, resuélvelo por pedazos. Por ejemplo: primero cuenta los objetos de un tipo, luego los de otro, y al final combina los resultados. También puedes resolver un caso más pequeño y generalizar.</p>
+
+  <h2>4. Trabaja hacia atrás</h2>
+  <p>Empieza por la meta y pregúntate: <strong>¿qué paso anterior me deja aquí?</strong> Es útil en laberintos, ordenaciones y problemas donde hay que reconstruir una secuencia. A veces el camino se ve mejor desde el final.</p>
+
+  <h2>5. Descarta las opciones imposibles</h2>
+  <p>No hace falta probar todas las respuestas. Toma cada opción y comprueba si viola alguna regla. Si la viola, elimínala. Con frecuencia quedan pocas y la respuesta correcta aparece sola.</p>
+
+  <h2>6. Haz una tabla</h2>
+  <p>Una tabla con columnas como <em>caso</em>, <em>resultado</em> y <em>¿cumple?</em> te ayuda a no repetir pruebas y a ver patrones. Es especialmente útil cuando hay muchos datos o varias condiciones.</p>
+
+  <div class="box key">
+    <p class="bt">La regla de los dos minutos</p>
+    <p>Si llevas dos minutos en una tarea y no ves por dónde avanzar, <strong>marca la tarea y pasa a otra</strong>. Puedes volver después con la mente fresca. No pierdas diez minutos en un solo ejercicio: el reloj no perdona.</p>
+  </div>
+</section>
+
+<!-- ================= 7 ================= -->
+<section class="chapter" id="s7">
+  <div class="chapter-head">
+    <div class="n">7</div>
+    <div class="t">
+      <p class="kicker">Parte 2 · Prepárate</p>
+      <h1>Practica: tres retos guiados</h1>
+    </div>
+  </div>
+
+  <p class="lead">Estos tres retos son originales y sirven para entrenar el método. Hazlos con lápiz y papel, sin mirar las respuestas. Al final del manual encontrarás las explicaciones.</p>
+
+  <h2>Reto 1 · La pulsera de cuentas</h2>
+  <p>Una castora está armando una pulsera con una regla que se repite. Observa la secuencia y decide qué cuenta sigue en el lugar del signo de interrogación.</p>
+  <figure>
+    <img class="shot-wide" src="assets/ej-patron.png" alt="Secuencia de cuentas azules y triángulos naranjas con una incógnita y cuatro opciones">
+    <figcaption><b>Reto 1.</b> La secuencia sigue un patrón. ¿Cuál de las opciones A, B, C o D ocupa el lugar del signo de interrogación?</figcaption>
+  </figure>
+  <p><span class="tag">Pista 1</span> Cuenta cuántas cuentas hay de cada tipo antes de que el patrón vuelva a empezar.</p>
+  <p><span class="tag">Pista 2</span> Fíjate en la forma y en el color, no solo en uno de los dos.</p>
+
+  <h2>Reto 2 · El camino del castor</h2>
+  <p>El castor está en la casilla azul (<strong>TÚ</strong>) y quiere llegar a la bellota. Solo puede moverse en las cuatro direcciones, una casilla por paso, y no puede pasar por las casillas con árboles. ¿Cuál secuencia de flechas lo lleva a la meta?</p>
+  <figure>
+    <img class="shot-route" src="assets/ej-ruta.png" alt="Cuadrícula de 5 por 5 con árboles, un castor en la esquina superior izquierda y una bellota en la esquina inferior derecha">
+    <figcaption><b>Reto 2.</b> Cada flecha es un paso: → derecha, ← izquierda, ↓ abajo, ↑ arriba. Prueba cada opción desde la casilla azul.</figcaption>
+  </figure>
+  <table>
+    <tr><th class="c">Opción</th><th>Secuencia</th></tr>
+    <tr><td class="c"><strong>A</strong></td><td>→ → ↓ ↓ → → ↓ ↓</td></tr>
+    <tr><td class="c"><strong>B</strong></td><td>→ → ↓ → ↓ → ↓</td></tr>
+    <tr><td class="c"><strong>C</strong></td><td>↓ ↓ → → ↓ ↓ →</td></tr>
+    <tr><td class="c"><strong>D</strong></td><td>→ → → ↓ ↓ ↓ →</td></tr>
+  </table>
+  <p><span class="tag">Pista</span> No adivines: dibuja la cuadrícula en tu papel y ejecuta cada secuencia paso a paso. Si una flecha te lleva a un árbol, esa opción queda eliminada.</p>
+
+  <h2>Reto 3 · La fila del comedor</h2>
+  <p>Cuatro castores hacen fila para entrar al comedor. Sus nombres son <strong>Ana</strong>, <strong>Beto</strong>, <strong>Carla</strong> y <strong>Dani</strong>. Se sabe que:</p>
+  <ul>
+    <li>Carla está <strong>inmediatamente detrás</strong> de Ana.</li>
+    <li>Beto <strong>no es el primero ni el último</strong>.</li>
+    <li>Beto está <strong>delante</strong> de Dani.</li>
+  </ul>
+  <figure>
+    <img class="shot-seats" src="assets/ej-fila.png" alt="Cuatro asientos numerados del 1 al 4 con signos de interrogación">
+    <figcaption><b>Reto 3.</b> Ordena a los cuatro castores del primero (1) al último (4).</figcaption>
+  </figure>
+  <p><span class="tag">Pista</span> Empieza por la pareja Ana–Carla: solo hay tres lugares posibles para esa pareja. Prueba cada uno y elimina los que incumplen las otras dos pistas.</p>
+
+  <div class="box tip">
+    <p class="bt">Antes de seguir</p>
+    <p>Escribe tus respuestas en el papel. No mires las soluciones hasta haber intentado los tres retos. Si te trabas, usa las pistas, pero intenta primero sin ellas.</p>
+  </div>
+</section>
+
+<!-- ================= 8 ================= -->
+<section class="chapter" id="s8">
+  <div class="chapter-head">
+    <div class="n">8</div>
+    <div class="t">
+      <p class="kicker">Parte 3 · El día del concurso</p>
+      <h1>Consejos para la ejecución</h1>
+    </div>
+  </div>
+
+  <p class="lead">Estos son los consejos que más ayudan a quien participa por primera vez. No hace falta memorizarlos todos: quédate con las ideas principales y repásalos el día anterior.</p>
+
+  <div class="rule">
+    <p class="bt">La regla de oro</p>
+    <p><strong>Ninguna tarea en blanco. Todas las casillas marcadas. Cada respuesta enviada.</strong> Si haces solo esto, ya estás aprovechando el desafío.</p>
+  </div>
+
+  <h2>Antes de empezar</h2>
+  <div class="tip-grid">
+    <div class="tip-item"><span class="tn">1</span><b>Duerme bien y come algo ligero.</b><p>Un cerebro descansado resuelve mejor que uno cansado. Evita estudiar hasta tarde la noche anterior.</p></div>
+    <div class="tip-item"><span class="tn">2</span><b>Llega temprano y prueba el equipo.</b><p>Revisa el navegador, el teclado, el ratón y tu usuario. Si algo falla, avisa a tu maestro antes de que empiece el reloj.</p></div>
+    <div class="tip-item"><span class="tn">3</span><b>Ten tu tira de acceso y lápiz y papel a la vista.</b><p>No guardes la contraseña en el teléfono ni en un papel aparte. Todo lo que necesitas debe estar sobre la mesa.</p></div>
+    <div class="tip-item"><span class="tn">4</span><b>No inicies el desafío hasta estar listo.</b><p>El reloj empieza al confirmar. Espera la señal de tu maestro, respira y revisa que tienes todo antes de pulsar <strong>Yes</strong>.</p></div>
+  </div>
+
+  <h2>Durante el desafío</h2>
+  <div class="tip-grid">
+    <div class="tip-item"><span class="tn">5</span><b>Lee dos veces antes de responder.</b><p>La primera lectura es para entender la historia; la segunda, para encontrar la pregunta y las reglas. No te lances sobre las opciones.</p></div>
+    <div class="tip-item"><span class="tn">6</span><b>Dibuja y anota.</b><p>No intentes resolver todo mentalmente. Una tabla, una flecha o un dibujo simple pueden evitar un error tonto.</p></div>
+    <div class="tip-item"><span class="tn">7</span><b>No te estanques.</b><p>Si una tarea se resiste, marca y pasa a otra. Vuelve después. Dos minutos sin avance son suficiente señal para cambiar.</p></div>
+    <div class="tip-item"><span class="tn">8</span><b>Administra el tiempo.</b><p>Mira el cronómetro cada pocas tareas. Reserva los últimos cinco minutos para revisar envíos y casillas.</p></div>
+    <div class="tip-item"><span class="tn">9</span><b>Responde todo, aunque no estés seguro.</b><p>No hay penalización por responder mal. Una respuesta enviada puede valer puntos; una tarea en blanco vale cero.</p></div>
+    <div class="tip-item"><span class="tn">10</span><b>Envía y confirma cada respuesta.</b><p>Después de responder, pulsa el botón de enviar y espera al castor. Revisa que la tarea quede con el cheque verde.</p></div>
+    <div class="tip-item"><span class="tn">11</span><b>Deja todas las casillas marcadas.</b><p>La casilla de evaluación debe estar marcada en todas las tareas. Si la desmarcas, la tarea no se evalúa.</p></div>
+    <div class="tip-item"><span class="tn">12</span><b>Si algo falla, levanta la mano.</b><p>No recargues la página, no cierres sesión y no intentes arreglarlo solo. Tu maestro sabe cómo actuar.</p></div>
+  </div>
+
+  <h2>Los últimos cinco minutos</h2>
+  <div class="tip-grid">
+    <div class="tip-item"><span class="tn">13</span><b>Revisa la lista completa.</b><p>¿Todas las tareas tienen cheque verde? ¿Todas tienen la casilla marcada? ¿Queda alguna con círculo naranja?</p></div>
+    <div class="tip-item"><span class="tn">14</span><b>Envía lo que tengas pendiente.</b><p>Aunque sea una respuesta parcial, envíala. Es mejor intentarlo que dejarla en blanco.</p></div>
+    <div class="tip-item"><span class="tn">15</span><b>No empieces una tarea nueva si queda muy poco tiempo.</b><p>Es mejor asegurar lo que ya hiciste que dejar una tarea a medias y perder la revisión.</p></div>
+    <div class="tip-item"><span class="tn">16</span><b>Pulsa Finish solo cuando estés listo.</b><p>Al finalizar, las respuestas se bloquean. Si el tiempo termina, el sistema cierra solo; no hace falta que lo hagas antes.</p></div>
+  </div>
+
+  <h2>Cuando termines</h2>
+  <div class="tip-grid">
+    <div class="tip-item"><span class="tn">17</span><b>Entrega tus anotaciones.</b><p>No las compartas ni las dejes a la vista. Tu maestro las recogerá y las destruirá.</p></div>
+    <div class="tip-item"><span class="tn">18</span><b>No comentes las tareas con otros concursantes.</b><p>El desafío es individual. Espera a que todos terminen y sigue las instrucciones de tu maestro.</p></div>
+  </div>
+
+  <h2>Si algo sale mal</h2>
+  <table>
+    <tr><th style="width:38%">Situación</th><th>Qué hacer</th></tr>
+    <tr><td>No puedo entrar con mi usuario</td><td>Revisa mayúsculas y minúsculas. Si sigue fallando, levanta la mano. No crees otra cuenta.</td></tr>
+    <tr><td>La página se congela o no responde</td><td>No cierres sesión ni recargues sin avisar. Llama a tu maestro y espera instrucciones.</td></tr>
+    <tr><td>Se cerró la ventana</td><td>Vuelve a entrar con tu usuario y contraseña. El reloj sigue corriendo; avisa a tu maestro.</td></tr>
+    <tr><td>No aparece una tarea</td><td>Revisa la lista y el menú. Si no la encuentras, pregunta a tu maestro; no cambies de grupo.</td></tr>
+    <tr><td>Me equivoqué de respuesta</td><td>Puedes volver a enviar. La última respuesta enviada es la que se evalúa.</td></tr>
+    <tr><td>Se acabó el tiempo</td><td>El sistema cierra el desafío. Lo enviado queda guardado; espera instrucciones.</td></tr>
+  </table>
+
+  <h2>Consejos por categoría</h2>
+  <table>
+    <tr><th style="width:28%">Categoría</th><th>Qué priorizar</th></tr>
+    <tr><td><strong>SuperPeque</strong></td><td>Pide que te lean el enunciado si lo necesitas. Avanza tarea por tarea, sin prisa. Usa el papel para dibujar.</td></tr>
+    <tr><td><strong>Peque</strong></td><td>Lee dos veces y dibuja. No te quedes en una tarea; pide ayuda solo para entender la plataforma.</td></tr>
+    <tr><td><strong>Benjamín</strong></td><td>Organiza tu tiempo: 10 tareas en 40 minutos. Empieza por las que entiendas rápido y vuelve a las difíciles.</td></tr>
+    <tr><td><strong>Cadete / Junior / Senior</strong></td><td>Son 12 tareas en 45 minutos. Sé eficiente: no gastes demasiado en una sola. Revisa todas las casillas al final.</td></tr>
+  </table>
+
+  <h2>Errores que debes evitar</h2>
+  <table>
+    <tr><th style="width:36%">Error</th><th>Cómo evitarlo</th></tr>
+    <tr><td>Responder sin enviar</td><td>Después de responder, pulsa el botón de enviar y espera la confirmación del castor.</td></tr>
+    <tr><td>Dejar la casilla sin marcar</td><td>Revisa que <strong>todas</strong> las tareas tengan la casilla de evaluación marcada.</td></tr>
+    <tr><td>Leer solo la primera frase</td><td>Lee el enunciado completo y busca la pregunta final.</td></tr>
+    <tr><td>Quedarse atascado en una tarea</td><td>Aplica la regla de los dos minutos: marca, sigue y vuelve luego.</td></tr>
+    <tr><td>Confundir “enviado” con “correcto”</td><td>El cheque verde solo dice que tu respuesta llegó; no dice si es correcta.</td></tr>
+    <tr><td>No revisar el reloj</td><td>Mira el tiempo cada pocas tareas y reserva los últimos minutos para revisar.</td></tr>
+    <tr><td>Finalizar antes de tiempo</td><td>No pulses <strong>Finish</strong> hasta haber revisado todas las tareas.</td></tr>
+    <tr><td>Usar el teléfono o hablar</td><td>El desafío es individual. Mantén la vista en tu pantalla y tus anotaciones para ti.</td></tr>
+  </table>
+
+  <div class="box warn">
+    <p class="bt">Juego limpio</p>
+    <p>El desafío es <strong>individual</strong>. No hables, no mires la pantalla de un compañero, no intercambies papeles, no uses el teléfono y no tomes fotos. Las anotaciones son temporales y se destruyen al final. Jugar limpio también es parte de aprender.</p>
+  </div>
+</section>
+
+<!-- ================= 9 ================= -->
+<section class="chapter" id="s9">
+  <div class="chapter-head">
+    <div class="n">9</div>
+    <div class="t">
+      <p class="kicker">Parte 3 · El día del concurso</p>
+      <h1>Plan de 7 días y mini-simulacro</h1>
+    </div>
+  </div>
+
+  <p class="lead">No necesitas estudiar durante horas. Con 20 o 30 minutos al día durante una semana puedes llegar mucho más seguro. Este plan es una guía; ajústalo a tu tiempo.</p>
+
+  <h2>Tu plan de preparación</h2>
+  <table>
+    <tr><th class="c" style="width:12%">Día</th><th style="width:32%">Actividad</th><th>Qué lograr</th></tr>
+    <tr><td class="c"><strong>1</strong></td><td>Lee los capítulos 1 y 2.</td><td>Entender qué es Bebras, tu categoría, los puntos y el tiempo.</td></tr>
+    <tr><td class="c"><strong>2</strong></td><td>Repasa el capítulo 4 y entra a ViLLE con tu usuario.</td><td>Reconocer la pantalla, la lista, el cronómetro y los botones.</td></tr>
+    <tr><td class="c"><strong>3</strong></td><td>Estudia el método y las estrategias (capítulos 5 y 6).</td><td>Tener un plan cuando no veas la solución.</td></tr>
+    <tr><td class="c"><strong>4</strong></td><td>Haz los tres retos del capítulo 7 con lápiz y papel.</td><td>Practicar patrones, recorridos y deducción.</td></tr>
+    <tr><td class="c"><strong>5</strong></td><td>Simulacro: 8 tareas en 40 minutos, sin ayuda.</td><td>Entrenar el tiempo y la resistencia.</td></tr>
+    <tr><td class="c"><strong>6</strong></td><td>Revisa tus errores y repite dos tareas.</td><td>Corregir lo que falló y afianzar el método.</td></tr>
+    <tr><td class="c"><strong>7</strong></td><td>Repaso ligero, checklist y descanso.</td><td>Llegar tranquilo, con el equipo y la tira listos.</td></tr>
+  </table>
+
+  <div class="box tip">
+    <p class="bt">Cómo hacer el simulacro del día 5</p>
+    <p>Elige 8 tareas de práctica (pueden ser los tres retos de este manual y cinco tareas de años anteriores que te dé tu maestro). Ponte 40 minutos, sin teléfono y sin ayuda. Al terminar, revisa: ¿enviaste todas? ¿marcaste todas las casillas? ¿Dónde perdiste tiempo? Anótalo.</p>
+  </div>
+
+  <h2 class="page-break">Mini-simulacro de 10 minutos</h2>
+  <p>Responde sin mirar las soluciones. Al final del manual están las respuestas y la explicación.</p>
+
+  <div class="box" style="background:#f7fbff;border:1pt solid #c9d6e2;">
+    <p><strong>1.</strong> ¿Qué número sigue en la secuencia? <strong>1, 2, 4, 7, 11, ___</strong></p>
+    <p><strong>2.</strong> Todos los castores del bosque que saben nadar usan sombrero. Ningún castor que usa sombrero lleva gafas. ¿Qué se puede asegurar?</p>
+    <p style="margin-left:6mm">A) Todos los castores que saben nadar llevan gafas.<br>
+    B) Ningún castor que sabe nadar lleva gafas.<br>
+    C) Algunos castores que saben nadar llevan gafas.<br>
+    D) Todos los castores con gafas saben nadar.</p>
+    <p><strong>3.</strong> Un robot empieza en el centro de una cuadrícula. Recibe estas instrucciones: <strong>→ → ↓ → ↑ ↓</strong>. ¿Dónde termina respecto al punto de inicio?</p>
+    <p style="margin-left:6mm">A) 3 casillas a la derecha y 1 abajo.<br>
+    B) 2 casillas a la derecha y 1 abajo.<br>
+    C) 3 casillas a la derecha y 2 abajo.<br>
+    D) 1 casilla a la derecha y 3 abajo.</p>
+    <p><strong>4.</strong> Faltan 4 minutos. Tienes dos tareas ya resueltas pero sin enviar y una tarea difícil a medias. ¿Qué haces primero?</p>
+    <p style="margin-left:6mm">A) Terminar la tarea difícil y dejar las otras para después.<br>
+    B) Enviar las dos tareas resueltas, marcar sus casillas y, si queda tiempo, seguir la difícil.<br>
+    C) Cerrar el desafío para no perder lo hecho.<br>
+    D) Empezar una tarea nueva que parezca fácil.</p>
+  </div>
+
+  <h2>Registro de práctica</h2>
+  <table>
+    <tr><th>Fecha</th><th>Qué practiqué</th><th class="c">Tiempo</th><th>Qué me costó</th><th>Qué haré distinto</th></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+  </table>
+</section>
+
+<!-- ================= 10 ================= -->
+<section class="chapter" id="s10">
+  <div class="chapter-head">
+    <div class="n">10</div>
+    <div class="t">
+      <p class="kicker">Parte 3 · El día del concurso</p>
+      <h1>Checklist final, preguntas frecuentes y glosario</h1>
+    </div>
+  </div>
+
+  <p class="lead">Usa esta lista la mañana del concurso. Si puedes marcar todas las casillas, estás listo.</p>
+
+  <h2>Checklist del día</h2>
+  <ul class="checklist">
+    <li>Sé cuál es mi categoría y a qué hora empiezo.</li>
+    <li>Tengo mi tira de acceso con usuario y contraseña.</li>
+    <li>El equipo y el navegador funcionan; no uso Internet Explorer.</li>
+    <li>Tengo lápiz y papel limpios.</li>
+    <li>No tengo teléfono ni otros dispositivos a la vista.</li>
+    <li>Ya probé entrar a ViLLE y sé dónde están los botones.</li>
+    <li>Sé que el reloj empieza al confirmar y no se detiene.</li>
+    <li>Sé que debo enviar cada respuesta y esperar al castor.</li>
+    <li>Sé que debo dejar todas las casillas marcadas.</li>
+    <li>Sé que no debo pulsar Finish hasta terminar.</li>
+    <li>Tengo claro qué hacer si algo falla: levantar la mano.</li>
+    <li>Estoy tranquilo, descansado y con ganas de intentarlo.</li>
+  </ul>
+
+  <h2>Preguntas frecuentes</h2>
+  <table>
+    <tr><th style="width:36%">Pregunta</th><th>Respuesta</th></tr>
+    <tr><td>¿Necesito el código de activación?</td><td>No. Ese código lo usa tu maestro para crear el grupo. Tú solo necesitas tu usuario y contraseña.</td></tr>
+    <tr><td>¿Puedo usar calculadora?</td><td>No. Solo lápiz y papel para anotaciones temporales.</td></tr>
+    <tr><td>¿Puedo preguntar a mi maestro?</td><td>Sí, para entender la plataforma o un problema técnico. No te puede dar la respuesta ni resolver la tarea.</td></tr>
+    <tr><td>¿Qué pasa si no sé una respuesta?</td><td>Inténtalo y envíala. No hay penalización por responder mal; una tarea en blanco vale cero.</td></tr>
+    <tr><td>¿Puedo cambiar una respuesta?</td><td>Sí. Puedes enviar varias veces; la última respuesta enviada es la que se evalúa.</td></tr>
+    <tr><td>¿Puedo salir y volver a entrar?</td><td>Puedes volver a entrar, pero el reloj sigue corriendo. Si tienes un problema, avisa a tu maestro.</td></tr>
+    <tr><td>¿Me descuentan puntos por fallar?</td><td>En este formato no se descuentan puntos por respuesta incorrecta. Responde todas.</td></tr>
+    <tr><td>¿Puedo usar el teléfono?</td><td>No. El desafío es individual y no se permite comunicación ni consulta externa.</td></tr>
+    <tr><td>¿Qué navegador uso?</td><td>Chrome, Firefox, Edge o Safari actualizado. Internet Explorer no funciona.</td></tr>
+    <tr><td>¿Y si se cae la conexión?</td><td>Llama a tu maestro. No cierres sesión ni recargues sin avisar. El tiempo sigue corriendo.</td></tr>
+  </table>
+
+  <h2>Glosario</h2>
+  <table>
+    <tr><th style="width:28%">Palabra</th><th>Significado</th></tr>
+    <tr><td><strong>Algoritmo</strong></td><td>Secuencia ordenada de pasos para resolver un problema o realizar una tarea.</td></tr>
+    <tr><td><strong>Patrón</strong></td><td>Regularidad que se repite en una secuencia de datos, figuras o acciones.</td></tr>
+    <tr><td><strong>Descomposición</strong></td><td>Dividir un problema grande en problemas más pequeños.</td></tr>
+    <tr><td><strong>Abstracción</strong></td><td>Quedarse con la información importante y dejar fuera los detalles que no afectan la solución.</td></tr>
+    <tr><td><strong>Pensamiento computacional</strong></td><td>Forma ordenada de resolver problemas usando descomposición, patrones, abstracción y algoritmos.</td></tr>
+    <tr><td><strong>Tarea</strong></td><td>Cada uno de los retos del desafío. Tiene un enunciado, datos y una pregunta.</td></tr>
+    <tr><td><strong>Enviar</strong></td><td>Guardar tu respuesta en la plataforma. Debes esperar la confirmación del castor.</td></tr>
+    <tr><td><strong>Evaluar</strong></td><td>Indicar que quieres que la tarea cuente para tu puntuación. Se hace con la casilla de evaluación.</td></tr>
+    <tr><td><strong>ViLLE</strong></td><td>Plataforma web internacional donde se realiza el desafío.</td></tr>
+    <tr><td><strong>Categoría</strong></td><td>Grupo de competición que corresponde a tu grado (SuperPeque, Peque, Benjamín, Cadete, Junior o Senior).</td></tr>
+  </table>
+
+  <h2>Mis datos</h2>
+  <div class="datacard">
+    <label>Nombre y apellidos</label>
+    <div class="line"></div>
+    <label>Categoría</label>
+    <div class="line"></div>
+    <label>Usuario de ViLLE (no escribas tu contraseña)</label>
+    <div class="line"></div>
+    <label>Maestro o tutor</label>
+    <div class="line"></div>
+    <label>Fecha y hora del desafío</label>
+    <div class="line"></div>
+  </div>
+
+  <div class="box key">
+    <p class="bt">Si te queda una sola idea</p>
+    <p>Lee despacio, dibuja, prueba, envía todas tus respuestas y revisa las casillas. No necesitas ser el más rápido: necesitas pensar con orden y no dejar nada en blanco.</p>
+  </div>
+</section>
+
+<!-- ================= 11 ================= -->
+<section class="chapter" id="s11">
+  <div class="chapter-head">
+    <div class="n">11</div>
+    <div class="t">
+      <p class="kicker">Anexos</p>
+      <h1>Respuestas y explicaciones</h1>
+    </div>
+  </div>
+
+  <p class="lead">No leas esta página hasta haber intentado los retos y el mini-simulacro. Entender el porqué es más valioso que acertar.</p>
+
+  <h2>Reto 1 · La pulsera de cuentas</h2>
+  <div class="answer">
+    <p><b>Respuesta: A.</b> El patrón es <strong>dos círculos azules y un triángulo naranja</strong>. Después de dos círculos azules vuelve el triángulo naranja. La opción A es la única que tiene la forma y el color correctos.</p>
+  </div>
+
+  <h2>Reto 2 · El camino del castor</h2>
+  <div class="answer">
+    <p><b>Respuesta: A.</b> La secuencia → → ↓ ↓ → → ↓ ↓ lleva al castor desde la esquina superior izquierda hasta la bellota sin tocar ningún árbol. La B choca contra un árbol al bajar en la tercera columna; la C choca al bajar en la primera columna; la D también choca al bajar en la tercera columna.</p>
+  </div>
+
+  <h2>Reto 3 · La fila del comedor</h2>
+  <div class="answer">
+    <p><b>Respuesta: Ana, Carla, Beto, Dani.</b> Carla va inmediatamente detrás de Ana, así que la pareja ocupa dos lugares seguidos. Beto no puede ser primero ni último, y debe estar delante de Dani. La única combinación que cumple las tres pistas es <strong>Ana (1), Carla (2), Beto (3), Dani (4)</strong>.</p>
+  </div>
+
+  <h2>Mini-simulacro</h2>
+  <div class="answer">
+    <p><b>1. Respuesta: 16.</b> Las diferencias son +1, +2, +3, +4. Después de 11 toca sumar 5: 11 + 5 = 16.</p>
+  </div>
+  <div class="answer">
+    <p><b>2. Respuesta: B.</b> Todos los que saben nadar usan sombrero, y ningún castor con sombrero lleva gafas. Por lo tanto, ningún castor que sabe nadar lleva gafas.</p>
+  </div>
+  <div class="answer">
+    <p><b>3. Respuesta: A.</b> Paso a paso: → (1,0), → (2,0), ↓ (2,1), → (3,1), ↑ (3,0), ↓ (3,1). Termina 3 casillas a la derecha y 1 abajo.</p>
+  </div>
+  <div class="answer">
+    <p><b>4. Respuesta: B.</b> Primero aseguras lo que ya tienes: envías las dos tareas resueltas y marcas sus casillas. Si queda tiempo, sigues la difícil. Nunca dejes para el final algo que ya está listo.</p>
+  </div>
+</section>
+
+<!-- ================= 12 ================= -->
+<section class="chapter" id="s12">
+  <div class="chapter-head">
+    <div class="n">12</div>
+    <div class="t">
+      <p class="kicker">Anexos</p>
+      <h1>Fuentes, créditos y contacto</h1>
+    </div>
+  </div>
+
+  <h2>Sobre este manual</h2>
+  <p>Este material fue elaborado para acompañar a los estudiantes que participan por primera vez en el <strong>Desafío BebrasCuba 2026, Edición 5</strong>. Se basa en las <em>Instrucciones ViLLE para maestros</em> y en la guía de estudio para estudiantes, adaptando el contenido al punto de vista del concursante.</p>
+  <p>Las capturas de pantalla provienen de la plataforma ViLLE y pueden mostrar la interfaz en inglés o nombres de desafíos de ediciones anteriores. Se incluyen como referencia de la posición y la función de los botones, no como modelo exacto de la versión que verás.</p>
+
+  <h2>Fuentes principales</h2>
+  <ul>
+    <li><strong>BebrasCuba 2026 — Convocatoria, Edición 5.</strong> Universidad Central «Marta Abreu» de Las Villas.</li>
+    <li><strong>Instrucciones ViLLE para maestros — BebrasCuba 2026.</strong> Guía de uso de la plataforma.</li>
+    <li><strong>Guía de estudio para estudiantes — BebrasCuba 2026.</strong> Material de apoyo para concursantes de primera vez.</li>
+    <li><strong>Plataforma ViLLE:</strong> ville.utu.fi</li>
+  </ul>
+
+  <h2>Contacto</h2>
+  <table>
+    <tr><th style="width:34%">Canal</th><th>Información</th></tr>
+    <tr><td><strong>Correo nacional</strong></td><td>bebrascuba@uclv.cu</td></tr>
+    <tr><td><strong>Sitio web</strong></td><td>bebrascuba.uclv.cu</td></tr>
+    <tr><td><strong>Plataforma del desafío</strong></td><td>ville.utu.fi</td></tr>
+    <tr><td><strong>Organiza</strong></td><td>Universidad Central «Marta Abreu» de Las Villas</td></tr>
+  </table>
+
+  <div class="box tip">
+    <p class="bt">Material de apoyo</p>
+    <p>Este manual no sustituye las indicaciones de tu maestro ni de la organización. Si hay alguna diferencia entre este documento y las instrucciones oficiales de tu grupo, <strong>siguen las indicaciones de tu maestro y de la organización</strong>.</p>
+  </div>
+
+  <div class="footer-note">
+    <p><strong>Mi primer Bebras · Manual para concursantes de primera vez</strong><br>
+    BebrasCuba 2026, Edición 5 · Diciembre de 2026<br>
+    Material educativo de apoyo. Las tareas Bebras son propiedad de sus autores y se utilizan con fines educativos.</p>
+  </div>
+</section>
+
+</body>
+</html>
