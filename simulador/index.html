@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bebras Cuba · Simulador de entrenamiento</title>
+  <meta name="description" content="Cuestionarios aleatorios de entrenamiento Bebras para estudiantes de 1.º a 12.º grado. Funciona sin conexión.">
+  <meta name="theme-color" content="#6d2e8f">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Bebras Cuba, volver al inicio">
+        <span class="brand-mark" aria-hidden="true">🦫</span>
+        <span class="brand-copy">
+          <span class="brand-title">Bebras Cuba</span>
+          <span class="brand-subtitle">Simulador de entrenamiento</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a class="nav-link" href="editor.html">Administrar preguntas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="container" tabindex="-1">
+    <noscript>
+      <div class="card notice-card">
+        <h1>Necesitas activar JavaScript</h1>
+        <p>Este simulador funciona en tu navegador. Activa JavaScript para poder usarlo.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Herramienta de entrenamiento. No es una evaluación oficial de Bebras.</p>
+      <p class="footer-hint">Funciona sin conexión una vez cargada. Tus respuestas se guardan en este navegador.</p>
+    </div>
+  </footer>
+
+  <dialog id="finish-dialog" class="modal" aria-labelledby="finish-dialog-title"></dialog>
+
+  <script src="data/categories.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="data/questions-custom.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

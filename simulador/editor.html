@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administrar preguntas · Bebras Cuba</title>
+  <meta name="description" content="Editor local de preguntas para el simulador de entrenamiento Bebras Cuba.">
+  <meta name="theme-color" content="#6d2e8f">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Bebras Cuba, volver al inicio">
+        <span class="brand-mark" aria-hidden="true">🦫</span>
+        <span class="brand-copy">
+          <span class="brand-title">Bebras Cuba</span>
+          <span class="brand-subtitle">Simulador de entrenamiento</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a class="nav-link" href="index.html">Volver al simulador</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="container" tabindex="-1">
+    <div class="editor-view">
+      <div class="editor-intro">
+        <div>
+          <h1 id="editor-title">Administrar preguntas</h1>
+          <p>Agrega preguntas de práctica, revísalas y prepáralas para publicarlas en el simulador. Los cambios locales se guardan solo en este navegador.</p>
+        </div>
+      </div>
+
+      <section class="info-banner" aria-labelledby="info-title">
+        <h2 id="info-title">Tus preguntas se guardan en ESTE navegador</h2>
+        <p>Para que todos los estudiantes las vean en GitHub Pages, exporta el archivo y reemplaza <code>simulador/data/questions-custom.js</code> en el repositorio.</p>
+        <details>
+          <summary>Cómo publicar las preguntas en 4 pasos</summary>
+          <ol>
+            <li>Guarda tus preguntas en esta página y comprueba que aparecen en la lista local.</li>
+            <li>Pulsa <strong>Exportar para publicar (.js)</strong>.</li>
+            <li>Reemplaza <code>simulador/data/questions-custom.js</code> con el archivo descargado.</li>
+            <li>Guarda los cambios, haz commit y push. Antes de publicar, ejecuta <code>node simulador/tools/validate-questions.js</code>.</li>
+          </ol>
+        </details>
+      </section>
+
+      <section class="panel" id="form-panel" aria-labelledby="form-title">
+        <h2 id="form-title">Agregar una pregunta</h2>
+        <p class="panel-lead">Los campos marcados con * son obligatorios. Las preguntas se validan con las mismas reglas del simulador.</p>
+
+        <form id="question-form" novalidate>
+          <div class="form-grid">
+            <fieldset class="field field-full" id="categories-wrap">
+              <legend class="field-label">Categorías *</legend>
+              <p class="field-hint">Puedes asociar la pregunta a más de una categoría.</p>
+              <div id="category-checkboxes" class="checkbox-grid"></div>
+              <p class="field-error" id="error-categories" hidden></p>
+            </fieldset>
+
+            <div class="field field-full" id="field-title-wrap">
+              <label for="field-title">Título *</label>
+              <input type="text" id="field-title" name="title" autocomplete="off" aria-describedby="error-title">
+              <p class="field-error" id="error-title" hidden></p>
+            </div>
+
+            <div class="field field-full" id="field-prompt-wrap">
+              <label for="field-prompt">Enunciado *</label>
+              <textarea id="field-prompt" name="prompt" aria-describedby="error-prompt"></textarea>
+              <p class="field-error" id="error-prompt" hidden></p>
+            </div>
+
+            <div class="field field-full" id="field-visual-wrap">
+              <label for="field-visual">Diagrama de texto (opcional)</label>
+              <textarea id="field-visual" name="visual" aria-describedby="visual-hint"></textarea>
+              <p class="field-hint" id="visual-hint">Diagrama de texto o emoji; se muestra en monoespaciado y conserva los espacios y los saltos de línea.</p>
+            </div>
+
+            <div class="field">
+              <label for="media-type">Tipo de medio</label>
+              <select id="media-type">
+                <option value="none">Sin medio</option>
+                <option value="image">Imagen</option>
+                <option value="pdf">PDF</option>
+              </select>
+            </div>
+
+            <div class="field" id="media-src-wrap" hidden>
+              <label for="media-src">Ruta del archivo o URL *</label>
+              <input type="text" id="media-src" autocomplete="off" placeholder="assets/preguntas/mi-imagen.png" aria-describedby="media-hint error-media">
+              <p class="field-error" id="error-media" hidden></p>
+            </div>
+
+            <div class="field" id="media-alt-wrap" hidden>
+              <label for="media-alt">Texto alternativo de la imagen *</label>
+              <input type="text" id="media-alt" autocomplete="off" aria-describedby="error-media-alt">
+              <p class="field-error" id="error-media-alt" hidden></p>
+            </div>
+
+            <p class="field-hint field-full" id="media-hint">Las rutas son relativas a la carpeta <code>simulador/</code>. Ejemplo para una misión existente: <code>../1-superpeque/Misión 1: Huellas.pdf</code>. En <code>file://</code> algunos navegadores bloquean la vista incrustada del PDF, pero el enlace «Abrir PDF» funciona.</p>
+
+            <div class="field">
+              <label for="field-type">Tipo de respuesta</label>
+              <select id="field-type">
+                <option value="single">Una respuesta correcta</option>
+                <option value="multiple">Varias respuestas correctas</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="field-difficulty">Dificultad</label>
+              <select id="field-difficulty">
+                <option value="1">Fácil</option>
+                <option value="2">Media</option>
+                <option value="3">Difícil</option>
+              </select>
+            </div>
+
+            <fieldset class="field field-full" id="options-wrap">
+              <legend class="field-label">Opciones *</legend>
+              <p class="field-hint" id="options-help">Entre 2 y 6 opciones. No repitas el texto de una opción.</p>
+              <div class="options-editor-block">
+                <div class="options-editor-header">
+                  <span class="field-label">Respuestas posibles</span>
+                  <span class="field-hint" id="correct-hint">Marca una opción como correcta.</span>
+                </div>
+                <div id="options-list" class="option-editor-list"></div>
+                <div class="options-toolbar">
+                  <button type="button" class="btn btn-outline btn-sm" id="add-option">+ Agregar opción</button>
+                  <p class="options-hint">Las letras se asignan automáticamente.</p>
+                </div>
+              </div>
+              <p class="field-error" id="error-options" hidden></p>
+            </fieldset>
+
+            <div class="field field-full" id="field-explanation-wrap">
+              <label for="field-explanation">Explicación *</label>
+              <textarea id="field-explanation" name="explanation" aria-describedby="explanation-hint error-explanation"></textarea>
+              <p class="field-hint" id="explanation-hint">Explica en una o tres frases por qué la respuesta es correcta. Se mostrará al revisar.</p>
+              <p class="field-error" id="error-explanation" hidden></p>
+            </div>
+
+            <div class="field field-full">
+              <label for="field-source">Fuente (opcional)</label>
+              <input type="text" id="field-source" name="source" autocomplete="off" placeholder="Equipo Bebras Cuba · Pregunta de entrenamiento">
+            </div>
+
+            <div class="field field-full">
+              <label class="check-card" for="field-shuffle">
+                <input type="checkbox" id="field-shuffle" checked>
+                <span>Mezclar las opciones al mostrar la pregunta</span>
+              </label>
+            </div>
+          </div>
+
+          <div id="form-message" class="form-message" role="status" hidden></div>
+
+          <div class="editor-actions">
+            <button type="submit" class="btn btn-primary" id="submit-button">Guardar pregunta</button>
+            <button type="button" class="btn btn-outline" id="cancel-edit" hidden>Cancelar edición</button>
+            <button type="button" class="btn btn-ghost" id="reset-form">Limpiar formulario</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel" aria-labelledby="local-title">
+        <h2 id="local-title">Preguntas locales</h2>
+        <p class="panel-lead" id="local-lead">Solo se muestran las preguntas guardadas en este navegador. No incluye el banco base ni el archivo publicado.</p>
+        <div class="form-grid">
+          <div class="field">
+            <label for="local-search">Buscar</label>
+            <input type="search" id="local-search" placeholder="Título o id" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="local-filter">Filtrar por categoría</label>
+            <select id="local-filter">
+              <option value="all">Todas las categorías</option>
+            </select>
+          </div>
+        </div>
+        <p class="summary-total" id="local-count"></p>
+        <div id="local-list" class="local-list"></div>
+        <div class="editor-actions">
+          <button type="button" class="btn btn-danger btn-sm" id="delete-all">Borrar todas las preguntas locales</button>
+        </div>
+        <div id="local-message" class="form-message" role="status" hidden></div>
+      </section>
+
+      <section class="panel" aria-labelledby="export-title">
+        <h2 id="export-title">Exportar e importar</h2>
+        <p class="panel-lead">Exporta para publicar en GitHub Pages o guarda una copia de seguridad. También puedes importar un archivo JSON con preguntas.</p>
+        <div class="export-row">
+          <button type="button" class="btn btn-primary" id="export-js">Exportar para publicar (.js)</button>
+          <button type="button" class="btn btn-outline" id="export-json">Exportar copia (.json)</button>
+          <button type="button" class="btn btn-ghost" id="copy-js">Copiar código para publicar</button>
+        </div>
+        <p class="field-hint">El archivo .js se llama <code>questions-custom.js</code>. Reemplaza con él el archivo del repositorio y luego valida con <code>node simulador/tools/validate-questions.js</code>.</p>
+        <div id="export-message" class="form-message" role="status" hidden></div>
+        <div class="import-row" style="margin-top: 16px;">
+          <label class="field-label" for="import-file">Importar preguntas desde un archivo .json</label>
+          <input type="file" id="import-file" accept=".json,application/json">
+        </div>
+        <div id="import-message" class="form-message" role="status" hidden></div>
+      </section>
+
+      <section class="panel" aria-labelledby="summary-title">
+        <h2 id="summary-title">Banco base y archivo publicado</h2>
+        <p class="panel-lead">Resumen de solo lectura del banco que ya viene con el simulador y de las preguntas del archivo <code>questions-custom.js</code> cargado en esta página.</p>
+        <ul id="bank-summary" class="summary-grid"></ul>
+        <p class="readonly-note" id="bank-total"></p>
+        <p class="readonly-note">Este resumen no incluye las preguntas locales. Para publicarlas, expórtalas y reemplaza el archivo del repositorio.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Herramienta de entrenamiento. No es una evaluación oficial de Bebras.</p>
+      <p class="footer-hint"><a href="index.html">Volver al simulador</a></p>
+    </div>
+  </footer>
+
+  <script src="data/categories.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="data/questions-custom.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/editor.js"></script>
+</body>
+</html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Organización de la competición — BebrasCuba 2026, Edición 5</title>
+<meta name="author" content="BebrasCuba · Edición 5">
+<meta name="description" content="Distribución de los 35 participantes en dos bloques de 45 minutos con el mínimo de computadoras.">
+<style>
+@page { size: A4; margin: 15mm 14mm 17mm 14mm; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: 'Lato', 'Segoe UI', sans-serif;
+  color: #1f2933; font-size: 10.2pt; line-height: 1.45;
+}
+.brand-row { display: flex; justify-content: space-between; align-items: baseline;
+  border-bottom: 2px solid #e8491d; padding-bottom: 6px; }
+.brand { font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+  color: #1e5aa8; font-size: 9pt; }
+.brand .dot { color: #e8491d; }
+.issue { color: #7b8794; font-size: 8.3pt; }
+h1 { font-size: 25pt; line-height: 1.12; margin: 16px 0 6px; color: #143a66; font-weight: 800; }
+.subtitle { font-size: 11.3pt; color: #4b5a6a; margin: 0 0 4px; max-width: 165mm; }
+h2 { font-size: 14.5pt; color: #143a66; margin: 18px 0 7px; font-weight: 800; }
+.section-kicker { font-size: 8.5pt; letter-spacing: .12em; text-transform: uppercase;
+  color: #e8491d; font-weight: 700; margin-top: 2px; }
+.lead { color: #52606d; font-size: 9.8pt; margin: 0 0 10px; }
+.metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 16px 0 4px; }
+.metric { background: #f2f6fb; border: 1px solid #dbe6f3; border-radius: 8px; padding: 9px 12px 8px; }
+.metric.accent { background: #fdf1ec; border-color: #f4c9ba; }
+.metric .num { font-size: 20pt; font-weight: 800; color: #1e5aa8; line-height: 1; }
+.metric.accent .num { color: #c33f16; }
+.metric .lbl { font-size: 7.6pt; text-transform: uppercase; letter-spacing: .07em;
+  color: #52606d; margin-top: 4px; }
+.org { margin: 6px 0 2px; }
+.org-root { width: fit-content; margin: 0 auto; background: #143a66; color: #fff;
+  font-weight: 700; font-size: 9.6pt; border-radius: 7px; padding: 9px 18px; }
+.org-lines { display: block; width: 100%; height: 46px; margin: 0; }
+.org-blocks { display: flex; gap: 18px; }
+.block-card { flex: 1; background: #fff; border: 1px solid #dbe2ea; border-top: 4px solid #1e5aa8;
+  border-radius: 8px; padding: 11px 13px 10px; }
+.block-head { display: flex; justify-content: space-between; align-items: baseline; }
+.block-name { font-size: 12.5pt; font-weight: 800; }
+.block-time { font-size: 8.5pt; color: #7b8794; font-weight: 700; }
+.block-stats { font-size: 8.6pt; color: #52606d; margin: 2px 0 7px; }
+.block-stats strong { color: #1f2933; }
+.chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.chip, .cat-pill { border-radius: 999px; padding: 2.5px 9px; font-size: 8.2pt; font-weight: 700;
+  display: inline-block; }
+.block-foot { margin-top: 8px; padding-top: 6px; border-top: 1px dashed #d3dce6;
+  font-size: 8.2pt; color: #52606d; }
+table.grid { width: 100%; border-collapse: collapse; }
+.table-block { margin-top: 8px; }
+table.grid th { background: #143a66; color: #fff; font-size: 8pt; letter-spacing: .05em;
+  text-transform: uppercase; text-align: left; padding: 5px 8px; }
+table.grid td { padding: 4px 8px; border-bottom: .5pt solid #e2e8f0; font-size: 9.2pt; }
+table.grid tbody tr:nth-child(even) td { background: #f7f9fc; }
+table.grid th.pc, table.grid td.pc { width: 15mm; white-space: nowrap; }
+table.grid td.pc { font-weight: 700; color: #1e5aa8; }
+.tbl { width: 100%; border-collapse: collapse; margin-top: 4px; }
+.tbl th { background: #143a66; color: #fff; font-size: 8.1pt; letter-spacing: .04em;
+  text-transform: uppercase; text-align: left; padding: 6px 8px; }
+.tbl td { padding: 5.5px 8px; border-bottom: .5pt solid #e2e8f0; font-size: 9.3pt; vertical-align: top; }
+.tbl tr:nth-child(even) td { background: #f7f9fc; }
+.tbl td.strong, .tbl .strong { font-weight: 700; }
+.tbl .muted { color: #7b8794; }
+.note { font-size: 8.4pt; color: #6b7785; margin: 8px 0 0; }
+.page-break { break-before: page; }
+.roster-card { margin: 0 0 12px; break-inside: avoid; }
+.roster-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px; }
+.cat-pill { font-size: 9.2pt; padding: 3px 11px; }
+.roster-meta { font-size: 8.4pt; color: #7b8794; }
+.badge { font-size: 7.2pt; font-weight: 700; color: #a35c00; background: #fdf1dd;
+  border-radius: 999px; padding: 1px 7px; margin-left: 3px; white-space: nowrap; }
+.catdot { display: inline-block; width: 7px; height: 7px; border-radius: 50%;
+  margin-right: 6px; vertical-align: 1px; }
+.check { margin: 4px 0 0; padding-left: 18px; }
+.check li { margin: 0 0 7px; }
+.check strong { color: #143a66; }
+.callout { background: #f2f6fb; border-left: 4px solid #1e5aa8; border-radius: 0 7px 7px 0;
+  padding: 10px 13px; margin: 14px 0 8px; break-inside: avoid; }
+.callout-title { font-weight: 800; color: #143a66; font-size: 9.8pt; margin-bottom: 3px; }
+.callout p { margin: 0; font-size: 9.2pt; }
+.footer-note { margin-top: 14px; padding-top: 7px; border-top: .5pt solid #d9e2ec;
+  font-size: 7.8pt; color: #8a94a3; }
+</style>
+</head>
+<body>
+
+  <header class="masthead">
+    <div class="brand-row">
+      <div class="brand">BebrasCuba <span class="dot">·</span> 2026 <span class="dot">·</span> Edición 5</div>
+      <div class="issue">Informe de organización · 10 de diciembre de 2026</div>
+    </div>
+    <h1>Organización de la competición</h1>
+    <p class="subtitle">Distribución de los 35 participantes en dos bloques de 45 minutos, con el mínimo de computadoras.</p>
+  </header>
+
+  <div class="metrics">
+    <div class="metric"><div class="num">35</div><div class="lbl">Participantes</div></div>
+    <div class="metric"><div class="num">5</div><div class="lbl">Categorías</div></div>
+    <div class="metric"><div class="num">2</div><div class="lbl">Bloques de 45 min</div></div>
+    <div class="metric accent"><div class="num">18</div><div class="lbl">Computadoras como máximo</div></div>
+  </div>
+
+  <h2>Organigrama de la competición</h2>
+  <div class="org">
+    <div class="org-root">Competición · 35 concursantes · 5 categorías</div>
+    <svg class="org-lines" viewBox="0 0 800 54" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M400 0 V16 H200 V54" fill="none" stroke="#9fb3c8" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+      <path d="M400 16 H600 V54" fill="none" stroke="#9fb3c8" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+    </svg>
+    <div class="org-blocks">
+      
+    <div class="block-card" style="border-top-color:#1e5aa8;">
+      <div class="block-head">
+        <span class="block-name" style="color:#1e5aa8;">Bloque 1</span>
+        <span class="block-time">09:30 – 10:15</span>
+      </div>
+      <div class="block-stats"><strong>17</strong> estudiantes · <strong>17</strong> computadoras</div>
+      <div class="chips"><span class="chip" style="color:#a35c00;background:#fdf1dd;">Cadete · 5</span><span class="chip" style="color:#1e5aa8;background:#e4eef9;">Junior · 12</span></div>
+      <div class="block-foot">Equipos: PC-01 a PC-17 · 45 min</div>
+    </div>
+      
+    <div class="block-card" style="border-top-color:#e8491d;">
+      <div class="block-head">
+        <span class="block-name" style="color:#e8491d;">Bloque 2</span>
+        <span class="block-time">10:30 – 11:15</span>
+      </div>
+      <div class="block-stats"><strong>18</strong> estudiantes · <strong>18</strong> computadoras</div>
+      <div class="chips"><span class="chip" style="color:#0b7a63;background:#e0f4ee;">Peque · 3</span><span class="chip" style="color:#3f7d1d;background:#e9f5de;">Benjamín · 3</span><span class="chip" style="color:#6d3f9e;background:#efe8f8;">Senior · 12</span></div>
+      <div class="block-foot">Equipos: PC-01 a PC-18 · 45 min</div>
+    </div>
+    </div>
+  </div>
+
+  <h2>Distribución por bloques</h2>
+  <table class="tbl">
+    <thead>
+      <tr><th>Bloque</th><th>Categorías</th><th>Concursantes</th><th>Computadoras</th><th>Duración</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="strong">Bloque 1</td>
+        <td>Cadete + Junior<br><span class="muted">Cadete (5) · Junior (12)</span></td>
+        <td class="strong">17</td>
+        <td>PC-01 – PC-17 (17)</td>
+        <td>45 min</td>
+      </tr>
+      <tr>
+        <td class="strong">Bloque 2</td>
+        <td>Peque + Benjamín + Senior<br><span class="muted">Peque (3) · Benjamín (3) · Senior (12)</span></td>
+        <td class="strong">18</td>
+        <td>PC-01 – PC-18 (18)</td>
+        <td>45 min</td>
+      </tr>
+      <tr>
+        <td class="strong">Total</td>
+        <td>5 categorías</td>
+        <td class="strong">35</td>
+        <td>18 equipos (reutilizados)</td>
+        <td>90 min</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Horario propuesto</h2>
+  <table class="tbl">
+    <thead><tr><th>Momento</th><th>Horario</th><th>Actividad</th><th>Duración</th></tr></thead>
+    <tbody>
+      <tr><td class="strong">Preparación</td><td>09:00 – 09:30</td><td>Apertura del local, encendido y verificación de los equipos</td><td>30 min</td></tr>
+      <tr><td class="strong">Bloque 1</td><td>09:30 – 10:15</td><td>Cadete + Junior compiten</td><td>45 min</td></tr>
+      <tr><td class="strong">Transición</td><td>10:15 – 10:30</td><td>Cierre de sesión, limpieza de equipos y verificación</td><td>15 min</td></tr>
+      <tr><td class="strong">Bloque 2</td><td>10:30 – 11:15</td><td>Peque + Benjamín + Senior compiten</td><td>45 min</td></tr>
+    </tbody>
+  </table>
+  <p class="note">El concurso comienza a las 09:30: los 30 minutos previos se reservan para la preparación del local. Horario de referencia, ajustable a la disponibilidad de la sede. La duración de cada bloque es fija: 45 minutos por estudiante. Los equipos se reutilizan en el bloque siguiente tras el cierre de sesión.</p>
+
+  <section class="page-break">
+    <div class="section-kicker" style="color:#1e5aa8;">Bloque 1</div>
+    <h2>Cadete y Junior</h2>
+    <p class="lead">09:30 – 10:15 · 17 estudiantes · computadoras PC-01 a PC-17 · 45 minutos</p>
+    
+    <section class="roster-card">
+      <div class="roster-head">
+        <span class="cat-pill" style="color:#a35c00;background:#fdf1dd;">Cadete</span>
+        <span class="roster-meta">5 estudiantes · PC-01 a PC-05</span>
+      </div>
+      <table class="grid">
+        <thead><tr><th class="pc">PC</th><th>Estudiante</th></tr></thead>
+        <tbody><tr><td class="pc">PC-01</td><td>César Javier Pascual Ramírez <span class="badge">Cárdenas</span></td></tr><tr><td class="pc">PC-02</td><td>Félix Lázaro Suárez Feria</td></tr><tr><td class="pc">PC-03</td><td>Jorge Emilio Socorro Zamora</td></tr><tr><td class="pc">PC-04</td><td>Samuel Peñate Hurtado</td></tr><tr><td class="pc">PC-05</td><td>Sofía Valdés La Rosa</td></tr></tbody>
+      </table>
+    </section>
+    <section class="roster-card">
+      <div class="roster-head">
+        <span class="cat-pill" style="color:#1e5aa8;background:#e4eef9;">Junior</span>
+        <span class="roster-meta">12 estudiantes · PC-06 a PC-17</span>
+      </div>
+      <table class="grid">
+        <thead><tr><th class="pc">PC</th><th>Estudiante</th></tr></thead>
+        <tbody><tr><td class="pc">PC-06</td><td>Abel Eduardo Suarez Hernández</td></tr><tr><td class="pc">PC-07</td><td>Andrés David Becerra Alzugaray</td></tr><tr><td class="pc">PC-08</td><td>César Yoel Hernández Amaro <span class="badge">Cárdenas</span></td></tr><tr><td class="pc">PC-09</td><td>Gerardo David Almira García</td></tr><tr><td class="pc">PC-10</td><td>Gerardo Gutierrez Scull</td></tr><tr><td class="pc">PC-11</td><td>Isabela Reyes Montejo</td></tr><tr><td class="pc">PC-12</td><td>Javier Jiménez Leiva</td></tr><tr><td class="pc">PC-13</td><td>Johamed González García</td></tr><tr><td class="pc">PC-14</td><td>Laritza Medina Cruzata</td></tr><tr><td class="pc">PC-15</td><td>Raydel Hernandez Amaro</td></tr><tr><td class="pc">PC-16</td><td>Ronald Sotolongo Rosabal</td></tr><tr><td class="pc">PC-17</td><td>Verónica Toledo Alfonso</td></tr></tbody>
+      </table>
+    </section>
+  </section>
+
+  <section class="page-break">
+    <div class="section-kicker" style="color:#e8491d;">Bloque 2</div>
+    <h2>Peque y Benjamín y Senior</h2>
+    <p class="lead">10:30 – 11:15 · 18 estudiantes · computadoras PC-01 a PC-18 · 45 minutos</p>
+    
+    <section class="roster-card">
+      <div class="roster-head">
+        <span class="cat-pill" style="color:#0b7a63;background:#e0f4ee;">Peque</span>
+        <span class="roster-meta">3 estudiantes · PC-01 a PC-03</span>
+      </div>
+      <table class="grid">
+        <thead><tr><th class="pc">PC</th><th>Estudiante</th></tr></thead>
+        <tbody><tr><td class="pc">PC-01</td><td>Ciann Noe Barrios Medina</td></tr><tr><td class="pc">PC-02</td><td>Darianny de la Caridad Piloto Dorta</td></tr><tr><td class="pc">PC-03</td><td>Yansiel Isla Bacallao</td></tr></tbody>
+      </table>
+    </section>
+    <section class="roster-card">
+      <div class="roster-head">
+        <span class="cat-pill" style="color:#3f7d1d;background:#e9f5de;">Benjamín</span>
+        <span class="roster-meta">3 estudiantes · PC-04 a PC-06</span>
+      </div>
+      <table class="grid">
+        <thead><tr><th class="pc">PC</th><th>Estudiante</th></tr></thead>
+        <tbody><tr><td class="pc">PC-04</td><td>Anthony Williams Cardenas Bermúdez</td></tr><tr><td class="pc">PC-05</td><td>Christian Alejandro Rodríguez Dueñas</td></tr><tr><td class="pc">PC-06</td><td>Marco Peñate Hurtado</td></tr></tbody>
+      </table>
+    </section>
+    <section class="roster-card">
+      <div class="roster-head">
+        <span class="cat-pill" style="color:#6d3f9e;background:#efe8f8;">Senior</span>
+        <span class="roster-meta">12 estudiantes · PC-07 a PC-18</span>
+      </div>
+      <table class="grid">
+        <thead><tr><th class="pc">PC</th><th>Estudiante</th></tr></thead>
+        <tbody><tr><td class="pc">PC-07</td><td>Ángel Luis Hernández Rodríguez</td></tr><tr><td class="pc">PC-08</td><td>Cesár Abraham Betancourt Pérez</td></tr><tr><td class="pc">PC-09</td><td>Daniel Eduardo Armas Torres <span class="badge">Cárdenas</span></td></tr><tr><td class="pc">PC-10</td><td>Diego Ernesto Acosta Castro <span class="badge">Cárdenas</span></td></tr><tr><td class="pc">PC-11</td><td>Felix Noel Padrón Gutiérrez</td></tr><tr><td class="pc">PC-12</td><td>Gilberto Arencibia González</td></tr><tr><td class="pc">PC-13</td><td>Jean Carlos Isla Bacallao</td></tr><tr><td class="pc">PC-14</td><td>Leinier Pérez Martínez</td></tr><tr><td class="pc">PC-15</td><td>Leomar Nuñez Hernández</td></tr><tr><td class="pc">PC-16</td><td>Leonardo Carmona Naranjo</td></tr><tr><td class="pc">PC-17</td><td>Ronelvys Fuentes Sánchez</td></tr><tr><td class="pc">PC-18</td><td>Roynel Alejandro Guzmán Núñez</td></tr></tbody>
+      </table>
+    </section>
+  </section>
+
+  <section class="page-break">
+    <div class="section-kicker">Resumen</div>
+    <h2>Vista rápida por categoría</h2>
+    <table class="tbl">
+      <thead><tr><th>Categoría</th><th>Estudiantes</th><th>Bloque</th><th>Equipos asignados</th></tr></thead>
+      <tbody>
+      <tr>
+        <td><span class="catdot" style="background:#0b7a63;"></span><span class="strong">Peque</span></td>
+        <td>3</td>
+        <td>Bloque 2</td>
+        <td>PC-01 – PC-03 (3)</td>
+      </tr>
+      <tr>
+        <td><span class="catdot" style="background:#3f7d1d;"></span><span class="strong">Benjamín</span></td>
+        <td>3</td>
+        <td>Bloque 2</td>
+        <td>PC-04 – PC-06 (3)</td>
+      </tr>
+      <tr>
+        <td><span class="catdot" style="background:#a35c00;"></span><span class="strong">Cadete</span></td>
+        <td>5</td>
+        <td>Bloque 1</td>
+        <td>PC-01 – PC-05 (5)</td>
+      </tr>
+      <tr>
+        <td><span class="catdot" style="background:#1e5aa8;"></span><span class="strong">Junior</span></td>
+        <td>12</td>
+        <td>Bloque 1</td>
+        <td>PC-06 – PC-17 (12)</td>
+      </tr>
+      <tr>
+        <td><span class="catdot" style="background:#6d3f9e;"></span><span class="strong">Senior</span></td>
+        <td>12</td>
+        <td>Bloque 2</td>
+        <td>PC-07 – PC-18 (12)</td>
+      </tr>
+      <tr>
+        <td class="strong">Total</td>
+        <td class="strong">35</td>
+        <td>2 bloques</td>
+        <td>18 equipos (reutilizados)</td>
+      </tr>
+      </tbody>
+    </table>
+
+    <div class="section-kicker" style="margin-top:20px;">Criterios</div>
+    <h2>Reglas y verificación de la distribución</h2>
+    <ul class="check">
+      <li><strong>Cada categoría, en un solo bloque.</strong> Ninguna categoría se reparte entre bloques: los estudiantes de un mismo nivel compiten bajo las mismas condiciones y con el mismo conjunto de tareas.</li>
+      <li><strong>Una computadora por estudiante.</strong> La asignación nominal (PC-01, PC-02, …) da a cada concursante un puesto fijo dentro de su bloque.</li>
+      <li><strong>Mínimo de computadoras.</strong> Con dos bloques secuenciales se necesitan al menos 35 ÷ 2 = 17,5 → 18 equipos. La distribución propuesta usa exactamente 18, por lo que es óptima.</li>
+      <li><strong>Categorías consecutivas.</strong> Se agruparon Cadete–Junior en el Bloque 1 y Peque–Benjamín en el Bloque 2. Mantener Senior junto a Peque y Benjamín es consecuencia de la restricción de mínimos.</li>
+    </ul>
+
+    <div class="callout">
+      <div class="callout-title">Si se priorizara la continuidad total de categorías</div>
+      <p>Una distribución estrictamente consecutiva — Peque, Benjamín y Cadete (11 estudiantes) en un bloque; Junior y Senior (24) en el otro — requeriría 24 computadoras, 6 más que la solución óptima. Como el objetivo principal es minimizar los equipos, se adopta la distribución de 18.</p>
+    </div>
+
+    <p class="note">Los participantes señalados con la etiqueta «Cárdenas» provienen de ese municipio; su categoría y bloque no cambian. Los nombres aparecen en orden alfabético dentro de cada categoría; la asignación de equipos es independiente de ese orden.</p>
+
+    <div class="footer-note">BebrasCuba 2026 · Edición 5 — Informe de organización de la competición · Elaborado el 10 de diciembre de 2026</div>
+  </section>
+
+</body>
+</html>
