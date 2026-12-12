@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="a2-title">
+  <title id="a2-title">Avatar de ejemplo</title>
+  <rect width="128" height="128" fill="#1f7a8c"/>
+  <circle cx="64" cy="48" r="25" fill="#f7f4ec"/>
+  <path d="M22 128c0-27 18-45 42-45s42 18 42 45z" fill="#d99a00"/>
+  <circle cx="55" cy="46" r="3" fill="#2b2440"/>
+  <circle cx="73" cy="46" r="3" fill="#2b2440"/>
+  <path d="M56 58c5 4 11 4 16 0" fill="none" stroke="#2b2440" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M32 38c4-16 60-16 64 0-4 8-14 10-32 10s-28-2-32-10z" fill="#4f7a1c"/>
+</svg>

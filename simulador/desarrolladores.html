@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Equipo y créditos · Bebras Cuba</title>
+  <meta name="description" content="Desarrolladores, correctores y autores de ejercicios del simulador de entrenamiento Bebras Cuba.">
+  <meta name="theme-color" content="#6d2e8f">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Bebras Cuba, volver al inicio">
+        <span class="brand-mark" aria-hidden="true">🦫</span>
+        <span class="brand-copy">
+          <span class="brand-title">Bebras Cuba</span>
+          <span class="brand-subtitle">Simulador de entrenamiento</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a class="nav-link" href="index.html">Simulador</a>
+        <a class="nav-link" href="editor.html">Administrar preguntas</a>
+        <a class="nav-link" href="desarrolladores.html" aria-current="page">Equipo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="container" tabindex="-1">
+    <noscript>
+      <div class="card notice-card">
+        <h1>Necesitas activar JavaScript</h1>
+        <p>Esta página carga los créditos desde un archivo de datos. Activa JavaScript para poder verlos.</p>
+      </div>
+    </noscript>
+
+    <div id="equipo-app">
+      <section class="card status-card" role="status">
+        <h1>Equipo y créditos</h1>
+        <p>Cargando la información del equipo…</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Herramienta de entrenamiento. No es una evaluación oficial de Bebras.</p>
+      <p class="footer-hint">Los datos del equipo se editan en <code>data/desarrolladores.js</code>.</p>
+    </div>
+  </footer>
+
+  <script src="data/desarrolladores.js"></script>
+  <script src="js/desarrolladores.js"></script>
+</body>
+</html>

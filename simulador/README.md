@@ -51,6 +51,39 @@ Cada categoría incluye al menos una pregunta de varias respuestas con 5 o 6 opc
 
 Además, el archivo publicado `data/questions-custom.js` contiene **48 preguntas importadas** de las misiones de las carpetas por categoría. Sus identificadores son `add-sp-01…`, `add-pq-01…`, `add-bn-01…`, `add-cd-01…` y `add-sn-01…`. Los PDF originales usados fueron renombrados con el prefijo `add_simu_` en su misma carpeta. Con el banco publicado, los totales por categoría son SuperPeques 16, Peques 16, Benjamín 16, Cadetes 14, Junior 6 y Senior 16. Las imágenes de apoyo están en `assets/preguntas/questions/`.
 
+## Equipo y créditos
+
+La página `desarrolladores.html` lista a los desarrolladores, las personas que hacen correcciones y los autores de ejercicios. Los datos se cargan desde `data/desarrolladores.js`, un archivo JavaScript que contiene el objeto JSON:
+
+```js
+window.BEBRAS_TEAM = {
+  "title": "Equipo y créditos",
+  "intro": "Texto de presentación",
+  "groups": [
+    {
+      "id": "desarrollo",
+      "title": "Desarrollo",
+      "description": "Diseño, programación y mantenimiento de la aplicación.",
+      "members": [
+        {
+          "fullName": "Nombre completo",
+          "phone": "+53 5555 5555",
+          "email": "persona@ejemplo.com",
+          "avatar": "assets/avatares/avatar-1.svg",
+          "role": "Desarrollo y mantenimiento"
+        }
+      ]
+    }
+  ]
+};
+```
+
+- Se usa un archivo `.js` con el objeto JSON y no un `.json` porque los navegadores bloquean las peticiones `fetch` locales al abrir la página con `file://`. Así funciona igual abierta directamente o publicada en GitHub Pages.
+- Edita el objeto como si fuera JSON, conservando `window.BEBRAS_TEAM =` al inicio y el `;` final.
+- Cada grupo se muestra en una sección y cada integrante en una tarjeta con avatar circular, teléfono y correo.
+- `avatar` puede ser una ruta relativa a `simulador/` o una URL `http(s)`. Se recomienda una imagen cuadrada; el CSS la recorta en círculo.
+- Los integrantes de ejemplo llevan `"placeholder": true` y la página muestra un aviso. Quita esa propiedad (o ponla en `false`) cuando cargues los datos reales.
+
 ## Cómo agrega preguntas el docente
 
 Guía detallada, con ejemplos y solución de errores: [`COMO-AGREGAR-PREGUNTAS.md`](COMO-AGREGAR-PREGUNTAS.md).

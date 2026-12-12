@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="ag-title">
+  <title id="ag-title">Avatar genérico</title>
+  <rect width="128" height="128" fill="#e3dceb"/>
+  <circle cx="64" cy="48" r="25" fill="#b9aec9"/>
+  <path d="M22 128c0-27 18-45 42-45s42 18 42 45z" fill="#8f83a3"/>
+</svg>

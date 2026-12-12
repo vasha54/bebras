@@ -2,23 +2,30 @@
    offline after the first visit. */
 "use strict";
 
-var CACHE_NAME = "bebras-sim-v1";
+var CACHE_NAME = "bebras-sim-v4";
 var CORE_ASSETS = [
   "./",
   "./index.html",
   "./editor.html",
+  "./desarrolladores.html",
   "./manifest.webmanifest",
   "./css/styles.css",
   "./data/categories.js",
   "./data/questions.js",
   "./data/questions-custom.js",
+  "./data/desarrolladores.js",
   "./js/engine.js",
   "./js/storage.js",
   "./js/app.js",
   "./js/editor.js",
+  "./js/desarrolladores.js",
   "./assets/icon.svg",
   "./assets/icon-192.png",
-  "./assets/icon-512.png"
+  "./assets/icon-512.png",
+  "./assets/avatares/avatar-generic.svg",
+  "./assets/avatares/avatar-1.svg",
+  "./assets/avatares/avatar-2.svg",
+  "./assets/avatares/avatar-3.svg"
 ];
 
 function offlineResponse() {

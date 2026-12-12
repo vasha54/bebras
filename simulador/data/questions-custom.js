@@ -1770,6 +1770,188 @@
         "src": "assets/preguntas/questions/add-jr-04.jpg",
         "alt": "Imagen de la misión original: Los guardaparque"
       }
+    },
+    {
+      "id": "add-sp-11",
+      "categories": [
+        "superpeques",
+        "peques"
+      ],
+      "difficulty": 2,
+      "title": "Tazones",
+      "prompt": "Tres hermanos quieren desayunar en 3 tazones del mismo diseño. La pila incluye tazones con muchos diseños diferentes y solo se pueden quitar desde la parte superior. ¿Cuál es la menor cantidad de tazones que se deben quitar para obtener 3 tazones del mismo diseño?",
+      "type": "single",
+      "options": [
+        {
+          "text": "13",
+          "correct": true
+        },
+        {
+          "text": "14",
+          "correct": false
+        },
+        {
+          "text": "15",
+          "correct": false
+        },
+        {
+          "text": "16",
+          "correct": false
+        }
+      ],
+      "explanation": "La pila tiene 16 tazones: los tazones naranjas ocupan las posiciones 1, 5 y 13. Ningún otro diseño completa sus tres ejemplares antes, así que hay que quitar 13 tazones para tener 3 naranjas.",
+      "source": "Bebras Cuba · Tazones",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sp-11.jpg",
+        "alt": "Pila de tazones de colores apilados en una cocina"
+      }
+    },
+    {
+      "id": "add-pq-11",
+      "categories": [
+        "peques"
+      ],
+      "difficulty": 2,
+      "title": "Paseo en triciclo",
+      "prompt": "Las ruedas del triciclo tienen dibujado el patrón ● ▶ ☆ ■ □. Al cruzar un charco, solo la rueda delantera va dejando huellas con ese patrón, en orden. Después de la huella ●, ¿qué cuatro figuras aparecerán?",
+      "type": "single",
+      "options": [
+        {
+          "text": "▷ ☆ ■ □",
+          "correct": false
+        },
+        {
+          "text": "▶ ★ □ ■",
+          "correct": false
+        },
+        {
+          "text": "▷ ★ □ ■",
+          "correct": false
+        },
+        {
+          "text": "▶ ☆ ■ □",
+          "correct": true
+        }
+      ],
+      "explanation": "El patrón se repite siempre en el mismo orden: después del círculo viene el triángulo relleno, luego la estrella hueca, el cuadrado relleno y el cuadrado hueco. Esa secuencia es la opción D.",
+      "source": "Bebras Cuba · Paseo en triciclo",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-pq-11.jpg",
+        "alt": "Triciclo con el patrón de figuras en la rueda y la huella que deja"
+      }
+    },
+    {
+      "id": "add-bn-11",
+      "categories": [
+        "benjamin"
+      ],
+      "difficulty": 2,
+      "title": "Jugo de naranja",
+      "prompt": "El castor Kamal puede beber de una botella solo si hay una botella con menos jugo inmediatamente a su izquierda y una botella con más jugo inmediatamente a su derecha. ¿De cuál de estas botellas puede beber Kamal?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Botella 2",
+          "correct": false
+        },
+        {
+          "text": "Botella 3",
+          "correct": false
+        },
+        {
+          "text": "Botella 4",
+          "correct": true
+        },
+        {
+          "text": "Botella 5",
+          "correct": false
+        }
+      ],
+      "explanation": "La botella 4 es la única que cumple las dos condiciones: a su izquierda, la botella 3 tiene menos jugo, y a su derecha, la botella 5 tiene más jugo. Las demás botellas fallan al menos una condición.",
+      "source": "Bebras Cuba · Jugo de naranja",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-bn-11.jpg",
+        "alt": "Diez botellas con distintos niveles de jugo de naranja"
+      }
+    },
+    {
+      "id": "add-jr-05",
+      "categories": [
+        "cadetes",
+        "junior"
+      ],
+      "difficulty": 2,
+      "title": "Creando números",
+      "prompt": "Olivia construyó una torre de 6 bloques: 7, 4, 5, 3, 6 y 5, de arriba hacia abajo. Saca los bloques uno por uno desde arriba y coloca cada uno a la izquierda o a la derecha del número que va formando. ¿Cuál opción muestra el menor número que puede formar?",
+      "type": "single",
+      "options": [
+        {
+          "text": "3 4 7 5 6 5",
+          "correct": true
+        },
+        {
+          "text": "7 3 4 6 5 5",
+          "correct": false
+        },
+        {
+          "text": "3 5 4 5 6 5",
+          "correct": false
+        },
+        {
+          "text": "6 5 7 4 3 5",
+          "correct": false
+        }
+      ],
+      "explanation": "Primero sale el 7. El 4 se coloca a la izquierda (47); el 5, a la derecha (475); el 3, a la izquierda (3475); el 6, a la derecha (34756); y el último 5, a la derecha (347565). Ese es el menor número posible.",
+      "source": "Bebras Cuba · Creando números",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-jr-05.jpg",
+        "alt": "Torre de seis bloques numerados de arriba hacia abajo: 7, 4, 5, 3, 6 y 5"
+      }
+    },
+    {
+      "id": "add-sn-11",
+      "categories": [
+        "senior"
+      ],
+      "difficulty": 2,
+      "title": "El cambio",
+      "prompt": "En una fila hay cinco tarjetas: castor, canguro, castor, canguro y castor. Puedes intercambiar dos tarjetas vecinas. ¿Cuántos intercambios se necesitan, como mínimo, para que todos los castores queden al comienzo y todos los canguros al final?",
+      "type": "single",
+      "options": [
+        {
+          "text": "2",
+          "correct": false
+        },
+        {
+          "text": "3",
+          "correct": true
+        },
+        {
+          "text": "4",
+          "correct": false
+        },
+        {
+          "text": "5",
+          "correct": false
+        }
+      ],
+      "explanation": "El canguro de la segunda posición debe pasar por delante de dos castores y el de la cuarta posición por delante de uno; en total hacen falta 3 intercambios, y con 3 es suficiente.",
+      "source": "Bebras Cuba · El cambio",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sn-11.jpg",
+        "alt": "Cinco tarjetas en fila: castor, canguro, castor, canguro y castor"
+      }
     }
   ]
 );
