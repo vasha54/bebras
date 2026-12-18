@@ -6,7 +6,10 @@
   var Engine = window.BebrasEngine;
   var Storage = window.BebrasStorage;
   var CATEGORIES = Array.isArray(window.BEBRAS_CATEGORIES) ? window.BEBRAS_CATEGORIES : [];
-  var MAX_QUESTIONS_PER_QUIZ = 20;
+  var APP_VERSION = typeof window.BEBRAS_APP_VERSION === "string" && window.BEBRAS_APP_VERSION.trim()
+    ? window.BEBRAS_APP_VERSION.trim()
+    : "desconocida";
+  var MAX_QUESTIONS_PER_QUIZ = 15;
   var main = document.getElementById("app");
   var finishDialog = document.getElementById("finish-dialog");
   var state = {
@@ -279,7 +282,10 @@
     var hero = h("section", "hero");
     hero.setAttribute("aria-labelledby", "view-title");
     var copy = h("div", "hero-copy");
+    var heroMeta = h("div", "hero-meta");
     var eyebrow = h("p", "hero-eyebrow", "🌿 Entrenamiento sin conexión");
+    var versionBadge = h("span", "version-badge", "Versión " + APP_VERSION);
+    append(heroMeta, eyebrow, versionBadge);
     var title = h("h1", "", "¡Desafía tu mente!");
     title.id = "view-title";
     title.tabIndex = -1;
@@ -292,7 +298,7 @@
     ["🎲 Preguntas al azar", "⏱️ Cronómetro", "✅ Revisión completa"].forEach(function (text) {
       features.appendChild(h("li", "", text));
     });
-    append(copy, eyebrow, title, lead, features);
+    append(copy, heroMeta, title, lead, features);
 
     var mascot = h("div", "hero-mascot");
     mascot.setAttribute("aria-hidden", "true");
@@ -485,13 +491,14 @@
       state.questionCount = Number(countSelect.value);
     });
     var countHint = h(
-      "p",
-      "field-hint",
-      selected
-        ? pool > MAX_QUESTIONS_PER_QUIZ
-          ? "Hay " + pluralQuestions(pool) + " disponibles; puedes elegir hasta 20 preguntas."
-          : "Hay " + pluralQuestions(pool) + " disponibles en esta categoría."
-        : "Primero elige una categoría."
+        "p",
+        "field-hint",
+        selected
+            ? pool > MAX_QUESTIONS_PER_QUIZ
+                ? "Hay " + pluralQuestions(pool) + " disponibles; puedes elegir hasta " +
+                MAX_QUESTIONS_PER_QUIZ + " preguntas."
+                : "Hay " + pluralQuestions(pool) + " disponibles en esta categoría."
+            : "Primero elige una categoría."
     );
     append(countField, countLabel, countSelect, countHint);
 

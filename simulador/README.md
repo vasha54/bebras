@@ -16,11 +16,12 @@ Para trabajar con las preguntas, abre `simulador/editor.html` desde el mismo nav
 |-------|----------------|
 | `index.html` | Aplicación del estudiante: inicio, quiz, resultados y revisión. |
 | `editor.html` | Editor local para crear, importar y exportar preguntas. |
+| `data/version.js` | Única variable de versión del simulador (`BEBRAS_APP_VERSION`). |
 | `data/questions.js` | Banco base de 36 preguntas originales. |
-| `data/questions-custom.js` | Preguntas importadas publicadas (48) y archivo que el editor puede generar. |
+| `data/questions-custom/` | Preguntas importadas publicadas (78) en un archivo `.js` por cada combinación exacta de categorías. |
 | `js/engine.js` | Motor puro: validación, mezcla, sesiones y puntuación. |
 | `sw.js` | Service worker para usar la aplicación sin conexión por HTTP(S). |
-| `tools/validate-questions.js` | Validador del banco y del archivo personalizado. |
+| `tools/validate-questions.js` | Validador del banco y de la carpeta personalizada. |
 
 ## Cómo lo usa el estudiante
 
@@ -33,6 +34,18 @@ Para trabajar con las preguntas, abre `simulador/editor.html` desde el mismo nav
 Las preguntas y el orden de las opciones se mezclan al azar. En las preguntas de varias respuestas, la corrección solo cuenta como correcta si se eligen exactamente las opciones correctas. Las preguntas sin responder cuentan como incorrectas.
 
 Si se cierra la pestaña, la simulación queda en pausa y aparece un aviso en la portada para continuar. El cronómetro sigue corriendo aunque la pestaña esté cerrada. Si el tiempo termina mientras la pestaña está abierta, la sesión se envía automáticamente; si vuelves después, el aviso de la portada te permite ver los resultados con el tiempo agotado.
+
+## Versión del simulador
+
+La versión se define en un único archivo, `data/version.js`:
+
+```js
+root.BEBRAS_APP_VERSION = "1.1.0";
+```
+
+- La vista principal del simulador la muestra como `Versión 1.1.0`.
+- Usa el formato `MAYOR.MENOR.PARCHE` y actualízala con cada cambio significativo.
+- El service worker toma el mismo valor para nombrar su caché, así que la copia sin conexión se renovará en la siguiente visita con conexión.
 
 ## Banco de preguntas
 
@@ -49,7 +62,18 @@ El banco base tiene **36 preguntas**, con esta distribución:
 
 Cada categoría incluye al menos una pregunta de varias respuestas con 5 o 6 opciones y 2 o más opciones correctas. Los identificadores del banco base van de `sp-01` a `sn-06`.
 
-Además, el archivo publicado `data/questions-custom.js` contiene **48 preguntas importadas** de las misiones de las carpetas por categoría. Sus identificadores son `add-sp-01…`, `add-pq-01…`, `add-bn-01…`, `add-cd-01…` y `add-sn-01…`. Los PDF originales usados fueron renombrados con el prefijo `add_simu_` en su misma carpeta. Con el banco publicado, los totales por categoría son SuperPeques 16, Peques 16, Benjamín 16, Cadetes 14, Junior 6 y Senior 16. Las imágenes de apoyo están en `assets/preguntas/questions/`.
+Además, la carpeta publicada `data/questions-custom/` contiene **78 preguntas importadas** de las misiones de las carpetas por categoría, para un total de **114 preguntas** (36 base + 78 personalizadas). Sus identificadores usan el prefijo `add-` (por ejemplo, `add-sp-01…`, `add-pq-01…`, `add-bn-01…`, `add-cd-01…`, `add-jr-01…`, `add-sn-01…` y `add-all-01`). Los PDF originales usados fueron renombrados con el prefijo `add_simu_` en su misma carpeta. Con el banco publicado, los totales por categoría son SuperPeques 20, Peques 21, Benjamín 20, Cadetes 20, Junior 17 y Senior 35; las categorías pueden sumar más que el total porque algunas preguntas pertenecen a varias. Las imágenes de apoyo están en `assets/preguntas/questions/`.
+
+### Organización de `data/questions-custom/`
+
+Cada archivo `.js` de la carpeta agrupa las preguntas con una combinación exacta de categorías:
+
+- Una sola categoría usa su id: `superpeques.js`, `peques.js`, `benjamin.js`, `cadetes.js`, `junior.js` y `senior.js`.
+- Varias categorías se unen con guiones en el orden canónico (`superpeques`, `peques`, `benjamin`, `cadetes`, `junior`, `senior`), por ejemplo `superpeques-peques.js`, `cadetes-junior.js` o `peques-benjamin-cadetes-junior.js`.
+- Las preguntas que pertenecen a las seis categorías van en `all.js`.
+- Todas las preguntas de un archivo deben tener exactamente el conjunto de categorías indicado por su nombre. El validador comprueba esta correspondencia.
+
+Los 13 archivos actuales son: `all.js`, `superpeques.js`, `peques.js`, `benjamin.js`, `cadetes.js`, `junior.js`, `senior.js`, `superpeques-peques.js`, `cadetes-junior.js`, `junior-senior.js`, `peques-benjamin-cadetes-junior.js`, `superpeques-peques-benjamin-cadetes.js` y `cadetes-junior-senior.js`. Cada uno se carga con una etiqueta `<script>` en `index.html` y `editor.html`, y está listado en `CORE_ASSETS` de `sw.js`.
 
 ## Equipo y créditos
 
@@ -88,19 +112,19 @@ window.BEBRAS_TEAM = {
 
 Guía detallada, con ejemplos y solución de errores: [`COMO-AGREGAR-PREGUNTAS.md`](COMO-AGREGAR-PREGUNTAS.md).
 
-El editor guarda los cambios **solo en el navegador actual**. Para que todos los estudiantes los vean, hay que publicar el archivo generado.
+El editor guarda los cambios **solo en el navegador actual**. Para que todos los estudiantes los vean, hay que publicar los archivos generados.
 
-> **Aviso:** `data/questions-custom.js` ya contiene las 48 preguntas importadas. El editor exporta solo las preguntas locales de ese navegador, así que reemplazar el archivo publicado sin más perdería las importadas. Haz antes una copia de respaldo o fusiona las preguntas en el archivo existente.
+> **Aviso:** `data/questions-custom/` ya contiene las 78 preguntas importadas. El editor exporta solo las preguntas locales de ese navegador y genera un archivo por cada combinación de categorías presente en ellas; copiar esos archivos sobre los existentes reemplazaría su contenido. Haz antes una copia de respaldo o fusiona las preguntas en los archivos existentes.
 
 1. Abre `editor.html` y completa el formulario.
 2. Guarda la pregunta y compruébala en la lista de preguntas locales.
-3. Pulsa **Exportar para publicar (.js)**. Se descarga `questions-custom.js`.
-4. Reemplaza `simulador/data/questions-custom.js` con ese archivo.
+3. Pulsa **Exportar para publicar (.js)**. Se descarga un archivo `.js` por cada combinación exacta de categorías (por ejemplo, `peques.js`, `superpeques-peques.js` o `all.js`).
+4. Copia los archivos descargados en `simulador/data/questions-custom/`, reemplazando los que correspondan. Si aparece una combinación que aún no tiene archivo, agrega su etiqueta `<script>` en `index.html` y `editor.html`, y la entrada correspondiente en `CORE_ASSETS` de `sw.js`.
 5. Valida y publica:
 
 ```bash
 node simulador/tools/validate-questions.js
-git add simulador/data/questions-custom.js
+git add simulador/data/questions-custom
 git commit -m "Add custom Bebras questions"
 git push
 ```
@@ -162,7 +186,7 @@ Desde la raíz del repositorio:
 node simulador/tools/validate-questions.js
 ```
 
-El comando comprueba categorías, 36 preguntas base, distribución 2/2/2, identificadores, fuentes, preguntas de varias respuestas y cobertura temática. También valida el archivo `data/questions-custom.js`. Sale con código `0` si todo está correcto y con código `1` si hay errores.
+El comando comprueba categorías, 36 preguntas base, distribución 2/2/2, identificadores, fuentes, preguntas de varias respuestas y cobertura temática. También carga y valida todos los archivos `.js` de la carpeta `data/questions-custom/`, incluida la correspondencia entre el nombre de cada archivo y el conjunto de categorías de sus preguntas. Sale con código `0` si todo está correcto y con código `1` si hay errores.
 
 ## Uso sin conexión y almacenamiento
 

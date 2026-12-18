@@ -40,13 +40,13 @@
 
       <section class="info-banner" aria-labelledby="info-title">
         <h2 id="info-title">Tus preguntas se guardan en ESTE navegador</h2>
-        <p>Para que todos los estudiantes las vean en GitHub Pages, exporta el archivo y reemplaza <code>simulador/data/questions-custom.js</code> en el repositorio.</p>
+        <p>Para que todos los estudiantes las vean en GitHub Pages, exporta los archivos y cópialos en la carpeta <code>simulador/data/questions-custom/</code> del repositorio.</p>
         <details>
           <summary>Cómo publicar las preguntas en 4 pasos</summary>
           <ol>
             <li>Guarda tus preguntas en esta página y comprueba que aparecen en la lista local.</li>
             <li>Pulsa <strong>Exportar para publicar (.js)</strong>.</li>
-            <li>Reemplaza <code>simulador/data/questions-custom.js</code> con el archivo descargado.</li>
+            <li>Reemplaza con los archivos descargados los archivos correspondientes de <code>simulador/data/questions-custom/</code>: hay un <code>.js</code> por cada combinación exacta de categorías (las seis categorías usan <code>all.js</code>).</li>
             <li>Guarda los cambios, haz commit y push. Antes de publicar, ejecuta <code>node simulador/tools/validate-questions.js</code>.</li>
           </ol>
         </details>
@@ -172,7 +172,7 @@
 
       <section class="panel" aria-labelledby="local-title">
         <h2 id="local-title">Preguntas locales</h2>
-        <p class="panel-lead" id="local-lead">Solo se muestran las preguntas guardadas en este navegador. No incluye el banco base ni el archivo publicado.</p>
+        <p class="panel-lead" id="local-lead">Solo se muestran las preguntas guardadas en este navegador. No incluye el banco base ni los archivos publicados.</p>
         <div class="form-grid">
           <div class="field">
             <label for="local-search">Buscar</label>
@@ -201,7 +201,7 @@
           <button type="button" class="btn btn-outline" id="export-json">Exportar copia (.json)</button>
           <button type="button" class="btn btn-ghost" id="copy-js">Copiar código para publicar</button>
         </div>
-        <p class="field-hint">El archivo .js se llama <code>questions-custom.js</code>. Reemplaza con él el archivo del repositorio y luego valida con <code>node simulador/tools/validate-questions.js</code>.</p>
+        <p class="field-hint">Se descarga un archivo <code>.js</code> por cada combinación exacta de categorías, en la carpeta <code>simulador/data/questions-custom/</code> (las seis categorías usan <code>all.js</code>). Copia los archivos en esa carpeta y luego valida con <code>node simulador/tools/validate-questions.js</code>.</p>
         <div id="export-message" class="form-message" role="status" hidden></div>
         <div class="import-row" style="margin-top: 16px;">
           <label class="field-label" for="import-file">Importar preguntas desde un archivo .json</label>
@@ -211,11 +211,11 @@
       </section>
 
       <section class="panel" aria-labelledby="summary-title">
-        <h2 id="summary-title">Banco base y archivo publicado</h2>
-        <p class="panel-lead">Resumen de solo lectura del banco que ya viene con el simulador y de las preguntas del archivo <code>questions-custom.js</code> cargado en esta página.</p>
+        <h2 id="summary-title">Banco base y archivos publicados</h2>
+        <p class="panel-lead">Resumen de solo lectura del banco que ya viene con el simulador y de las preguntas de la carpeta <code>simulador/data/questions-custom/</code> cargadas en esta página.</p>
         <ul id="bank-summary" class="summary-grid"></ul>
         <p class="readonly-note" id="bank-total"></p>
-        <p class="readonly-note">Este resumen no incluye las preguntas locales. Para publicarlas, expórtalas y reemplaza el archivo del repositorio.</p>
+        <p class="readonly-note">Este resumen no incluye las preguntas locales. Para publicarlas, expórtalas y colócalas en la carpeta <code>simulador/data/questions-custom/</code> del repositorio.</p>
       </section>
     </div>
   </main>
@@ -229,7 +229,19 @@
 
   <script src="data/categories.js"></script>
   <script src="data/questions.js"></script>
-  <script src="data/questions-custom.js"></script>
+  <script src="data/questions-custom/all.js"></script>
+  <script src="data/questions-custom/superpeques.js"></script>
+  <script src="data/questions-custom/peques.js"></script>
+  <script src="data/questions-custom/benjamin.js"></script>
+  <script src="data/questions-custom/cadetes.js"></script>
+  <script src="data/questions-custom/junior.js"></script>
+  <script src="data/questions-custom/senior.js"></script>
+  <script src="data/questions-custom/superpeques-peques.js"></script>
+  <script src="data/questions-custom/cadetes-junior.js"></script>
+  <script src="data/questions-custom/junior-senior.js"></script>
+  <script src="data/questions-custom/peques-benjamin-cadetes-junior.js"></script>
+  <script src="data/questions-custom/superpeques-peques-benjamin-cadetes.js"></script>
+  <script src="data/questions-custom/cadetes-junior-senior.js"></script>
   <script src="js/engine.js"></script>
   <script src="js/storage.js"></script>
   <script src="js/editor.js"></script>

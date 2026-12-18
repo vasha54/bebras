@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Organización de la competición — BebrasCuba 2026, Edición 5</title>
 <meta name="author" content="BebrasCuba · Edición 5">
-<meta name="description" content="Distribución de los 35 participantes en dos bloques de 45 minutos con el mínimo de computadoras.">
+<meta name="description" content="Distribución de los 35 participantes (31 en sede y 4 online) en dos bloques de 45 minutos, con 19 equipos aportados por los concursantes y pareo entre bloques. Evento: 6 de enero de 2027, Biblioteca Infantil «Gener del Monte», Sala de Artes.">
 <style>
 @page { size: A4; margin: 15mm 14mm 17mm 14mm; }
 * { box-sizing: border-box; }
@@ -19,23 +19,28 @@ body {
   color: #1e5aa8; font-size: 9pt; }
 .brand .dot { color: #e8491d; }
 .issue { color: #7b8794; font-size: 8.3pt; }
-h1 { font-size: 25pt; line-height: 1.12; margin: 16px 0 6px; color: #143a66; font-weight: 800; }
-.subtitle { font-size: 11.3pt; color: #4b5a6a; margin: 0 0 4px; max-width: 165mm; }
-h2 { font-size: 14.5pt; color: #143a66; margin: 18px 0 7px; font-weight: 800; }
+h1 { font-size: 24pt; line-height: 1.12; margin: 10px 0 5px; color: #143a66; font-weight: 800; }
+.subtitle { font-size: 11pt; color: #4b5a6a; margin: 0 0 4px; max-width: 168mm; }
+h2 { font-size: 14pt; color: #143a66; margin: 13px 0 6px; font-weight: 800; }
 .section-kicker { font-size: 8.5pt; letter-spacing: .12em; text-transform: uppercase;
   color: #e8491d; font-weight: 700; margin-top: 2px; }
-.lead { color: #52606d; font-size: 9.8pt; margin: 0 0 10px; }
-.metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 16px 0 4px; }
-.metric { background: #f2f6fb; border: 1px solid #dbe6f3; border-radius: 8px; padding: 9px 12px 8px; }
+.lead { color: #52606d; font-size: 9.8pt; margin: 0 0 8px; }
+.metrics { display: grid; grid-template-columns: repeat(5, 1fr); gap: 7px; margin: 12px 0 4px; }
+.metric { background: #f2f6fb; border: 1px solid #dbe6f3; border-radius: 8px; padding: 9px 10px 8px; }
 .metric.accent { background: #fdf1ec; border-color: #f4c9ba; }
 .metric .num { font-size: 20pt; font-weight: 800; color: #1e5aa8; line-height: 1; }
 .metric.accent .num { color: #c33f16; }
-.metric .lbl { font-size: 7.6pt; text-transform: uppercase; letter-spacing: .07em;
+.metric .lbl { font-size: 7.4pt; text-transform: uppercase; letter-spacing: .06em;
   color: #52606d; margin-top: 4px; }
+.event-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin: 8px 0 2px; }
+.event-item { background: #ffffff; border: 1px solid #dbe2ea; border-radius: 8px; padding: 8px 10px; }
+.event-item .k { font-size: 7.2pt; text-transform: uppercase; letter-spacing: .08em;
+  color: #7b8794; font-weight: 700; }
+.event-item .v { font-size: 9.2pt; font-weight: 700; color: #143a66; margin-top: 2px; }
 .org { margin: 6px 0 2px; }
 .org-root { width: fit-content; margin: 0 auto; background: #143a66; color: #fff;
   font-weight: 700; font-size: 9.6pt; border-radius: 7px; padding: 9px 18px; }
-.org-lines { display: block; width: 100%; height: 46px; margin: 0; }
+.org-lines { display: block; width: 100%; height: 40px; margin: 0; }
 .org-blocks { display: flex; gap: 18px; }
 .block-card { flex: 1; background: #fff; border: 1px solid #dbe2ea; border-top: 4px solid #1e5aa8;
   border-radius: 8px; padding: 11px 13px 10px; }
@@ -60,18 +65,45 @@ table.grid td.pc { font-weight: 700; color: #1e5aa8; }
 .tbl { width: 100%; border-collapse: collapse; margin-top: 4px; }
 .tbl th { background: #143a66; color: #fff; font-size: 8.1pt; letter-spacing: .04em;
   text-transform: uppercase; text-align: left; padding: 6px 8px; }
-.tbl td { padding: 5.5px 8px; border-bottom: .5pt solid #e2e8f0; font-size: 9.3pt; vertical-align: top; }
+.tbl td { padding: 5px 8px; border-bottom: .5pt solid #e2e8f0; font-size: 9.3pt; vertical-align: top; }
 .tbl tr:nth-child(even) td { background: #f7f9fc; }
 .tbl td.strong, .tbl .strong { font-weight: 700; }
 .tbl .muted { color: #7b8794; }
 .note { font-size: 8.4pt; color: #6b7785; margin: 8px 0 0; }
 .page-break { break-before: page; }
+.map-figure { margin: 5px 0 2px; break-inside: avoid; }
+.map-svg { display: block; width: 100%; height: auto; max-height: 104mm; margin: 0 auto; }
+.map-caption { font-size: 7.8pt; color: #6b7785; text-align: center; margin: 2px 0 4px; }
+.subhead { font-size: 10pt; color: #143a66; font-weight: 800; margin: 6px 0 3px; }
+.page-break h2 { margin-top: 6px; margin-bottom: 4px; }
+.page-break .lead { margin-bottom: 4px; }
+table.seats { width: 100%; border-collapse: collapse; margin-top: 2px; break-inside: avoid; }
+table.seats th { background: #143a66; color: #fff; font-size: 7.4pt; letter-spacing: .04em;
+  text-transform: uppercase; text-align: left; padding: 3px 5px; }
+table.seats td { padding: 3px 5px; border-bottom: .5pt solid #e2e8f0; vertical-align: top; }
+table.seats tr:nth-child(even) td { background: #f7f9fc; }
+table.seats .mesa-cell { width: 30mm; }
+table.seats .seat-cell { border-left: 3px solid #cbd5e1; font-size: 7.8pt; }
+table.seats .seat-cell strong { display: block; font-size: 8.2pt; line-height: 1.22; }
+table.seats .seat-cell .seat-meta { display: block; margin-top: 1px; color: #7b8794; font-size: 7pt; }
+table.seats .seat-cell.is-empty { color: #94a3b8; font-style: italic; }
+.seat-meta { display: block; color: #7b8794; font-size: 7.6pt; margin-top: 2px; }
+table.grid td.seat { width: 20mm; white-space: nowrap; font-size: 8.6pt; color: #52606d; }
 .roster-card { margin: 0 0 12px; break-inside: avoid; }
 .roster-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px; }
 .cat-pill { font-size: 9.2pt; padding: 3px 11px; }
 .roster-meta { font-size: 8.4pt; color: #7b8794; }
 .badge { font-size: 7.2pt; font-weight: 700; color: #a35c00; background: #fdf1dd;
   border-radius: 999px; padding: 1px 7px; margin-left: 3px; white-space: nowrap; }
+.badge.pc { color: #0b7a63; background: #e0f4ee; }
+.badge.nopc { color: #1e5aa8; background: #e4eef9; }
+.badge.online { color: #6d3f9e; background: #efe8f8; }
+.online-note { background: #f7f4fb; border-left: 4px solid #6d3f9e; border-radius: 0 7px 7px 0;
+  padding: 8px 11px; margin: 10px 0 4px; break-inside: avoid; }
+.online-title { display: block; font-weight: 800; color: #5b2f86; font-size: 8.8pt; margin-bottom: 2px; }
+.online-note p { margin: 0; font-size: 8.4pt; color: #4b5a6a; }
+.tbl.compact th { font-size: 7.8pt; padding: 5px 6px; }
+.tbl.compact td { font-size: 8.4pt; padding: 4px 6px; }
 .catdot { display: inline-block; width: 7px; height: 7px; border-radius: 50%;
   margin-right: 6px; vertical-align: 1px; }
 .check { margin: 4px 0 0; padding-left: 18px; }
@@ -81,6 +113,8 @@ table.grid td.pc { font-weight: 700; color: #1e5aa8; }
   padding: 10px 13px; margin: 14px 0 8px; break-inside: avoid; }
 .callout-title { font-weight: 800; color: #143a66; font-size: 9.8pt; margin-bottom: 3px; }
 .callout p { margin: 0; font-size: 9.2pt; }
+.callout.warning { background: #fff7ed; border-left-color: #c2410c; }
+.callout.warning .callout-title { color: #9a3412; }
 .footer-note { margin-top: 14px; padding-top: 7px; border-top: .5pt solid #d9e2ec;
   font-size: 7.8pt; color: #8a94a3; }
 </style>
@@ -90,17 +124,25 @@ table.grid td.pc { font-weight: 700; color: #1e5aa8; }
   <header class="masthead">
     <div class="brand-row">
       <div class="brand">BebrasCuba <span class="dot">·</span> 2026 <span class="dot">·</span> Edición 5</div>
-      <div class="issue">Informe de organización · 10 de diciembre de 2026</div>
+      <div class="issue">Informe de organización · 14 de diciembre de 2026</div>
     </div>
     <h1>Organización de la competición</h1>
-    <p class="subtitle">Distribución de los 35 participantes en dos bloques de 45 minutos, con el mínimo de computadoras.</p>
+    <p class="subtitle">Distribución de los 35 participantes (31 en sede + 4 online) en dos bloques de 45 minutos, con 19 equipos aportados por los concursantes y pareo entre bloques. Evento: miércoles 6 de enero de 2027, Biblioteca Infantil «Gener del Monte», Sala de Artes.</p>
   </header>
 
   <div class="metrics">
     <div class="metric"><div class="num">35</div><div class="lbl">Participantes</div></div>
-    <div class="metric"><div class="num">5</div><div class="lbl">Categorías</div></div>
-    <div class="metric"><div class="num">2</div><div class="lbl">Bloques de 45 min</div></div>
-    <div class="metric accent"><div class="num">18</div><div class="lbl">Computadoras como máximo</div></div>
+    <div class="metric"><div class="num">31</div><div class="lbl">En sede</div></div>
+    <div class="metric"><div class="num">4</div><div class="lbl">Online</div></div>
+    <div class="metric"><div class="num">19</div><div class="lbl">Equipos en sede</div></div>
+    <div class="metric accent"><div class="num">0</div><div class="lbl">Equipos adicionales</div></div>
+  </div>
+
+  <div class="event-grid">
+    <div class="event-item"><div class="k">Fecha</div><div class="v">Miércoles 6 de enero de 2027</div></div>
+    <div class="event-item"><div class="k">Sede</div><div class="v">Biblioteca Infantil «Gener del Monte»</div></div>
+    <div class="event-item"><div class="k">Sala</div><div class="v">Sala de Artes</div></div>
+    <div class="event-item"><div class="k">Capacidad</div><div class="v">6 mesas × 4 = 24 plazas</div></div>
   </div>
 
   <h2>Organigrama de la competición</h2>
@@ -117,9 +159,9 @@ table.grid td.pc { font-weight: 700; color: #1e5aa8; }
         <span class="block-name" style="color:#1e5aa8;">Bloque 1</span>
         <span class="block-time">09:30 – 10:15</span>
       </div>
-      <div class="block-stats"><strong>17</strong> estudiantes · <strong>17</strong> computadoras</div>
+      <div class="block-stats"><strong>17</strong> participantes · <strong>15</strong> en sede · <strong>2</strong> online</div>
       <div class="chips"><span class="chip" style="color:#a35c00;background:#fdf1dd;">Cadete · 5</span><span class="chip" style="color:#1e5aa8;background:#e4eef9;">Junior · 12</span></div>
-      <div class="block-foot">Equipos: PC-01 a PC-17 · 45 min</div>
+      <div class="block-foot">15 equipos en uso: 10 propios + 5 prestados · 45 min</div>
     </div>
       
     <div class="block-card" style="border-top-color:#e8491d;">
@@ -127,38 +169,44 @@ table.grid td.pc { font-weight: 700; color: #1e5aa8; }
         <span class="block-name" style="color:#e8491d;">Bloque 2</span>
         <span class="block-time">10:30 – 11:15</span>
       </div>
-      <div class="block-stats"><strong>18</strong> estudiantes · <strong>18</strong> computadoras</div>
+      <div class="block-stats"><strong>18</strong> participantes · <strong>16</strong> en sede · <strong>2</strong> online</div>
       <div class="chips"><span class="chip" style="color:#0b7a63;background:#e0f4ee;">Peque · 3</span><span class="chip" style="color:#3f7d1d;background:#e9f5de;">Benjamín · 3</span><span class="chip" style="color:#6d3f9e;background:#efe8f8;">Senior · 12</span></div>
-      <div class="block-foot">Equipos: PC-01 a PC-18 · 45 min</div>
+      <div class="block-foot">16 equipos en uso: 9 propios + 7 prestados · 45 min</div>
     </div>
     </div>
   </div>
 
   <h2>Distribución por bloques</h2>
-  <table class="tbl">
+  <table class="tbl compact">
     <thead>
-      <tr><th>Bloque</th><th>Categorías</th><th>Concursantes</th><th>Computadoras</th><th>Duración</th></tr>
+      <tr><th>Bloque</th><th>Categorías</th><th>Total</th><th>En sede</th><th>Online</th><th>Equipos en uso</th><th>Duración</th></tr>
     </thead>
     <tbody>
       <tr>
         <td class="strong">Bloque 1</td>
         <td>Cadete + Junior<br><span class="muted">Cadete (5) · Junior (12)</span></td>
         <td class="strong">17</td>
-        <td>PC-01 – PC-17 (17)</td>
+        <td>15</td>
+        <td>2</td>
+        <td>15 (10 propios + 5 prestados)</td>
         <td>45 min</td>
       </tr>
       <tr>
         <td class="strong">Bloque 2</td>
         <td>Peque + Benjamín + Senior<br><span class="muted">Peque (3) · Benjamín (3) · Senior (12)</span></td>
         <td class="strong">18</td>
-        <td>PC-01 – PC-18 (18)</td>
+        <td>16</td>
+        <td>2</td>
+        <td>16 (9 propios + 7 prestados)</td>
         <td>45 min</td>
       </tr>
       <tr>
         <td class="strong">Total</td>
         <td>5 categorías</td>
         <td class="strong">35</td>
-        <td>18 equipos (reutilizados)</td>
+        <td class="strong">31</td>
+        <td>4</td>
+        <td>19 equipos (12 compartidos)</td>
         <td>90 min</td>
       </tr>
     </tbody>
@@ -169,118 +217,236 @@ table.grid td.pc { font-weight: 700; color: #1e5aa8; }
     <thead><tr><th>Momento</th><th>Horario</th><th>Actividad</th><th>Duración</th></tr></thead>
     <tbody>
       <tr><td class="strong">Preparación</td><td>09:00 – 09:30</td><td>Apertura del local, encendido y verificación de los equipos</td><td>30 min</td></tr>
-      <tr><td class="strong">Bloque 1</td><td>09:30 – 10:15</td><td>Cadete + Junior compiten</td><td>45 min</td></tr>
+      <tr><td class="strong">Bloque 1</td><td>09:30 – 10:15</td><td>Cadete + Junior compiten (15 en sede + 2 online)</td><td>45 min</td></tr>
       <tr><td class="strong">Transición</td><td>10:15 – 10:30</td><td>Cierre de sesión, limpieza de equipos y verificación</td><td>15 min</td></tr>
-      <tr><td class="strong">Bloque 2</td><td>10:30 – 11:15</td><td>Peque + Benjamín + Senior compiten</td><td>45 min</td></tr>
+      <tr><td class="strong">Bloque 2</td><td>10:30 – 11:15</td><td>Peque + Benjamín + Senior compiten (16 en sede + 2 online)</td><td>45 min</td></tr>
     </tbody>
   </table>
-  <p class="note">El concurso comienza a las 09:30: los 30 minutos previos se reservan para la preparación del local. Horario de referencia, ajustable a la disponibilidad de la sede. La duración de cada bloque es fija: 45 minutos por estudiante. Los equipos se reutilizan en el bloque siguiente tras el cierre de sesión.</p>
+  <p class="note">Hora propuesta: 09:00. El concurso comienza a las 09:30 tras 30 min de preparación del local. Cada bloque dura 45 min y los equipos se reutilizan tras el cierre de sesión. Los participantes de Cárdenas compiten online desde su municipio y no ocupan mesa ni equipo en la sede.</p>
 
   <section class="page-break">
     <div class="section-kicker" style="color:#1e5aa8;">Bloque 1</div>
     <h2>Cadete y Junior</h2>
-    <p class="lead">09:30 – 10:15 · 17 estudiantes · computadoras PC-01 a PC-17 · 45 minutos</p>
+    <p class="lead">09:30 – 10:15 · 17 participantes (15 en sede + 2 online) · 15 equipos en uso · 45 minutos</p>
+    <figure class="map-figure">
+      <svg class="map-svg" viewBox="0 0 760 690" role="img" aria-label="Plano de mesas del bloque 1" font-family="Lato, Segoe UI, sans-serif"><rect x="18" y="18" width="724" height="654" rx="14" fill="#fbfcfe" stroke="#dbe2ea"/><text x="380" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#143a66">FRENTE · Pizarrón / Profesor ayudante</text><line x1="380" y1="64" x2="380" y2="660" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="7 7"/><text x="392" y="82" font-size="9" fill="#7b8794">Pasillo central</text><g><rect x="198" y="103" width="64" height="134" rx="10" fill="#ffffff" stroke="#a35c00" stroke-width="2"/><text x="230" y="168" text-anchor="middle" font-size="15" font-weight="800" fill="#a35c00">T1</text><text x="230" y="184" text-anchor="middle" font-size="8.5" fill="#52606d">Cadete · 4/4</text><circle cx="230" cy="84" r="11" fill="#fdf1dd" stroke="#a35c00" stroke-width="1.8"/><text x="230" y="87" text-anchor="middle" font-size="8" font-weight="700" fill="#a35c00">A</text><circle cx="284" cy="170" r="11" fill="#fdf1dd" stroke="#a35c00" stroke-width="1.8"/><text x="284" y="173" text-anchor="middle" font-size="8" font-weight="700" fill="#a35c00">B</text><circle cx="230" cy="256" r="11" fill="#fdf1dd" stroke="#a35c00" stroke-width="1.8"/><text x="230" y="259" text-anchor="middle" font-size="8" font-weight="700" fill="#a35c00">C</text><circle cx="176" cy="170" r="11" fill="#fdf1dd" stroke="#a35c00" stroke-width="1.8"/><text x="176" y="173" text-anchor="middle" font-size="8" font-weight="700" fill="#a35c00">D</text></g><g><rect x="463" y="138" width="134" height="64" rx="10" fill="#ffffff" stroke="#1e5aa8" stroke-width="2"/><text x="530" y="168" text-anchor="middle" font-size="15" font-weight="800" fill="#1e5aa8">T2</text><text x="530" y="184" text-anchor="middle" font-size="8.5" fill="#52606d">Junior · 4/4</text><circle cx="530" cy="116" r="11" fill="#e4eef9" stroke="#1e5aa8" stroke-width="1.8"/><text x="530" y="119" text-anchor="middle" font-size="8" font-weight="700" fill="#1e5aa8">A</text><circle cx="616" cy="170" r="11" fill="#e4eef9" stroke="#1e5aa8" stroke-width="1.8"/><text x="616" y="173" text-anchor="middle" font-size="8" font-weight="700" fill="#1e5aa8">B</text><circle cx="530" cy="224" r="11" fill="#e4eef9" stroke="#1e5aa8" stroke-width="1.8"/><text x="530" y="227" text-anchor="middle" font-size="8" font-weight="700" fill="#1e5aa8">C</text><circle cx="444" cy="170" r="11" fill="#e4eef9" stroke="#1e5aa8" stroke-width="1.8"/><text x="444" y="173" text-anchor="middle" font-size="8" font-weight="700" fill="#1e5aa8">D</text></g><g><rect x="163" y="338" width="134" height="64" rx="10" fill="#ffffff" stroke="#1e5aa8" stroke-width="2"/><text x="230" y="368" text-anchor="middle" font-size="15" font-weight="800" fill="#1e5aa8">T3</text><text x="230" y="384" text-anchor="middle" font-size="8.5" fill="#52606d">Junior · 4/4</text><circle cx="230" cy="316" r="11" fill="#e4eef9" stroke="#1e5aa8" stroke-width="1.8"/><text x="230" y="319" text-anchor="middle" font-size="8" font-weight="700" fill="#1e5aa8">A</text><circle cx="316" cy="370" r="11" fill="#e4eef9" stroke="#1e5aa8" stroke-width="1.8"/><text x="316" y="373" text-anchor="middle" font-size="8" font-weight="700" fill="#1e5aa8">B</text><circle cx="230" cy="424" r="11" fill="#e4eef9" stroke="#1e5aa8" stroke-width="1.8"/><text x="230" y="427" text-anchor="middle" font-size="8" font-weight="700" fill="#1e5aa8">C</text><circle cx="144" cy="370" r="11" fill="#e4eef9" stroke="#1e5aa8" stroke-width="1.8"/><text x="144" y="373" text-anchor="middle" font-size="8" font-weight="700" fill="#1e5aa8">D</text></g><g><rect x="498" y="303" width="64" height="134" rx="10" fill="#ffffff" stroke="#1e5aa8" stroke-width="2"/><text x="530" y="368" text-anchor="middle" font-size="15" font-weight="800" fill="#1e5aa8">T4</text><text x="530" y="384" text-anchor="middle" font-size="8.5" fill="#52606d">Junior · 3/4</text><circle cx="530" cy="284" r="11" fill="#e4eef9" stroke="#1e5aa8" stroke-width="1.8"/><text x="530" y="287" text-anchor="middle" font-size="8" font-weight="700" fill="#1e5aa8">A</text><circle cx="584" cy="370" r="11" fill="#e4eef9" stroke="#1e5aa8" stroke-width="1.8"/><text x="584" y="373" text-anchor="middle" font-size="8" font-weight="700" fill="#1e5aa8">B</text><circle cx="530" cy="456" r="11" fill="#e4eef9" stroke="#1e5aa8" stroke-width="1.8"/><text x="530" y="459" text-anchor="middle" font-size="8" font-weight="700" fill="#1e5aa8">C</text><circle cx="476" cy="370" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="476" y="373" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">D</text></g><g><rect x="198" y="503" width="64" height="134" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 4"/><text x="230" y="568" text-anchor="middle" font-size="15" font-weight="800" fill="#7b8794">T5</text><text x="230" y="584" text-anchor="middle" font-size="8.5" fill="#52606d">Libre</text><circle cx="230" cy="484" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="230" y="487" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">A</text><circle cx="284" cy="570" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="284" y="573" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">B</text><circle cx="230" cy="656" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="230" y="659" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">C</text><circle cx="176" cy="570" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="176" y="573" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">D</text></g><g><rect x="463" y="538" width="134" height="64" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 4"/><text x="530" y="568" text-anchor="middle" font-size="15" font-weight="800" fill="#7b8794">T6</text><text x="530" y="584" text-anchor="middle" font-size="8.5" fill="#52606d">Libre</text><circle cx="530" cy="516" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="530" y="519" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">A</text><circle cx="616" cy="570" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="616" y="573" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">B</text><circle cx="530" cy="624" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="530" y="627" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">C</text><circle cx="444" cy="570" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="444" y="573" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">D</text></g></svg>
+      <figcaption class="map-caption">Plano del Bloque 1: el color indica la categoría; los asientos vacíos tienen línea discontinua. T1, T4 y T5 están rotadas 90°.</figcaption>
+    </figure>
+    <h3 class="subhead">Ubicación por mesa y asiento</h3>
     
-    <section class="roster-card">
-      <div class="roster-head">
-        <span class="cat-pill" style="color:#a35c00;background:#fdf1dd;">Cadete</span>
-        <span class="roster-meta">5 estudiantes · PC-01 a PC-05</span>
-      </div>
-      <table class="grid">
-        <thead><tr><th class="pc">PC</th><th>Estudiante</th></tr></thead>
-        <tbody><tr><td class="pc">PC-01</td><td>César Javier Pascual Ramírez <span class="badge">Cárdenas</span></td></tr><tr><td class="pc">PC-02</td><td>Félix Lázaro Suárez Feria</td></tr><tr><td class="pc">PC-03</td><td>Jorge Emilio Socorro Zamora</td></tr><tr><td class="pc">PC-04</td><td>Samuel Peñate Hurtado</td></tr><tr><td class="pc">PC-05</td><td>Sofía Valdés La Rosa</td></tr></tbody>
-      </table>
-    </section>
-    <section class="roster-card">
-      <div class="roster-head">
-        <span class="cat-pill" style="color:#1e5aa8;background:#e4eef9;">Junior</span>
-        <span class="roster-meta">12 estudiantes · PC-06 a PC-17</span>
-      </div>
-      <table class="grid">
-        <thead><tr><th class="pc">PC</th><th>Estudiante</th></tr></thead>
-        <tbody><tr><td class="pc">PC-06</td><td>Abel Eduardo Suarez Hernández</td></tr><tr><td class="pc">PC-07</td><td>Andrés David Becerra Alzugaray</td></tr><tr><td class="pc">PC-08</td><td>César Yoel Hernández Amaro <span class="badge">Cárdenas</span></td></tr><tr><td class="pc">PC-09</td><td>Gerardo David Almira García</td></tr><tr><td class="pc">PC-10</td><td>Gerardo Gutierrez Scull</td></tr><tr><td class="pc">PC-11</td><td>Isabela Reyes Montejo</td></tr><tr><td class="pc">PC-12</td><td>Javier Jiménez Leiva</td></tr><tr><td class="pc">PC-13</td><td>Johamed González García</td></tr><tr><td class="pc">PC-14</td><td>Laritza Medina Cruzata</td></tr><tr><td class="pc">PC-15</td><td>Raydel Hernandez Amaro</td></tr><tr><td class="pc">PC-16</td><td>Ronald Sotolongo Rosabal</td></tr><tr><td class="pc">PC-17</td><td>Verónica Toledo Alfonso</td></tr></tbody>
-      </table>
-    </section>
+    <table class="seats">
+      <thead><tr><th class="mesa-cell">Mesa</th><th>Asiento A</th><th>Asiento B</th><th>Asiento C</th><th>Asiento D</th></tr></thead>
+      <tbody><tr><td class="mesa-cell"><strong>T1</strong><span class="seat-meta">Fila 1 · Columna 1<br>Rotada 90°</span></td><td class="seat-cell" style="border-left-color:#a35c00;"><strong>Félix Lázaro Suárez Feria <span class="badge nopc">PC prestada</span></strong><span class="seat-meta">Cadete · E-11 · de Marco Peñate Hurtado (B2)</span></td><td class="seat-cell" style="border-left-color:#a35c00;"><strong>Jorge Emilio Socorro Zamora <span class="badge nopc">PC prestada</span></strong><span class="seat-meta">Cadete · E-12 · de Cesár Abraham Betancourt Pérez (B2)</span></td><td class="seat-cell" style="border-left-color:#a35c00;"><strong>Samuel Peñate Hurtado <span class="badge nopc">PC prestada</span></strong><span class="seat-meta">Cadete · E-13 · de Felix Noel Padrón Gutiérrez (B2)</span></td><td class="seat-cell" style="border-left-color:#a35c00;"><strong>Sofía Valdés La Rosa <span class="badge nopc">PC prestada</span></strong><span class="seat-meta">Cadete · E-14 · de Gilberto Arencibia González (B2)</span></td></tr><tr><td class="mesa-cell"><strong>T2</strong><span class="seat-meta">Fila 1 · Columna 2<br>Normal</span></td><td class="seat-cell" style="border-left-color:#1e5aa8;"><strong>Abel Eduardo Suarez Hernández</strong><span class="seat-meta">Junior · E-01 · PC propia</span></td><td class="seat-cell" style="border-left-color:#1e5aa8;"><strong>Andrés David Becerra Alzugaray</strong><span class="seat-meta">Junior · E-02 · PC propia</span></td><td class="seat-cell" style="border-left-color:#1e5aa8;"><strong>Gerardo David Almira García</strong><span class="seat-meta">Junior · E-03 · PC propia</span></td><td class="seat-cell" style="border-left-color:#1e5aa8;"><strong>Gerardo Gutierrez Scull</strong><span class="seat-meta">Junior · E-04 · PC propia</span></td></tr><tr><td class="mesa-cell"><strong>T3</strong><span class="seat-meta">Fila 2 · Columna 1<br>Normal</span></td><td class="seat-cell" style="border-left-color:#1e5aa8;"><strong>Isabela Reyes Montejo <span class="badge nopc">PC prestada</span></strong><span class="seat-meta">Junior · E-15 · de Jean Carlos Isla Bacallao (B2)</span></td><td class="seat-cell" style="border-left-color:#1e5aa8;"><strong>Javier Jiménez Leiva</strong><span class="seat-meta">Junior · E-05 · PC propia</span></td><td class="seat-cell" style="border-left-color:#1e5aa8;"><strong>Johamed González García</strong><span class="seat-meta">Junior · E-06 · PC propia</span></td><td class="seat-cell" style="border-left-color:#1e5aa8;"><strong>Laritza Medina Cruzata</strong><span class="seat-meta">Junior · E-07 · PC propia</span></td></tr><tr><td class="mesa-cell"><strong>T4</strong><span class="seat-meta">Fila 2 · Columna 2<br>Rotada 90°</span></td><td class="seat-cell" style="border-left-color:#1e5aa8;"><strong>Raydel Hernandez Amaro</strong><span class="seat-meta">Junior · E-08 · PC propia</span></td><td class="seat-cell" style="border-left-color:#1e5aa8;"><strong>Ronald Sotolongo Rosabal</strong><span class="seat-meta">Junior · E-09 · PC propia</span></td><td class="seat-cell" style="border-left-color:#1e5aa8;"><strong>Verónica Toledo Alfonso</strong><span class="seat-meta">Junior · E-10 · PC propia</span></td><td class="seat-cell is-empty">Libre</td></tr><tr><td class="mesa-cell"><strong>T5</strong><span class="seat-meta">Fila 3 · Columna 1<br>Rotada 90°</span></td><td class="seat-cell is-empty">Libre</td><td class="seat-cell is-empty">Libre</td><td class="seat-cell is-empty">Libre</td><td class="seat-cell is-empty">Libre</td></tr><tr><td class="mesa-cell"><strong>T6</strong><span class="seat-meta">Fila 3 · Columna 2<br>Normal</span></td><td class="seat-cell is-empty">Libre</td><td class="seat-cell is-empty">Libre</td><td class="seat-cell is-empty">Libre</td><td class="seat-cell is-empty">Libre</td></tr></tbody>
+    </table>
+    
+    <div class="online-note">
+      <span class="online-title">Participantes online desde Cárdenas</span>
+      <p>César Javier Pascual Ramírez (Cadete) · César Yoel Hernández Amaro (Junior). Compiten de forma remota y no ocupan mesa ni equipo en la sede.</p>
+    </div>
   </section>
 
   <section class="page-break">
     <div class="section-kicker" style="color:#e8491d;">Bloque 2</div>
     <h2>Peque y Benjamín y Senior</h2>
-    <p class="lead">10:30 – 11:15 · 18 estudiantes · computadoras PC-01 a PC-18 · 45 minutos</p>
+    <p class="lead">10:30 – 11:15 · 18 participantes (16 en sede + 2 online) · 16 equipos en uso · 45 minutos</p>
+    <figure class="map-figure">
+      <svg class="map-svg" viewBox="0 0 760 690" role="img" aria-label="Plano de mesas del bloque 2" font-family="Lato, Segoe UI, sans-serif"><rect x="18" y="18" width="724" height="654" rx="14" fill="#fbfcfe" stroke="#dbe2ea"/><text x="380" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#143a66">FRENTE · Pizarrón / Profesor ayudante</text><line x1="380" y1="64" x2="380" y2="660" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="7 7"/><text x="392" y="82" font-size="9" fill="#7b8794">Pasillo central</text><g><rect x="198" y="103" width="64" height="134" rx="10" fill="#ffffff" stroke="#0b7a63" stroke-width="2"/><text x="230" y="168" text-anchor="middle" font-size="15" font-weight="800" fill="#0b7a63">T1</text><text x="230" y="184" text-anchor="middle" font-size="8.5" fill="#52606d">Peque · 3/4</text><circle cx="230" cy="84" r="11" fill="#e0f4ee" stroke="#0b7a63" stroke-width="1.8"/><text x="230" y="87" text-anchor="middle" font-size="8" font-weight="700" fill="#0b7a63">A</text><circle cx="284" cy="170" r="11" fill="#e0f4ee" stroke="#0b7a63" stroke-width="1.8"/><text x="284" y="173" text-anchor="middle" font-size="8" font-weight="700" fill="#0b7a63">B</text><circle cx="230" cy="256" r="11" fill="#e0f4ee" stroke="#0b7a63" stroke-width="1.8"/><text x="230" y="259" text-anchor="middle" font-size="8" font-weight="700" fill="#0b7a63">C</text><circle cx="176" cy="170" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="176" y="173" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">D</text></g><g><rect x="463" y="138" width="134" height="64" rx="10" fill="#ffffff" stroke="#3f7d1d" stroke-width="2"/><text x="530" y="168" text-anchor="middle" font-size="15" font-weight="800" fill="#3f7d1d">T2</text><text x="530" y="184" text-anchor="middle" font-size="8.5" fill="#52606d">Benjamín · 3/4</text><circle cx="530" cy="116" r="11" fill="#e9f5de" stroke="#3f7d1d" stroke-width="1.8"/><text x="530" y="119" text-anchor="middle" font-size="8" font-weight="700" fill="#3f7d1d">A</text><circle cx="616" cy="170" r="11" fill="#e9f5de" stroke="#3f7d1d" stroke-width="1.8"/><text x="616" y="173" text-anchor="middle" font-size="8" font-weight="700" fill="#3f7d1d">B</text><circle cx="530" cy="224" r="11" fill="#e9f5de" stroke="#3f7d1d" stroke-width="1.8"/><text x="530" y="227" text-anchor="middle" font-size="8" font-weight="700" fill="#3f7d1d">C</text><circle cx="444" cy="170" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="444" y="173" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">D</text></g><g><rect x="163" y="338" width="134" height="64" rx="10" fill="#ffffff" stroke="#6d3f9e" stroke-width="2"/><text x="230" y="368" text-anchor="middle" font-size="15" font-weight="800" fill="#6d3f9e">T3</text><text x="230" y="384" text-anchor="middle" font-size="8.5" fill="#52606d">Senior · 4/4</text><circle cx="230" cy="316" r="11" fill="#efe8f8" stroke="#6d3f9e" stroke-width="1.8"/><text x="230" y="319" text-anchor="middle" font-size="8" font-weight="700" fill="#6d3f9e">A</text><circle cx="316" cy="370" r="11" fill="#efe8f8" stroke="#6d3f9e" stroke-width="1.8"/><text x="316" y="373" text-anchor="middle" font-size="8" font-weight="700" fill="#6d3f9e">B</text><circle cx="230" cy="424" r="11" fill="#efe8f8" stroke="#6d3f9e" stroke-width="1.8"/><text x="230" y="427" text-anchor="middle" font-size="8" font-weight="700" fill="#6d3f9e">C</text><circle cx="144" cy="370" r="11" fill="#efe8f8" stroke="#6d3f9e" stroke-width="1.8"/><text x="144" y="373" text-anchor="middle" font-size="8" font-weight="700" fill="#6d3f9e">D</text></g><g><rect x="498" y="303" width="64" height="134" rx="10" fill="#ffffff" stroke="#6d3f9e" stroke-width="2"/><text x="530" y="368" text-anchor="middle" font-size="15" font-weight="800" fill="#6d3f9e">T4</text><text x="530" y="384" text-anchor="middle" font-size="8.5" fill="#52606d">Senior · 4/4</text><circle cx="530" cy="284" r="11" fill="#efe8f8" stroke="#6d3f9e" stroke-width="1.8"/><text x="530" y="287" text-anchor="middle" font-size="8" font-weight="700" fill="#6d3f9e">A</text><circle cx="584" cy="370" r="11" fill="#efe8f8" stroke="#6d3f9e" stroke-width="1.8"/><text x="584" y="373" text-anchor="middle" font-size="8" font-weight="700" fill="#6d3f9e">B</text><circle cx="530" cy="456" r="11" fill="#efe8f8" stroke="#6d3f9e" stroke-width="1.8"/><text x="530" y="459" text-anchor="middle" font-size="8" font-weight="700" fill="#6d3f9e">C</text><circle cx="476" cy="370" r="11" fill="#efe8f8" stroke="#6d3f9e" stroke-width="1.8"/><text x="476" y="373" text-anchor="middle" font-size="8" font-weight="700" fill="#6d3f9e">D</text></g><g><rect x="198" y="503" width="64" height="134" rx="10" fill="#ffffff" stroke="#6d3f9e" stroke-width="2"/><text x="230" y="568" text-anchor="middle" font-size="15" font-weight="800" fill="#6d3f9e">T5</text><text x="230" y="584" text-anchor="middle" font-size="8.5" fill="#52606d">Senior · 2/4</text><circle cx="230" cy="484" r="11" fill="#efe8f8" stroke="#6d3f9e" stroke-width="1.8"/><text x="230" y="487" text-anchor="middle" font-size="8" font-weight="700" fill="#6d3f9e">A</text><circle cx="284" cy="570" r="11" fill="#efe8f8" stroke="#6d3f9e" stroke-width="1.8"/><text x="284" y="573" text-anchor="middle" font-size="8" font-weight="700" fill="#6d3f9e">B</text><circle cx="230" cy="656" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="230" y="659" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">C</text><circle cx="176" cy="570" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="176" y="573" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">D</text></g><g><rect x="463" y="538" width="134" height="64" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 4"/><text x="530" y="568" text-anchor="middle" font-size="15" font-weight="800" fill="#7b8794">T6</text><text x="530" y="584" text-anchor="middle" font-size="8.5" fill="#52606d">Libre</text><circle cx="530" cy="516" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="530" y="519" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">A</text><circle cx="616" cy="570" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="616" y="573" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">B</text><circle cx="530" cy="624" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="530" y="627" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">C</text><circle cx="444" cy="570" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="3 3"/><text x="444" y="573" text-anchor="middle" font-size="8" font-weight="700" fill="#94a3b8">D</text></g></svg>
+      <figcaption class="map-caption">Plano del Bloque 2: el color indica la categoría; los asientos vacíos tienen línea discontinua. T1, T4 y T5 están rotadas 90°.</figcaption>
+    </figure>
+    <h3 class="subhead">Ubicación por mesa y asiento</h3>
     
-    <section class="roster-card">
-      <div class="roster-head">
-        <span class="cat-pill" style="color:#0b7a63;background:#e0f4ee;">Peque</span>
-        <span class="roster-meta">3 estudiantes · PC-01 a PC-03</span>
-      </div>
-      <table class="grid">
-        <thead><tr><th class="pc">PC</th><th>Estudiante</th></tr></thead>
-        <tbody><tr><td class="pc">PC-01</td><td>Ciann Noe Barrios Medina</td></tr><tr><td class="pc">PC-02</td><td>Darianny de la Caridad Piloto Dorta</td></tr><tr><td class="pc">PC-03</td><td>Yansiel Isla Bacallao</td></tr></tbody>
-      </table>
-    </section>
-    <section class="roster-card">
-      <div class="roster-head">
-        <span class="cat-pill" style="color:#3f7d1d;background:#e9f5de;">Benjamín</span>
-        <span class="roster-meta">3 estudiantes · PC-04 a PC-06</span>
-      </div>
-      <table class="grid">
-        <thead><tr><th class="pc">PC</th><th>Estudiante</th></tr></thead>
-        <tbody><tr><td class="pc">PC-04</td><td>Anthony Williams Cardenas Bermúdez</td></tr><tr><td class="pc">PC-05</td><td>Christian Alejandro Rodríguez Dueñas</td></tr><tr><td class="pc">PC-06</td><td>Marco Peñate Hurtado</td></tr></tbody>
-      </table>
-    </section>
-    <section class="roster-card">
-      <div class="roster-head">
-        <span class="cat-pill" style="color:#6d3f9e;background:#efe8f8;">Senior</span>
-        <span class="roster-meta">12 estudiantes · PC-07 a PC-18</span>
-      </div>
-      <table class="grid">
-        <thead><tr><th class="pc">PC</th><th>Estudiante</th></tr></thead>
-        <tbody><tr><td class="pc">PC-07</td><td>Ángel Luis Hernández Rodríguez</td></tr><tr><td class="pc">PC-08</td><td>Cesár Abraham Betancourt Pérez</td></tr><tr><td class="pc">PC-09</td><td>Daniel Eduardo Armas Torres <span class="badge">Cárdenas</span></td></tr><tr><td class="pc">PC-10</td><td>Diego Ernesto Acosta Castro <span class="badge">Cárdenas</span></td></tr><tr><td class="pc">PC-11</td><td>Felix Noel Padrón Gutiérrez</td></tr><tr><td class="pc">PC-12</td><td>Gilberto Arencibia González</td></tr><tr><td class="pc">PC-13</td><td>Jean Carlos Isla Bacallao</td></tr><tr><td class="pc">PC-14</td><td>Leinier Pérez Martínez</td></tr><tr><td class="pc">PC-15</td><td>Leomar Nuñez Hernández</td></tr><tr><td class="pc">PC-16</td><td>Leonardo Carmona Naranjo</td></tr><tr><td class="pc">PC-17</td><td>Ronelvys Fuentes Sánchez</td></tr><tr><td class="pc">PC-18</td><td>Roynel Alejandro Guzmán Núñez</td></tr></tbody>
-      </table>
-    </section>
+    <table class="seats">
+      <thead><tr><th class="mesa-cell">Mesa</th><th>Asiento A</th><th>Asiento B</th><th>Asiento C</th><th>Asiento D</th></tr></thead>
+      <tbody><tr><td class="mesa-cell"><strong>T1</strong><span class="seat-meta">Fila 1 · Columna 1<br>Rotada 90°</span></td><td class="seat-cell" style="border-left-color:#0b7a63;"><strong>Ciann Noe Barrios Medina <span class="badge nopc">PC prestada</span></strong><span class="seat-meta">Peque · E-01 · de Abel Eduardo Suarez Hernández (B1)</span></td><td class="seat-cell" style="border-left-color:#0b7a63;"><strong>Darianny de la Caridad Piloto Dorta <span class="badge nopc">PC prestada</span></strong><span class="seat-meta">Peque · E-02 · de Andrés David Becerra Alzugaray (B1)</span></td><td class="seat-cell" style="border-left-color:#0b7a63;"><strong>Yansiel Isla Bacallao <span class="badge nopc">PC prestada</span></strong><span class="seat-meta">Peque · E-03 · de Gerardo David Almira García (B1)</span></td><td class="seat-cell is-empty">Libre</td></tr><tr><td class="mesa-cell"><strong>T2</strong><span class="seat-meta">Fila 1 · Columna 2<br>Normal</span></td><td class="seat-cell" style="border-left-color:#3f7d1d;"><strong>Anthony Williams Cardenas Bermúdez <span class="badge nopc">PC prestada</span></strong><span class="seat-meta">Benjamín · E-04 · de Gerardo Gutierrez Scull (B1)</span></td><td class="seat-cell" style="border-left-color:#3f7d1d;"><strong>Christian Alejandro Rodríguez Dueñas <span class="badge nopc">PC prestada</span></strong><span class="seat-meta">Benjamín · E-08 · de Raydel Hernandez Amaro (B1)</span></td><td class="seat-cell" style="border-left-color:#3f7d1d;"><strong>Marco Peñate Hurtado</strong><span class="seat-meta">Benjamín · E-11 · PC propia</span></td><td class="seat-cell is-empty">Libre</td></tr><tr><td class="mesa-cell"><strong>T3</strong><span class="seat-meta">Fila 2 · Columna 1<br>Normal</span></td><td class="seat-cell" style="border-left-color:#6d3f9e;"><strong>Ángel Luis Hernández Rodríguez <span class="badge nopc">PC prestada</span></strong><span class="seat-meta">Senior · E-05 · de Javier Jiménez Leiva (B1)</span></td><td class="seat-cell" style="border-left-color:#6d3f9e;"><strong>Cesár Abraham Betancourt Pérez</strong><span class="seat-meta">Senior · E-12 · PC propia</span></td><td class="seat-cell" style="border-left-color:#6d3f9e;"><strong>Felix Noel Padrón Gutiérrez</strong><span class="seat-meta">Senior · E-13 · PC propia</span></td><td class="seat-cell" style="border-left-color:#6d3f9e;"><strong>Gilberto Arencibia González</strong><span class="seat-meta">Senior · E-14 · PC propia</span></td></tr><tr><td class="mesa-cell"><strong>T4</strong><span class="seat-meta">Fila 2 · Columna 2<br>Rotada 90°</span></td><td class="seat-cell" style="border-left-color:#6d3f9e;"><strong>Jean Carlos Isla Bacallao</strong><span class="seat-meta">Senior · E-15 · PC propia</span></td><td class="seat-cell" style="border-left-color:#6d3f9e;"><strong>Leinier Pérez Martínez <span class="badge nopc">PC prestada</span></strong><span class="seat-meta">Senior · E-09 · de Ronald Sotolongo Rosabal (B1)</span></td><td class="seat-cell" style="border-left-color:#6d3f9e;"><strong>Leomar Nuñez Hernández</strong><span class="seat-meta">Senior · E-16 · PC propia</span></td><td class="seat-cell" style="border-left-color:#6d3f9e;"><strong>Leonardo Carmona Naranjo</strong><span class="seat-meta">Senior · E-17 · PC propia</span></td></tr><tr><td class="mesa-cell"><strong>T5</strong><span class="seat-meta">Fila 3 · Columna 1<br>Rotada 90°</span></td><td class="seat-cell" style="border-left-color:#6d3f9e;"><strong>Ronelvys Fuentes Sánchez</strong><span class="seat-meta">Senior · E-18 · PC propia</span></td><td class="seat-cell" style="border-left-color:#6d3f9e;"><strong>Roynel Alejandro Guzmán Núñez</strong><span class="seat-meta">Senior · E-19 · PC propia</span></td><td class="seat-cell is-empty">Libre</td><td class="seat-cell is-empty">Libre</td></tr><tr><td class="mesa-cell"><strong>T6</strong><span class="seat-meta">Fila 3 · Columna 2<br>Normal</span></td><td class="seat-cell is-empty">Libre</td><td class="seat-cell is-empty">Libre</td><td class="seat-cell is-empty">Libre</td><td class="seat-cell is-empty">Libre</td></tr></tbody>
+    </table>
+    
+    <div class="online-note">
+      <span class="online-title">Participantes online desde Cárdenas</span>
+      <p>Daniel Eduardo Armas Torres (Senior) · Diego Ernesto Acosta Castro (Senior). Compiten de forma remota y no ocupan mesa ni equipo en la sede.</p>
+    </div>
+  </section>
+
+  <section class="page-break">
+    <div class="section-kicker">Equipos</div>
+    <h2>Pareo de equipos entre bloques</h2>
+    <p class="lead">Los estudiantes sin PC reciben en préstamo el equipo de un estudiante del bloque contrario. Se priorizó la mesa más cercana para reducir el traslado entre mesas.</p>
+    <table class="tbl">
+      <thead><tr><th>Equipo</th><th>Dueño</th><th>Ubicación</th><th>Receptor</th><th>Ubicación</th><th>Traslado</th></tr></thead>
+      <tbody>
+      <tr>
+        <td class="strong">E-11</td>
+        <td>Marco Peñate Hurtado<br><span class="muted">Benjamín</span></td>
+        <td>B2 · T2C</td>
+        <td>Félix Lázaro Suárez Feria<br><span class="muted">Cadete</span></td>
+        <td>B1 · T1A</td>
+        <td>Mesa contigua</td>
+      </tr>
+      <tr>
+        <td class="strong">E-12</td>
+        <td>Cesár Abraham Betancourt Pérez<br><span class="muted">Senior</span></td>
+        <td>B2 · T3B</td>
+        <td>Jorge Emilio Socorro Zamora<br><span class="muted">Cadete</span></td>
+        <td>B1 · T1B</td>
+        <td>Mesa contigua</td>
+      </tr>
+      <tr>
+        <td class="strong">E-13</td>
+        <td>Felix Noel Padrón Gutiérrez<br><span class="muted">Senior</span></td>
+        <td>B2 · T3C</td>
+        <td>Samuel Peñate Hurtado<br><span class="muted">Cadete</span></td>
+        <td>B1 · T1C</td>
+        <td>Mesa contigua</td>
+      </tr>
+      <tr>
+        <td class="strong">E-14</td>
+        <td>Gilberto Arencibia González<br><span class="muted">Senior</span></td>
+        <td>B2 · T3D</td>
+        <td>Sofía Valdés La Rosa<br><span class="muted">Cadete</span></td>
+        <td>B1 · T1D</td>
+        <td>Mesa contigua</td>
+      </tr>
+      <tr>
+        <td class="strong">E-15</td>
+        <td>Jean Carlos Isla Bacallao<br><span class="muted">Senior</span></td>
+        <td>B2 · T4A</td>
+        <td>Isabela Reyes Montejo<br><span class="muted">Junior</span></td>
+        <td>B1 · T3A</td>
+        <td>Mesa contigua</td>
+      </tr>
+      <tr>
+        <td class="strong">E-01</td>
+        <td>Abel Eduardo Suarez Hernández<br><span class="muted">Junior</span></td>
+        <td>B1 · T2A</td>
+        <td>Ciann Noe Barrios Medina<br><span class="muted">Peque</span></td>
+        <td>B2 · T1A</td>
+        <td>Mesa contigua</td>
+      </tr>
+      <tr>
+        <td class="strong">E-02</td>
+        <td>Andrés David Becerra Alzugaray<br><span class="muted">Junior</span></td>
+        <td>B1 · T2B</td>
+        <td>Darianny de la Caridad Piloto Dorta<br><span class="muted">Peque</span></td>
+        <td>B2 · T1B</td>
+        <td>Mesa contigua</td>
+      </tr>
+      <tr>
+        <td class="strong">E-03</td>
+        <td>Gerardo David Almira García<br><span class="muted">Junior</span></td>
+        <td>B1 · T2C</td>
+        <td>Yansiel Isla Bacallao<br><span class="muted">Peque</span></td>
+        <td>B2 · T1C</td>
+        <td>Mesa contigua</td>
+      </tr>
+      <tr>
+        <td class="strong">E-04</td>
+        <td>Gerardo Gutierrez Scull<br><span class="muted">Junior</span></td>
+        <td>B1 · T2D</td>
+        <td>Anthony Williams Cardenas Bermúdez<br><span class="muted">Benjamín</span></td>
+        <td>B2 · T2A</td>
+        <td>Misma mesa</td>
+      </tr>
+      <tr>
+        <td class="strong">E-08</td>
+        <td>Raydel Hernandez Amaro<br><span class="muted">Junior</span></td>
+        <td>B1 · T4A</td>
+        <td>Christian Alejandro Rodríguez Dueñas<br><span class="muted">Benjamín</span></td>
+        <td>B2 · T2B</td>
+        <td>Mesa contigua</td>
+      </tr>
+      <tr>
+        <td class="strong">E-05</td>
+        <td>Javier Jiménez Leiva<br><span class="muted">Junior</span></td>
+        <td>B1 · T3B</td>
+        <td>Ángel Luis Hernández Rodríguez<br><span class="muted">Senior</span></td>
+        <td>B2 · T3A</td>
+        <td>Misma mesa</td>
+      </tr>
+      <tr>
+        <td class="strong">E-09</td>
+        <td>Ronald Sotolongo Rosabal<br><span class="muted">Junior</span></td>
+        <td>B1 · T4B</td>
+        <td>Leinier Pérez Martínez<br><span class="muted">Senior</span></td>
+        <td>B2 · T4B</td>
+        <td>Misma mesa</td>
+      </tr>
+      </tbody>
+    </table>
+    <p class="note">La tabla muestra primero los préstamos que se usan en el Bloque 1 y luego los del Bloque 2.</p>
+
+    <div class="callout">
+      <div class="callout-title">Cobertura de equipos</div>
+      <p>Se usan 19 equipos aportados por los concursantes presenciales: 12 se comparten entre bloques y 7 se usan solo en el bloque de su dueño. No se requieren equipos adicionales de la sede. Si algún estudiante no trae su equipo, la sede debe cubrir esa ausencia.</p>
+    </div>
+
+    <h3 class="subhead">Equipos que no se comparten</h3>
+    <p class="note">E-06 Johamed González García (B1 · T3C) · E-07 Laritza Medina Cruzata (B1 · T3D) · E-10 Verónica Toledo Alfonso (B1 · T4C) · E-16 Leomar Nuñez Hernández (B2 · T4C) · E-17 Leonardo Carmona Naranjo (B2 · T4D) · E-18 Ronelvys Fuentes Sánchez (B2 · T5A) · E-19 Roynel Alejandro Guzmán Núñez (B2 · T5B).</p>
   </section>
 
   <section class="page-break">
     <div class="section-kicker">Resumen</div>
     <h2>Vista rápida por categoría</h2>
-    <table class="tbl">
-      <thead><tr><th>Categoría</th><th>Estudiantes</th><th>Bloque</th><th>Equipos asignados</th></tr></thead>
+    <table class="tbl compact">
+      <thead><tr><th>Categoría</th><th>Total</th><th>En sede</th><th>Online</th><th>Bloque</th><th>Mesas</th><th>PC propia (sede)</th><th>PC prestada (sede)</th></tr></thead>
       <tbody>
       <tr>
         <td><span class="catdot" style="background:#0b7a63;"></span><span class="strong">Peque</span></td>
         <td>3</td>
+        <td>3</td>
+        <td>0</td>
         <td>Bloque 2</td>
-        <td>PC-01 – PC-03 (3)</td>
+        <td>T1</td>
+        <td>0</td>
+        <td>3</td>
       </tr>
       <tr>
         <td><span class="catdot" style="background:#3f7d1d;"></span><span class="strong">Benjamín</span></td>
         <td>3</td>
+        <td>3</td>
+        <td>0</td>
         <td>Bloque 2</td>
-        <td>PC-04 – PC-06 (3)</td>
+        <td>T2</td>
+        <td>1</td>
+        <td>2</td>
       </tr>
       <tr>
         <td><span class="catdot" style="background:#a35c00;"></span><span class="strong">Cadete</span></td>
         <td>5</td>
+        <td>4</td>
+        <td>1</td>
         <td>Bloque 1</td>
-        <td>PC-01 – PC-05 (5)</td>
+        <td>T1</td>
+        <td>0</td>
+        <td>4</td>
       </tr>
       <tr>
         <td><span class="catdot" style="background:#1e5aa8;"></span><span class="strong">Junior</span></td>
         <td>12</td>
+        <td>11</td>
+        <td>1</td>
         <td>Bloque 1</td>
-        <td>PC-06 – PC-17 (12)</td>
+        <td>T2–T4</td>
+        <td>10</td>
+        <td>1</td>
       </tr>
       <tr>
         <td><span class="catdot" style="background:#6d3f9e;"></span><span class="strong">Senior</span></td>
         <td>12</td>
+        <td>10</td>
+        <td>2</td>
         <td>Bloque 2</td>
-        <td>PC-07 – PC-18 (12)</td>
+        <td>T3–T5</td>
+        <td>8</td>
+        <td>2</td>
       </tr>
       <tr>
         <td class="strong">Total</td>
         <td class="strong">35</td>
+        <td class="strong">31</td>
+        <td class="strong">4</td>
         <td>2 bloques</td>
-        <td>18 equipos (reutilizados)</td>
+        <td>4 y 5 mesas</td>
+        <td class="strong">19</td>
+        <td class="strong">12</td>
       </tr>
       </tbody>
     </table>
@@ -288,20 +454,28 @@ table.grid td.pc { font-weight: 700; color: #1e5aa8; }
     <div class="section-kicker" style="margin-top:20px;">Criterios</div>
     <h2>Reglas y verificación de la distribución</h2>
     <ul class="check">
-      <li><strong>Cada categoría, en un solo bloque.</strong> Ninguna categoría se reparte entre bloques: los estudiantes de un mismo nivel compiten bajo las mismas condiciones y con el mismo conjunto de tareas.</li>
-      <li><strong>Una computadora por estudiante.</strong> La asignación nominal (PC-01, PC-02, …) da a cada concursante un puesto fijo dentro de su bloque.</li>
-      <li><strong>Mínimo de computadoras.</strong> Con dos bloques secuenciales se necesitan al menos 35 ÷ 2 = 17,5 → 18 equipos. La distribución propuesta usa exactamente 18, por lo que es óptima.</li>
+      <li><strong>Cada categoría, en un solo bloque.</strong> Ninguna categoría se reparte entre bloques. Los participantes online de Cárdenas compiten en el mismo bloque que su categoría, pero desde su municipio.</li>
+      <li><strong>Una computadora por estudiante presencial.</strong> Los 31 participantes en sede tienen un puesto: 19 aportan su equipo y 12 lo reciben en préstamo.</li>
+      <li><strong>Mínimo de equipos: 19.</strong> El bloque más grande (Bloque 2) tiene 16 estudiantes presenciales. Como solo 12 estudiantes no tienen PC, como máximo 12 equipos pueden compartirse; quedan 4 equipos exclusivos del Bloque 2 y 3 del Bloque 1. 12 + 4 + 3 = 19. No se requieren equipos adicionales de la sede.</li>
       <li><strong>Categorías consecutivas.</strong> Se agruparon Cadete–Junior en el Bloque 1 y Peque–Benjamín en el Bloque 2. Mantener Senior junto a Peque y Benjamín es consecuencia de la restricción de mínimos.</li>
+      <li><strong>Capacidad del local y mesas.</strong> La sala cuenta con 6 mesas × 4 asientos = 24 plazas por bloque. El Bloque 1 usa 4 mesas (T1–T4) y el Bloque 2 usa 5 (T1–T5); la T6 queda libre como apoyo. Los asientos A–D se numeran alrededor de cada mesa empezando por el lado que mira al frente y en sentido horario. T1 (1;1), T4 (2;2) y T5 (3;1) están rotadas 90°.</li>
+      <li><strong>Agrupación y recorrido del profesor ayudante.</strong> Las categorías se ubican en zonas contiguas: T1–T2 al frente y T3–T5 en las filas central y trasera. El pasillo central queda libre para que el profesor ayudante supervise desde el frente con un recorrido corto.</li>
+      <li><strong>Pareo de equipos.</strong> 7 equipos del Bloque 1 pasan al Bloque 2 y 5 del Bloque 2 pasan al Bloque 1; se priorizó la mesa más cercana para reducir el traslado. Los otros 7 equipos se usan solo en el bloque de su dueño.</li>
     </ul>
 
     <div class="callout">
-      <div class="callout-title">Si se priorizara la continuidad total de categorías</div>
-      <p>Una distribución estrictamente consecutiva — Peque, Benjamín y Cadete (11 estudiantes) en un bloque; Junior y Senior (24) en el otro — requeriría 24 computadoras, 6 más que la solución óptima. Como el objetivo principal es minimizar los equipos, se adopta la distribución de 18.</p>
+      <div class="callout-title">Cobertura y condición del plan</div>
+      <p>Los 19 equipos de la sede son aportados por los concursantes presenciales. El plan asume que todos los estudiantes marcados con PC la traen; si alguno no lo hace, la sede debe cubrir esa ausencia. Los 4 participantes de Cárdenas no usan equipos de la sede.</p>
     </div>
 
-    <p class="note">Los participantes señalados con la etiqueta «Cárdenas» provienen de ese municipio; su categoría y bloque no cambian. Los nombres aparecen en orden alfabético dentro de cada categoría; la asignación de equipos es independiente de ese orden.</p>
+    <div class="callout warning">
+      <div class="callout-title">Pendiente de confirmar en Cárdenas</div>
+      <p>Ninguno de los cuatro participantes online está marcado con PC propia. La sede de Cárdenas debe confirmar el equipo de César Javier Pascual Ramírez, César Yoel Hernández Amaro, Diego Ernesto Acosta Castro y Daniel Eduardo Armas Torres.</p>
+    </div>
 
-    <div class="footer-note">BebrasCuba 2026 · Edición 5 — Informe de organización de la competición · Elaborado el 10 de diciembre de 2026</div>
+    <p class="note">Los nombres aparecen en orden alfabético dentro de cada categoría; la asignación de mesas, asientos y equipos es independiente de ese orden y puede ajustarse por accesibilidad sin cambiar la agrupación por categorías. La asignación respeta las 4 plazas por mesa y la rotación indicada. Las etiquetas «Online» indican que el participante compite desde Cárdenas y no ocupa mesa en la sede.</p>
+
+    <div class="footer-note">BebrasCuba 2026 · Edición 5 — Informe de organización de la competición · Evento: 6 de enero de 2027 · Elaborado el 14 de diciembre de 2026</div>
   </section>
 
 </body>

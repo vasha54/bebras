@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="lv-title">
+  <title id="lv-title">Luis Andrés Valido Fajardo</title>
+  <rect width="128" height="128" fill="#6d2e8f"/>
+  <circle cx="64" cy="46" r="22" fill="#f7f4ec"/>
+  <path d="M24 128c0-26 18-44 40-44s40 18 40 44z" fill="#8cc63f"/>
+  <text x="64" y="56" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#2b2440">LV</text>
+</svg>

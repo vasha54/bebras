@@ -4,10 +4,10 @@ Esta guía explica cómo crear preguntas nuevas para el simulador Bebras Cuba, p
 
 Hay dos caminos:
 
-- **Editor (recomendado):** abres `editor.html`, creas la pregunta y exportas el archivo que se publica.
-- **Edición manual:** escribes la pregunta directamente en `data/questions-custom.js`.
+- **Editor (recomendado):** abres `editor.html`, creas la pregunta y exportas los archivos que se publican.
+- **Edición manual:** escribes la pregunta directamente en el archivo de `data/questions-custom/` que corresponde a sus categorías.
 
-Antes de empezar, una idea clave: el editor guarda las preguntas **solo en el navegador actual**. Para que lleguen a todos, hay que exportarlas y publicar el archivo en el repositorio.
+Antes de empezar, una idea clave: el editor guarda las preguntas **solo en el navegador actual**. Para que lleguen a todos, hay que exportarlas y publicar los archivos generados en la carpeta del repositorio.
 
 ---
 
@@ -16,12 +16,12 @@ Antes de empezar, una idea clave: el editor guarda las preguntas **solo en el na
 | Archivo | Qué contiene | ¿Se edita a mano? |
 |---------|--------------|-------------------|
 | `data/questions.js` | Banco base de 36 preguntas originales | **No.** El validador exige exactamente 36 preguntas con ids `sp-01`…`sn-06`. |
-| `data/questions-custom.js` | Preguntas nuevas publicadas | Sí, o se reemplaza con el archivo que exporta el editor. |
+| `data/questions-custom/` | Preguntas nuevas publicadas, en un archivo `.js` por combinación exacta de categorías | Sí, o se reemplazan con los archivos que exporta el editor. |
 | `data/categories.js` | Las seis categorías y sus ids | Solo si cambian las categorías del concurso. |
 | `editor.html` | Editor local de preguntas | No. |
-| `tools/validate-questions.js` | Validador del banco y del archivo publicado | No. |
+| `tools/validate-questions.js` | Validador del banco y de la carpeta publicada | No. |
 
-Las preguntas nuevas **siempre** van a `data/questions-custom.js`. No las agregues al banco base: romperías las comprobaciones de cantidad, distribución e identificadores.
+Las preguntas nuevas **siempre** van a algún archivo dentro de `data/questions-custom/`. No las agregues al banco base: romperías las comprobaciones de cantidad, distribución e identificadores.
 
 ### Categorías disponibles
 
@@ -35,6 +35,18 @@ Las preguntas nuevas **siempre** van a `data/questions-custom.js`. No las agregu
 | Senior | `senior` | 11.º, 12.º y ETP |
 
 Una pregunta puede pertenecer a **varias categorías**. En ese caso aparece en el banco de todas ellas.
+
+### Organización de los archivos
+
+Cada archivo `.js` de `data/questions-custom/` agrupa las preguntas con una combinación exacta de categorías. El nombre del archivo se forma con los ids de categoría en el orden canónico (`superpeques`, `peques`, `benjamin`, `cadetes`, `junior`, `senior`):
+
+| Combinación de categorías | Archivo |
+|---------------------------|---------|
+| Una sola categoría | `superpeques.js`, `peques.js`, `benjamin.js`, `cadetes.js`, `junior.js` o `senior.js`. |
+| Varias categorías | Los ids unidos con guiones en orden canónico: por ejemplo, `superpeques-peques.js`, `cadetes-junior.js` o `cadetes-junior-senior.js`. |
+| Las seis categorías | `all.js`. |
+
+Todas las preguntas de un archivo deben tener **exactamente** el conjunto de categorías del nombre. El validador comprueba esta correspondencia y exige que los nombres usen ids válidos, sin repeticiones y en orden canónico.
 
 ---
 
@@ -94,7 +106,7 @@ Las preguntas locales se guardan en `localStorage`, bajo la clave `bebras.sim.cu
 
 ### Paso 4: exportar para publicar
 
-Pulsa **Exportar para publicar (.js)**. Se descarga un archivo llamado `questions-custom.js` que contiene **todas** las preguntas locales del editor en ese momento.
+Pulsa **Exportar para publicar (.js)**. Se descarga un archivo `.js` por cada combinación exacta de categorías presente en las preguntas locales del editor en ese momento. Cada archivo contiene **todas** las preguntas locales de esa combinación, sin repetirlas en otros archivos, y se llama según sus categorías (por ejemplo, `peques.js`, `superpeques-peques.js` o `all.js`).
 
 También puedes usar:
 
@@ -105,7 +117,7 @@ Guarda esa copia `.json` si vas a seguir editando las preguntas: el editor no pu
 
 ### Paso 5: publicar en el repositorio
 
-1. Reemplaza `simulador/data/questions-custom.js` con el archivo descargado.
+1. Copia los archivos descargados en `simulador/data/questions-custom/`, reemplazando los archivos correspondientes. Si aparece una combinación que aún no existe en la carpeta, crea el archivo nuevo y regístralo como se explica en la sección 3.
 2. Valida:
 
 ```bash
@@ -115,7 +127,7 @@ node simulador/tools/validate-questions.js
 3. Si la validación es correcta, haz commit y push:
 
 ```bash
-git add simulador/data/questions-custom.js
+git add simulador/data/questions-custom
 git commit -m "Add custom Bebras questions"
 git push
 ```
@@ -124,14 +136,16 @@ Si publicas con GitHub Pages, la actualización aparece al recargar con conexió
 
 ---
 
-## 3. Ruta manual: editar `questions-custom.js`
+## 3. Ruta manual: editar un archivo de `questions-custom/`
 
-El archivo publicado debe mantener esta estructura:
+Elige el archivo según las categorías de la pregunta y ábrelo dentro de `data/questions-custom/`. Por ejemplo, una pregunta solo de Peques va en `simulador/data/questions-custom/peques.js`; una de SuperPeques y Peques va en `simulador/data/questions-custom/superpeques-peques.js`; una de las seis categorías va en `simulador/data/questions-custom/all.js`.
+
+Cada archivo debe mantener esta estructura:
 
 ```js
-/* Custom question bank generated by the Bebras Cuba editor. */
+/* Custom question bank for categories: peques. */
 (window.BEBRAS_QUESTIONS = window.BEBRAS_QUESTIONS || []).push(
-  ... [
+  ...[
     {
       id: "extra-peques-01",
       categories: ["peques"],
@@ -153,30 +167,55 @@ El archivo publicado debe mantener esta estructura:
 );
 ```
 
-Puedes incluir varias preguntas dentro del mismo `push`, separadas por comas. No cambies la línea del `push`: es la que agrega las preguntas al banco que carga la aplicación.
+Puedes incluir varias preguntas dentro del mismo `push`, separadas por comas. No cambies la línea del `push`: es la que agrega las preguntas al banco que carga la aplicación. Todas las preguntas del archivo deben tener exactamente el conjunto de categorías indicado por su nombre: en `peques.js`, por ejemplo, todas deben tener `["peques"]`. Si una pregunta pertenece a varias categorías, va en el archivo de esa combinación exacta.
+
+### Combinaciones nuevas
+
+Si la pregunta usa una combinación de categorías que todavía no tiene archivo en `data/questions-custom/`:
+
+1. Crea el archivo con el nombre en orden canónico. Por ejemplo, para SuperPeques y Benjamín: `data/questions-custom/superpeques-benjamin.js`. Para las seis categorías, el archivo es `data/questions-custom/all.js`.
+2. Escribe la estructura de `push` de arriba con todas las preguntas de esa combinación.
+3. Agrega la etiqueta `<script>` en `index.html` y `editor.html`, junto a las demás etiquetas de `data/questions-custom/`:
+
+```html
+<script src="data/questions-custom/superpeques-benjamin.js"></script>
+```
+
+4. Agrega la ruta a `CORE_ASSETS` en `sw.js`:
+
+```js
+"./data/questions-custom/superpeques-benjamin.js",
+```
+
+> La vista principal muestra la versión definida en `data/version.js`. Si el cambio es significativo, actualiza allí `BEBRAS_APP_VERSION`; el service worker usa ese mismo valor para su caché y los navegadores renovarán la copia sin conexión.
+
+5. Ejecuta `node simulador/tools/validate-questions.js` y corrige cualquier error antes de publicar.
 
 ### Ejemplo de pregunta de varias respuestas
 
 ```js
+/* Custom question bank for categories: benjamin. */
 (window.BEBRAS_QUESTIONS = window.BEBRAS_QUESTIONS || []).push(
-  {
-    id: "extra-benjamin-01",
-    categories: ["benjamin"],
-    difficulty: 3,
-    title: "Interruptores en serie",
-    prompt: "Dos interruptores están en serie: la bombilla solo enciende si ambos están cerrados. ¿Qué afirmaciones son verdaderas?",
-    type: "multiple",
-    options: [
-      { text: "Si un interruptor se abre, la bombilla se apaga.", correct: true },
-      { text: "Si ambos están cerrados, la bombilla puede encender.", correct: true },
-      { text: "Los interruptores están conectados uno tras otro.", correct: true },
-      { text: "La bombilla enciende si solo uno está cerrado.", correct: false },
-      { text: "Abrir un interruptor no cambia el circuito.", correct: false }
-    ],
-    explanation: "En serie, la corriente debe pasar por los dos interruptores. Si uno se abre, el circuito se interrumpe; solo con ambos cerrados puede encender.",
-    source: "Equipo Bebras Cuba · Pregunta de entrenamiento",
-    shuffleOptions: true
-  }
+  ...[
+    {
+      id: "extra-benjamin-01",
+      categories: ["benjamin"],
+      difficulty: 3,
+      title: "Interruptores en serie",
+      prompt: "Dos interruptores están en serie: la bombilla solo enciende si ambos están cerrados. ¿Qué afirmaciones son verdaderas?",
+      type: "multiple",
+      options: [
+        { text: "Si un interruptor se abre, la bombilla se apaga.", correct: true },
+        { text: "Si ambos están cerrados, la bombilla puede encender.", correct: true },
+        { text: "Los interruptores están conectados uno tras otro.", correct: true },
+        { text: "La bombilla enciende si solo uno está cerrado.", correct: false },
+        { text: "Abrir un interruptor no cambia el circuito.", correct: false }
+      ],
+      explanation: "En serie, la corriente debe pasar por los dos interruptores. Si uno se abre, el circuito se interrumpe; solo con ambos cerrados puede encender.",
+      source: "Equipo Bebras Cuba · Pregunta de entrenamiento",
+      shuffleOptions: true
+    }
+  ]
 );
 ```
 
@@ -208,8 +247,8 @@ Reglas:
 
 El validador y el editor comprueban:
 
-- `id` no vacío y único dentro del archivo. Los ids repetidos entre preguntas personalizadas son un error.
-- `categories`: al menos una, y debe existir en `data/categories.js`. No se permiten ids inventados.
+- `id` no vacío y único entre todas las preguntas personalizadas. El validador detecta ids repetidos dentro de un archivo y entre archivos distintos.
+- `categories`: al menos una, y debe existir en `data/categories.js`. No se permiten ids inventados. El conjunto de categorías debe coincidir con el nombre del archivo.
 - `title`, `prompt` y `explanation`: no vacíos.
 - `difficulty`: exactamente `1`, `2` o `3`.
 - `type`: `single` o `multiple`.
@@ -218,6 +257,8 @@ El validador y el editor comprueban:
 - `multiple`: al menos dos opciones con `correct: true`.
 - `shuffleOptions`: si se indica, debe ser `true` o `false`.
 - `media`: tipo `image` o `pdf`, ruta no vacía y sin esquemas peligrosos.
+
+El validador también comprueba la estructura de la carpeta `data/questions-custom/`: que exista, que cada archivo `.js` asigne un arreglo a `window.BEBRAS_QUESTIONS`, que su nombre use categorías válidas sin repeticiones y en orden canónico, y que todas las preguntas del archivo tengan exactamente ese conjunto de categorías.
 
 Además, un id personalizado que coincida con uno del banco base **reemplaza** esa pregunta al cargar la aplicación. El validador lo permite, pero muestra una advertencia. Evítalo salvo que quieras corregir una pregunta existente; en ese caso, usa el mismo id a propósito.
 
@@ -231,18 +272,21 @@ Además, un id personalizado que coincida con uno del banco base **reemplaza** e
 | «Una pregunta de varias respuestas debe tener al menos dos opciones correctas.» | En `multiple` hay menos de dos correctas. | Marca al menos dos, o cambia a `single`. |
 | «La opción "X" está repetida.» | Dos opciones tienen el mismo texto. | Redacta opciones distintas. |
 | «La categoría "X" no existe.» | Error de escritura en el id de categoría. | Usa uno de los seis ids de la tabla inicial. |
-| «El id "X" está repetido.» | Dos preguntas personalizadas comparten id. | Cambia el id de una de ellas. |
+| «El id "X" está repetido.» | Dos preguntas personalizadas comparten id (en el mismo archivo o en archivos distintos). | Cambia el id de una de ellas. |
 | «La ruta del medio no puede usar javascript:, vbscript: ni data:.» | `media.src` usa un esquema no permitido. | Usa una ruta relativa o una URL `http(s)`. |
-| «El archivo personalizado… debe asignar un arreglo…» | Se rompió la estructura del archivo. | Mantén el `push(...)` que genera el editor. |
+| «data/questions-custom/…: debe asignar un arreglo a window.BEBRAS_QUESTIONS.» | Se rompió la estructura de un archivo personalizado. | Mantén el `push(...)` que genera el editor. |
+| «data/questions-custom/…: el nombre del archivo contiene la categoría desconocida…» o «…deben estar en orden canónico…» | El nombre del archivo no sigue la regla de categorías. | Renombra el archivo con los ids en orden canónico o usa `all.js` para las seis categorías. |
+| «data/questions-custom/…, «id»: las categorías de la pregunta no coinciden con las del archivo (…).» | Una pregunta está en un archivo cuya combinación no coincide con sus categorías. | Mueve la pregunta al archivo correcto o corrige sus `categories`. |
+| «data/questions-custom: no se pudo leer el directorio (…).» | Falta la carpeta o no se puede leer. | Crea `simulador/data/questions-custom/` con sus archivos `.js`. |
 | Advertencia: «reemplaza a una pregunta del banco base» | El id personalizado coincide con uno base. | Cambia el id si no quieres reemplazarla. |
 
-El validador también exige que el **banco base** siga teniendo 36 preguntas, 6 por categoría, con 2 fáciles, 2 medias y 2 difíciles. Si agregas preguntas a `data/questions.js`, fallará: van en `questions-custom.js`.
+El validador también exige que el **banco base** siga teniendo 36 preguntas, 6 por categoría, con 2 fáciles, 2 medias y 2 difíciles. Si agregas preguntas a `data/questions.js`, fallará: van en algún archivo de `data/questions-custom/`.
 
 ---
 
-## 6. Probar el archivo publicado
+## 6. Probar los archivos publicados
 
-Después de reemplazar `questions-custom.js`, conviene probar la aplicación servida por HTTP, no solo con el editor:
+Después de actualizar los archivos de `data/questions-custom/`, conviene probar la aplicación servida por HTTP, no solo con el editor:
 
 ```bash
 cd /ruta/al/repositorio
@@ -263,9 +307,9 @@ Si algo falla, abre la consola del navegador: las preguntas inválidas se descar
 
 ## 7. Actualizar o eliminar preguntas publicadas
 
-- **Actualizar:** edita la pregunta en el editor (o importa el `.json` con el mismo id), guarda y vuelve a exportar. Reemplaza el archivo publicado, valida y haz commit.
+- **Actualizar:** edita la pregunta en el editor (o importa el `.json` con el mismo id), guarda y vuelve a exportar. Copia el archivo generado en `simulador/data/questions-custom/`, valida y haz commit. Si cambias las categorías de una pregunta editada a mano, muévela al archivo que corresponda a su nueva combinación.
 - **Eliminar una pregunta local sin publicar:** usa el botón **Eliminar** de la lista del editor. Esta acción solo borra la copia guardada en ese navegador.
-- **Eliminar una pregunta publicada:** quita el objeto de `questions-custom.js`, valida y publica.
+- **Eliminar una pregunta publicada:** quita el objeto del archivo correspondiente en `data/questions-custom/`, valida y publica.
 - **Corregir una pregunta del banco base:** crea una pregunta personalizada con el **mismo id** de la base (editando el `.js` a mano o importando un `.json` con ese id). Al cargar, la personalizada reemplaza a la original. El validador avisará de la sustitución.
 - **Volver a editar en el editor:** importa la copia `.json`. Si ya no la tienes, tendrás que editar el `.js` a mano o volver a crear la pregunta.
 
@@ -280,6 +324,8 @@ Si algo falla, abre la consola del navegador: las preguntas inválidas se descar
 - [ ] La dificultad corresponde al grado de la categoría.
 - [ ] Si hay diagrama de texto, se ve bien en pantalla estrecha y sin desplazamiento raro.
 - [ ] Si hay imagen o PDF, la ruta funciona desde `simulador/` y el texto alternativo describe el recurso.
+- [ ] El archivo está en `simulador/data/questions-custom/` y su nombre coincide con las categorías de sus preguntas.
+- [ ] Si creaste una combinación nueva, agregaste su etiqueta `<script>` en `index.html` y `editor.html`, y su ruta en `CORE_ASSETS` de `sw.js`.
 - [ ] Exportaste una copia `.json` como respaldo.
 - [ ] `node simulador/tools/validate-questions.js` termina con «Validación correcta.»
 - [ ] Probaste una simulación completa en el navegador.
@@ -293,4 +339,4 @@ Si algo falla, abre la consola del navegador: las preguntas inválidas se descar
 - El service worker solo se registra al servir la aplicación por HTTP(S). Abrir `index.html` con `file://` funciona, pero sin caché offline.
 - En `file://`, algunos navegadores bloquean la vista incrustada de PDF; el enlace **Abrir PDF** sigue disponible.
 
-Con esto puedes ampliar el banco sin tocar el núcleo del simulador ni romper las validaciones existentes. Si vas a agregar muchas preguntas, mantén un archivo `.json` de respaldo y publica en tandas pequeñas: es más fácil detectar un error de contenido o de formato.
+Con esto puedes ampliar el banco sin tocar el núcleo del simulador ni romper las validaciones existentes. Recuerda que cada archivo de `data/questions-custom/` debe contener solo preguntas de la combinación indicada por su nombre y que, si creas una combinación nueva, debes registrar el archivo en `index.html`, `editor.html` y `sw.js`. Si vas a agregar muchas preguntas, mantén un archivo `.json` de respaldo y publica en tandas pequeñas: es más fácil detectar un error de contenido o de formato.

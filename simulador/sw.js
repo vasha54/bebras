@@ -2,7 +2,8 @@
    offline after the first visit. */
 "use strict";
 
-var CACHE_NAME = "bebras-sim-v4";
+importScripts("data/version.js");
+var CACHE_NAME = "bebras-sim-v" + (self.BEBRAS_APP_VERSION || "6");
 var CORE_ASSETS = [
   "./",
   "./index.html",
@@ -10,9 +11,22 @@ var CORE_ASSETS = [
   "./desarrolladores.html",
   "./manifest.webmanifest",
   "./css/styles.css",
+  "./data/version.js",
   "./data/categories.js",
   "./data/questions.js",
-  "./data/questions-custom.js",
+  "./data/questions-custom/all.js",
+  "./data/questions-custom/superpeques.js",
+  "./data/questions-custom/peques.js",
+  "./data/questions-custom/benjamin.js",
+  "./data/questions-custom/cadetes.js",
+  "./data/questions-custom/junior.js",
+  "./data/questions-custom/senior.js",
+  "./data/questions-custom/superpeques-peques.js",
+  "./data/questions-custom/cadetes-junior.js",
+  "./data/questions-custom/junior-senior.js",
+  "./data/questions-custom/peques-benjamin-cadetes-junior.js",
+  "./data/questions-custom/superpeques-peques-benjamin-cadetes.js",
+  "./data/questions-custom/cadetes-junior-senior.js",
   "./data/desarrolladores.js",
   "./js/engine.js",
   "./js/storage.js",
@@ -25,7 +39,23 @@ var CORE_ASSETS = [
   "./assets/avatares/avatar-generic.svg",
   "./assets/avatares/avatar-1.svg",
   "./assets/avatares/avatar-2.svg",
-  "./assets/avatares/avatar-3.svg"
+  "./assets/avatares/avatar-3.svg",
+  "./assets/avatares/luis-valido.svg",
+  "./assets/avatares/sofia-valdes.svg",
+  "./assets/avatares/gerardo-almira.svg",
+  "./assets/avatares/ai-opencode.svg",
+  "./assets/avatares/ai-deepseek.svg",
+  "./assets/avatares/ai-big-pickle.svg",
+  "./assets/avatares/ada-lovelace.jpg",
+  "./assets/avatares/alan-turing.jpg",
+  "./assets/avatares/grace-hopper.jpg",
+  "./assets/avatares/john-von-neumann.jpg",
+  "./assets/avatares/claude-shannon.jpg",
+  "./assets/avatares/donald-knuth.jpg",
+  "./assets/avatares/edsger-dijkstra.jpg",
+  "./assets/avatares/emmy-noether.jpg",
+  "./assets/avatares/carl-friedrich-gauss.jpg",
+  "./assets/avatares/leonhard-euler.jpg"
 ];
 
 function offlineResponse() {

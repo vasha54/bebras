@@ -382,6 +382,13 @@ button:disabled {
   min-width: 0;
 }
 
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
 .hero-eyebrow {
   display: inline-flex;
   align-items: center;
@@ -394,6 +401,20 @@ button:disabled {
   color: var(--purple);
   font-size: 0.82rem;
   font-weight: 750;
+}
+
+.version-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 5px 11px;
+  background: var(--purple-soft);
+  border: 1px solid #d9cbe6;
+  border-radius: 999px;
+  color: var(--purple);
+  font-size: 0.78rem;
+  font-weight: 750;
+  white-space: nowrap;
 }
 
 .hero h1 {
@@ -740,6 +761,31 @@ textarea {
 
 .notice-close:hover {
   background: rgba(31, 122, 140, 0.12);
+}
+
+.noscript-card {
+  display: block;
+  max-width: 720px;
+  margin: 24px auto;
+  padding: clamp(20px, 4vw, 32px);
+}
+
+.noscript-card h1 {
+  margin: 0 0 12px;
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+}
+
+.noscript-card p {
+  margin: 0 0 0.8em;
+}
+
+.noscript-card ul {
+  margin: 0 0 0.8em;
+  padding-left: 1.25em;
+}
+
+.noscript-card li + li {
+  margin-top: 0.35em;
 }
 
 .banner {

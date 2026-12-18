@@ -15,36 +15,39 @@ window.BEBRAS_TEAM = {
       "description": "Diseño, programación y mantenimiento de la aplicación.",
       "members": [
         {
-          "fullName": "Ana Rodríguez",
-          "phone": "+53 5000 0001",
-          "email": "ana.rodriguez@ejemplo.com",
-          "avatar": "assets/avatares/avatar-1.svg",
-          "role": "Desarrollo y mantenimiento",
-          "placeholder": true
+          "fullName": "Luis Andrés Valido Fajardo",
+          "phone": "+53694742",
+          "email": "luis.valido1989@gmail.com",
+          "avatar": "assets/avatares/luis-valido.jpg",
+          "role": "Project Manager · Jefe de Desarrollo · Mantenimiento · Despliegue"
         },
         {
-          "fullName": "Luis Pérez",
-          "phone": "+53 5000 0002",
-          "email": "luis.perez@ejemplo.com",
-          "avatar": "assets/avatares/avatar-2.svg",
-          "role": "Desarrollo frontend",
-          "placeholder": true
+          "fullName": "Sofía Valdés La Rosa",
+          "phone": "+53 5 376 1315",
+          "email": "",
+          "avatar": "assets/avatares/sofia-valdes.svg",
+          "role": "Tester de Tablet"
         },
         {
-          "fullName": "Marta Sánchez",
-          "phone": "+53 5000 0003",
-          "email": "marta.sanchez@ejemplo.com",
-          "avatar": "assets/avatares/avatar-3.svg",
-          "role": "Diseño de interfaz",
-          "placeholder": true
+          "fullName": "OpenCode",
+          "phone": "",
+          "email": "",
+          "avatar": "assets/avatares/ai-opencode.svg",
+          "role": "Agente de desarrollo con IA"
         },
         {
-          "fullName": "Diego Torres",
-          "phone": "+53 5000 0004",
-          "email": "diego.torres@ejemplo.com",
-          "avatar": "assets/avatares/avatar-1.svg",
-          "role": "Desarrollo y pruebas",
-          "placeholder": true
+          "fullName": "DeepSeek V4.1 Flash",
+          "phone": "",
+          "email": "",
+          "avatar": "assets/avatares/ai-deepseek.svg",
+          "role": "Modelo de IA de OpenCode"
+        },
+        {
+          "fullName": "Big Pickle",
+          "phone": "",
+          "email": "",
+          "avatar": "assets/avatares/ai-big-pickle.svg",
+          "role": "Modelo de IA de OpenCode"
         }
       ]
     },
@@ -54,28 +57,11 @@ window.BEBRAS_TEAM = {
       "description": "Revisión de contenido, erratas y calidad de las preguntas.",
       "members": [
         {
-          "fullName": "Carlos Méndez",
-          "phone": "+53 5000 0005",
-          "email": "carlos.mendez@ejemplo.com",
-          "avatar": "assets/avatares/avatar-2.svg",
-          "role": "Corrección de estilo",
-          "placeholder": true
-        },
-        {
-          "fullName": "Elena Gómez",
-          "phone": "+53 5000 0006",
-          "email": "elena.gomez@ejemplo.com",
-          "avatar": "assets/avatares/avatar-3.svg",
-          "role": "Revisión pedagógica",
-          "placeholder": true
-        },
-        {
-          "fullName": "Rafael Díaz",
-          "phone": "+53 5000 0007",
-          "email": "rafael.diaz@ejemplo.com",
-          "avatar": "assets/avatares/avatar-1.svg",
-          "role": "Corrección de contenido",
-          "placeholder": true
+          "fullName": "Gerardo David Almira García",
+          "phone": "+53 5 687 8291",
+          "email": "",
+          "avatar": "assets/avatares/gerardo-almira.svg",
+          "role": "Encargado de correcciones"
         }
       ]
     },
@@ -85,36 +71,74 @@ window.BEBRAS_TEAM = {
       "description": "Creación y adaptación de las misiones y preguntas del banco.",
       "members": [
         {
-          "fullName": "Lucía Fernández",
-          "phone": "+53 5000 0008",
-          "email": "lucia.fernandez@ejemplo.com",
-          "avatar": "assets/avatares/avatar-2.svg",
-          "role": "Autora de ejercicios",
-          "placeholder": true
+          "fullName": "Ada Lovelace",
+          "phone": "",
+          "email": "",
+          "avatar": "assets/avatares/ada-lovelace.jpg",
+          "role": "Matemática y precursora de la programación"
         },
         {
-          "fullName": "Sofía Herrera",
-          "phone": "+53 5000 0009",
-          "email": "sofia.herrera@ejemplo.com",
-          "avatar": "assets/avatares/avatar-3.svg",
-          "role": "Autora de ejercicios",
-          "placeholder": true
+          "fullName": "Alan Turing",
+          "phone": "",
+          "email": "",
+          "avatar": "assets/avatares/alan-turing.jpg",
+          "role": "Matemático y padre de la computación"
         },
         {
-          "fullName": "Miguel Castro",
-          "phone": "+53 5000 0010",
-          "email": "miguel.castro@ejemplo.com",
-          "avatar": "assets/avatares/avatar-1.svg",
-          "role": "Adaptación de misiones",
-          "placeholder": true
+          "fullName": "Grace Hopper",
+          "phone": "",
+          "email": "",
+          "avatar": "assets/avatares/grace-hopper.jpg",
+          "role": "Informática y pionera de los compiladores"
         },
         {
-          "fullName": "Valeria Ortiz",
-          "phone": "+53 5000 0011",
-          "email": "valeria.ortiz@ejemplo.com",
-          "avatar": "assets/avatares/avatar-2.svg",
-          "role": "Autora de ejercicios",
-          "placeholder": true
+          "fullName": "John von Neumann",
+          "phone": "",
+          "email": "",
+          "avatar": "assets/avatares/john-von-neumann.jpg",
+          "role": "Matemático y arquitecto de computadoras"
+        },
+        {
+          "fullName": "Claude Shannon",
+          "phone": "",
+          "email": "",
+          "avatar": "assets/avatares/claude-shannon.jpg",
+          "role": "Matemático y padre de la teoría de la información"
+        },
+        {
+          "fullName": "Donald Knuth",
+          "phone": "",
+          "email": "",
+          "avatar": "assets/avatares/donald-knuth.jpg",
+          "role": "Informático y autor de The Art of Computer Programming"
+        },
+        {
+          "fullName": "Edsger W. Dijkstra",
+          "phone": "",
+          "email": "",
+          "avatar": "assets/avatares/edsger-dijkstra.jpg",
+          "role": "Informático y pionero de los algoritmos"
+        },
+        {
+          "fullName": "Emmy Noether",
+          "phone": "",
+          "email": "",
+          "avatar": "assets/avatares/emmy-noether.jpg",
+          "role": "Matemática y pionera del álgebra abstracta"
+        },
+        {
+          "fullName": "Carl Friedrich Gauss",
+          "phone": "",
+          "email": "",
+          "avatar": "assets/avatares/carl-friedrich-gauss.jpg",
+          "role": "Matemático y astrónomo"
+        },
+        {
+          "fullName": "Leonhard Euler",
+          "phone": "",
+          "email": "",
+          "avatar": "assets/avatares/leonhard-euler.jpg",
+          "role": "Matemático y físico"
         }
       ]
     }

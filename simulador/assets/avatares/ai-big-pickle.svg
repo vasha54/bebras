@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="bp-title">
+  <title id="bp-title">Big Pickle</title>
+  <rect width="128" height="128" fill="#173a24"/>
+  <g transform="rotate(-32 64 64)">
+    <rect x="45" y="14" width="38" height="100" rx="19" fill="#7ac74f"/>
+    <rect x="53" y="26" width="10" height="76" rx="5" fill="#9be36b" opacity="0.65"/>
+    <circle cx="62" cy="36" r="3" fill="#3f7a25"/>
+    <circle cx="74" cy="52" r="3" fill="#3f7a25"/>
+    <circle cx="60" cy="70" r="3" fill="#3f7a25"/>
+    <circle cx="74" cy="88" r="3" fill="#3f7a25"/>
+    <circle cx="62" cy="104" r="3" fill="#3f7a25"/>
+  </g>
+</svg>

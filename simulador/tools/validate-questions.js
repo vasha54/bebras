@@ -22,6 +22,11 @@ var EXPECTED_CATEGORIES = [
   { id: "senior", name: "Senior", prefix: "sn" }
 ];
 
+var CUSTOM_DIR = "data/questions-custom";
+var CANONICAL_CATEGORY_IDS = EXPECTED_CATEGORIES.map(function (category) {
+  return category.id;
+});
+
 var TOPICS = {
   superpeques: [
     { name: "patrones y secuencias", pattern: /patrón|secuencia/i },
@@ -93,6 +98,127 @@ function loadQuestions(relativePath, categories) {
     return [];
   }
   return bank;
+}
+
+function listCustomFiles() {
+  var directory = path.join(ROOT, CUSTOM_DIR);
+  var entries;
+  try {
+    entries = fs.readdirSync(directory);
+  } catch (error) {
+    fail(CUSTOM_DIR + ": no se pudo leer el directorio (" + error.message + ").");
+    return [];
+  }
+  var files = [];
+  entries.forEach(function (name) {
+    if (!/\.js$/i.test(name)) {
+      return;
+    }
+    var fullPath = path.join(directory, name);
+    try {
+      if (!fs.statSync(fullPath).isFile()) {
+        return;
+      }
+    } catch (error) {
+      fail(CUSTOM_DIR + "/" + name + ": no se pudo leer el archivo (" + error.message + ").");
+      return;
+    }
+    files.push(name);
+  });
+  files.sort();
+  return files;
+}
+
+function customFileCategories(relativePath, name) {
+  var base = name.replace(/\.js$/i, "");
+  var ids = base === "all" ? CANONICAL_CATEGORY_IDS.slice() : base.split("-");
+  var seen = new Set();
+  var valid = true;
+  ids.forEach(function (id) {
+    if (CANONICAL_CATEGORY_IDS.indexOf(id) === -1) {
+      fail(relativePath + ": el nombre del archivo contiene la categoría desconocida «" + id + "».");
+      valid = false;
+    } else if (seen.has(id)) {
+      fail(relativePath + ": la categoría «" + id + "» está repetida en el nombre del archivo.");
+      valid = false;
+    }
+    seen.add(id);
+  });
+  if (!valid) {
+    return null;
+  }
+  var canonical = CANONICAL_CATEGORY_IDS.filter(function (id) {
+    return seen.has(id);
+  });
+  if (ids.join("-") !== canonical.join("-")) {
+    fail(relativePath + ": las categorías del nombre del archivo deben estar en orden canónico (" + canonical.join("-") + ".js).");
+  }
+  return canonical;
+}
+
+function checkCustomFileStructure(relativePath, name, bank) {
+  var fileCategories = customFileCategories(relativePath, name);
+  if (!fileCategories) {
+    return;
+  }
+  var expected = new Set(fileCategories);
+  bank.forEach(function (question, index) {
+    if (!question || typeof question !== "object" || Array.isArray(question) || !Array.isArray(question.categories)) {
+      return;
+    }
+    var actual = new Set();
+    var hasEmptyCategory = false;
+    question.categories.forEach(function (category) {
+      var categoryId = Engine.normalizeText(category);
+      if (categoryId === "") {
+        hasEmptyCategory = true;
+        return;
+      }
+      actual.add(categoryId);
+    });
+    if (hasEmptyCategory) {
+      return;
+    }
+    var matches = actual.size === expected.size && fileCategories.every(function (id) {
+      return actual.has(id);
+    });
+    if (!matches) {
+      fail(
+        relativePath + ", " + labelFor(question, index) +
+        ": las categorías de la pregunta no coinciden con las del archivo (" +
+        fileCategories.join(", ") + ")."
+      );
+    }
+  });
+}
+
+function loadCustomQuestions() {
+  var files = listCustomFiles();
+  var questions = [];
+  files.forEach(function (name) {
+    var relativePath = CUSTOM_DIR + "/" + name;
+    var windowObject;
+    try {
+      windowObject = loadScript(relativePath);
+    } catch (error) {
+      fail(relativePath + ": no se pudo cargar (" + error.message + ").");
+      return;
+    }
+    var bank = windowObject.BEBRAS_QUESTIONS;
+    if (!Array.isArray(bank)) {
+      fail(relativePath + ": debe asignar un arreglo a window.BEBRAS_QUESTIONS.");
+      return;
+    }
+    checkCustomFileStructure(relativePath, name, bank);
+    bank.forEach(function (question, index) {
+      questions.push({
+        file: relativePath,
+        index: index,
+        question: question
+      });
+    });
+  });
+  return { files: files, questions: questions };
 }
 
 function checkCategories(categories) {
@@ -269,16 +395,18 @@ function checkCustomBank(custom, categories, builtInIds) {
     return;
   }
   var seen = new Set();
-  custom.forEach(function (question, index) {
-    var label = labelFor(question, index);
+  custom.forEach(function (entry) {
+    var question = entry.question;
+    var filePath = entry.file;
+    var label = labelFor(question, entry.index);
     if (!question || typeof question !== "object" || Array.isArray(question)) {
-      fail("data/questions-custom.js, " + label + ": debe ser un objeto de pregunta.");
+      fail(filePath + ", " + label + ": debe ser un objeto de pregunta.");
       return;
     }
     var id = Engine.normalizeText(question.id);
     if (id !== "") {
       if (seen.has(id)) {
-        fail("data/questions-custom.js: el id «" + id + "» está repetido.");
+        fail(filePath + ", " + label + ": el id «" + id + "» está repetido.");
       }
       seen.add(id);
       if (builtInIds.has(id)) {
@@ -286,7 +414,7 @@ function checkCustomBank(custom, categories, builtInIds) {
       }
     }
     Engine.validateQuestion(question, categories).forEach(function (message) {
-      fail("data/questions-custom.js, " + label + ": " + message);
+      fail(filePath + ", " + label + ": " + message);
     });
   });
 }
@@ -344,14 +472,14 @@ function main() {
     return id !== "";
   }));
 
-  var custom = [];
-  try {
-    custom = loadQuestions("data/questions-custom.js", categories);
-  } catch (error) {
-    fail("No se pudo leer data/questions-custom.js: " + error.message);
-  }
+  var customResult = loadCustomQuestions();
+  var custom = customResult.questions;
+  var customFileCount = customResult.files.length;
   checkCustomBank(custom, categories, builtInIds);
-  console.log("Archivo personalizado: " + custom.length + " pregunta" + (custom.length === 1 ? "" : "s") + ".");
+  console.log(
+    "Preguntas personalizadas: " + custom.length + " pregunta" + (custom.length === 1 ? "" : "s") +
+    " en " + customFileCount + " archivo" + (customFileCount === 1 ? "" : "s") + "."
+  );
 
   if (warnings.length > 0) {
     console.log("");

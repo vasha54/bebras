@@ -31,9 +31,15 @@
 
   <main id="app" class="container" tabindex="-1">
     <noscript>
-      <div class="card notice-card">
+      <div class="card noscript-card">
         <h1>Necesitas activar JavaScript</h1>
         <p>Este simulador funciona en tu navegador. Activa JavaScript para poder usarlo.</p>
+        <p>Si el mensaje aparece aunque JavaScript esté activado, es probable que el archivo se haya abierto con un visor o una vista previa que no ejecuta JavaScript.</p>
+        <ul>
+          <li>Abre <code>index.html</code> con un navegador real: Chrome, Firefox, Edge o Safari.</li>
+          <li>En una tablet, mantén pulsado el archivo y elige <strong>Abrir con → Chrome</strong>.</li>
+        </ul>
+        <p>Más ayuda en el <a href="MANUAL-TABLET.pdf">manual para tablet</a>.</p>
       </div>
     </noscript>
   </main>
@@ -47,9 +53,22 @@
 
   <dialog id="finish-dialog" class="modal" aria-labelledby="finish-dialog-title"></dialog>
 
+  <script src="data/version.js"></script>
   <script src="data/categories.js"></script>
   <script src="data/questions.js"></script>
-  <script src="data/questions-custom.js"></script>
+  <script src="data/questions-custom/all.js"></script>
+  <script src="data/questions-custom/superpeques.js"></script>
+  <script src="data/questions-custom/peques.js"></script>
+  <script src="data/questions-custom/benjamin.js"></script>
+  <script src="data/questions-custom/cadetes.js"></script>
+  <script src="data/questions-custom/junior.js"></script>
+  <script src="data/questions-custom/senior.js"></script>
+  <script src="data/questions-custom/superpeques-peques.js"></script>
+  <script src="data/questions-custom/cadetes-junior.js"></script>
+  <script src="data/questions-custom/junior-senior.js"></script>
+  <script src="data/questions-custom/peques-benjamin-cadetes-junior.js"></script>
+  <script src="data/questions-custom/superpeques-peques-benjamin-cadetes.js"></script>
+  <script src="data/questions-custom/cadetes-junior-senior.js"></script>
   <script src="js/engine.js"></script>
   <script src="js/storage.js"></script>
   <script src="js/app.js"></script>
