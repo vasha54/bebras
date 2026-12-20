@@ -34,7 +34,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-pq-11.jpg",
+        "src": "assets/preguntas/questions/add-pq-11.webp",
         "alt": "Triciclo con el patrón de figuras en la rueda y la huella que deja"
       }
     },
@@ -71,8 +71,44 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sp-11.jpg",
+        "src": "assets/preguntas/questions/add-sp-11.webp",
         "alt": "Pila de tazones de colores apilados en una cocina"
+      }
+    },
+    {
+      "id": "add-sp-12",
+      "categories": [
+        "superpeques"
+      ],
+      "difficulty": 2,
+      "title": "Simón dice",
+      "prompt": "Cuando se presiona el botón, los colores se mueven como muestra la imagen. Al principio están: arriba a la izquierda rojo, arriba a la derecha verde, abajo a la izquierda azul y abajo a la derecha amarillo. Después de una pulsación quedan: arriba a la izquierda azul, arriba a la derecha rojo, abajo a la izquierda amarillo y abajo a la derecha verde. Si presionamos el botón una vez más, ¿cómo quedarán los colores en este orden: arriba a la izquierda, arriba a la derecha, abajo a la izquierda, abajo a la derecha?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Amarillo, azul, verde, rojo",
+          "correct": true
+        },
+        {
+          "text": "Rojo, verde, azul, amarillo",
+          "correct": false
+        },
+        {
+          "text": "Azul, rojo, amarillo, verde",
+          "correct": false
+        },
+        {
+          "text": "Verde, amarillo, rojo, azul",
+          "correct": false
+        }
+      ],
+      "explanation": "Cada color se mueve a la siguiente esquina en el mismo ciclo: el rojo va de arriba a la izquierda a arriba a la derecha, el verde a abajo a la derecha, el amarillo a abajo a la izquierda y el azul a arriba a la izquierda. Aplicando el ciclo otra vez se obtiene: amarillo, azul, verde, rojo.",
+      "source": "Bebras Cuba · Simón dice",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sp-12.webp",
+        "alt": "Cuadrado con colores rojo, verde, azul y amarillo que se mueven al presionar un botón"
       }
     }
   ]

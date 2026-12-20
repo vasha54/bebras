@@ -130,7 +130,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-bn-04.jpg",
+        "src": "assets/preguntas/questions/add-bn-04.webp",
         "alt": "Imagen de la misión original: Vamos de compras"
       }
     },
@@ -166,7 +166,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-bn-05.jpg",
+        "src": "assets/preguntas/questions/add-bn-05.webp",
         "alt": "Imagen de la misión original: Tortuga y liebre"
       }
     },
@@ -202,7 +202,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-bn-06.jpg",
+        "src": "assets/preguntas/questions/add-bn-06.webp",
         "alt": "Imagen de la misión original: Números de casa"
       }
     },
@@ -238,7 +238,7 @@
       "shuffleOptions": false,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-bn-07.jpg",
+        "src": "assets/preguntas/questions/add-bn-07.webp",
         "alt": "Imagen de la misión original: Relleno de hamburguesas"
       }
     },
@@ -274,7 +274,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-bn-08.jpg",
+        "src": "assets/preguntas/questions/add-bn-08.webp",
         "alt": "Imagen de la misión original: Montañista"
       }
     },
@@ -372,7 +372,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-bn-11.jpg",
+        "src": "assets/preguntas/questions/add-bn-11.webp",
         "alt": "Diez botellas con distintos niveles de jugo de naranja"
       }
     },
@@ -408,7 +408,7 @@
       "shuffleOptions": false,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-bn-13.jpg",
+        "src": "assets/preguntas/questions/add-bn-13.webp",
         "alt": "Cuatro secuencias de pelotas rojas y azules marcadas A, B, C y D"
       }
     },
@@ -444,7 +444,7 @@
       "shuffleOptions": false,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-bn-14.jpg",
+        "src": "assets/preguntas/questions/add-bn-14.webp",
         "alt": "Mapa de la Isla del Tesoro con el pirata arriba a la izquierda y el cofre abajo a la derecha"
       }
     },
@@ -480,7 +480,7 @@
       "shuffleOptions": false,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-bn-15.jpg",
+        "src": "assets/preguntas/questions/add-bn-15.webp",
         "alt": "Diagrama de transiciones entre mosaicos de Superbebras y cuatro secuencias de fondo"
       }
     },
@@ -516,7 +516,7 @@
       "shuffleOptions": false,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-bn-16.jpg",
+        "src": "assets/preguntas/questions/add-bn-16.webp",
         "alt": "Paquete doblado en forma de pirámide y cuatro opciones de desarrollo A, B, C y D"
       }
     },
@@ -552,7 +552,7 @@
       "shuffleOptions": false,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-bn-17.jpg",
+        "src": "assets/preguntas/questions/add-bn-17.webp",
         "alt": "Flor mágica con botones florales que se duplican cada día"
       }
     }

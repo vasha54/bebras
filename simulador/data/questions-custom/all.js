@@ -38,7 +38,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-all-01.jpg",
+        "src": "assets/preguntas/questions/add-all-01.webp",
         "alt": "Cuadrícula con flechas y cuatro entradas a la izquierda; la salida FINISH está a la derecha de la fila inferior"
       }
     }

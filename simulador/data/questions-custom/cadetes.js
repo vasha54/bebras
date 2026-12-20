@@ -33,7 +33,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-cd-01.jpg",
+        "src": "assets/preguntas/questions/add-cd-01.webp",
         "alt": "Imagen de la misión original: Cambio de vías"
       }
     },
@@ -193,7 +193,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-cd-06.jpg",
+        "src": "assets/preguntas/questions/add-cd-06.webp",
         "alt": "Imagen de la misión original: En la biblioteca"
       }
     },
@@ -229,7 +229,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-cd-07.jpg",
+        "src": "assets/preguntas/questions/add-cd-07.webp",
         "alt": "Imagen de la misión original: Las noticias viajan rápido"
       }
     },
@@ -265,7 +265,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-cd-08.jpg",
+        "src": "assets/preguntas/questions/add-cd-08.webp",
         "alt": "Imagen de la misión original: Tiendas de comestibles"
       }
     }

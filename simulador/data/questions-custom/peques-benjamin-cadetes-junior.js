@@ -79,7 +79,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-bn-18.jpg",
+        "src": "assets/preguntas/questions/add-bn-18.webp",
         "alt": "Red de cabañas y árboles conectados por senderos de igual longitud"
       }
     }

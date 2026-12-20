@@ -31,8 +31,46 @@
       "shuffleOptions": false,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-26.jpg",
+        "src": "assets/preguntas/questions/add-sn-26.webp",
         "alt": "Cuadrícula con árboles alrededor del estanque y casillas numeradas"
+      }
+    },
+    {
+      "id": "add-cd-11",
+      "categories": [
+        "cadetes",
+        "junior",
+        "senior"
+      ],
+      "difficulty": 3,
+      "title": "Alpinista",
+      "prompt": "Juana es una alpinista. Le encanta la cadena montañosa que se muestra, que tiene once picos. Juana siempre sube a un pico más alto cuando una montaña justo al lado de ella es más alta. Si hay dos montañas justo al lado de ella y ambas son más altas, siempre subirá a la más alta. Continúa haciendo esto hasta que no haya una montaña más alta justo al lado de ella. ¿Desde cuántos picos (incluido el pico más alto) alcanzará Juana el pico más alto?",
+      "type": "single",
+      "options": [
+        {
+          "text": "2 picos",
+          "correct": false
+        },
+        {
+          "text": "3 picos",
+          "correct": true
+        },
+        {
+          "text": "4 picos",
+          "correct": false
+        },
+        {
+          "text": "5 picos",
+          "correct": false
+        }
+      ],
+      "explanation": "El pico más alto es el central. Solo se llega a él desde sus dos picos vecinos inmediatos: el pequeño pico de su izquierda y el pico medio de su derecha. Desde los picos más alejados, el algoritmo greedy queda atrapado en máximos locales, como el pico alto de la izquierda o el pico alto de la derecha, que no tienen un vecino más alto. Por tanto, Juana alcanza el pico más alto desde 3 picos: el pico más alto y sus dos vecinos.",
+      "source": "Bebras · Alpinista",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-cd-11.webp",
+        "alt": "Cadena montañosa con once picos y el pico más alto en el centro"
       }
     }
   ]

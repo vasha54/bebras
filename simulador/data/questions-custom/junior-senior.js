@@ -34,7 +34,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-cd-09.jpg",
+        "src": "assets/preguntas/questions/add-cd-09.webp",
         "alt": "Castillo con ocho habitaciones A-H y puertas de distintos colores"
       }
     },
@@ -71,7 +71,7 @@
       "shuffleOptions": false,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-jr-06.jpg",
+        "src": "assets/preguntas/questions/add-jr-06.webp",
         "alt": "10 fichas de dominó sobre una mesa"
       }
     }

@@ -38,7 +38,7 @@
       "shuffleOptions": false,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-cd-10.jpg",
+        "src": "assets/preguntas/questions/add-cd-10.webp",
         "alt": "Tablero con pilas de discos de alturas 1, 6, 4, 2, 5 y 3 y un marcador inferior"
       }
     },
@@ -75,8 +75,49 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-jr-05.jpg",
+        "src": "assets/preguntas/questions/add-jr-05.webp",
         "alt": "Torre de seis bloques numerados de arriba hacia abajo: 7, 4, 5, 3, 6 y 5"
+      }
+    },
+    {
+      "id": "add-cd-12",
+      "categories": [
+        "cadetes",
+        "junior"
+      ],
+      "difficulty": 3,
+      "title": "El cuadrado",
+      "prompt": "Debes crear un cuadrado con cuatro cartas. Dos bordes en contacto deben mostrar el mismo símbolo. Si quieres crear un cuadrado con las cartas A, B, C, D y E de la imagen, ¿qué carta NO vas a usar?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Carta A",
+          "correct": false
+        },
+        {
+          "text": "Carta B",
+          "correct": false
+        },
+        {
+          "text": "Carta C",
+          "correct": true
+        },
+        {
+          "text": "Carta D",
+          "correct": false
+        },
+        {
+          "text": "Carta E",
+          "correct": false
+        }
+      ],
+      "explanation": "La carta C tiene dos bordes con estrella azul y un borde con una nube negra; ninguno de esos símbolos aparece en otra carta. En un cuadrado de 2×2 cada carta es una esquina y necesita dos bordes interiores que coincidan con las cartas vecinas. La carta C solo tiene un borde que puede coincidir con otra carta, el rectángulo rosa, por lo que no puede formar parte del cuadrado. Las cartas A, B, D y E sí pueden colocarse formando un cuadrado válido.",
+      "source": "Bebras · El cuadrado",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-cd-12.webp",
+        "alt": "Cinco cartas A, B, C, D y E con símbolos en sus bordes"
       }
     }
   ]

@@ -188,7 +188,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-pq-07.jpg",
+        "src": "assets/preguntas/questions/add-pq-07.webp",
         "alt": "Imagen de la misión original: La tira"
       }
     },
@@ -224,7 +224,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-pq-08.jpg",
+        "src": "assets/preguntas/questions/add-pq-08.webp",
         "alt": "Imagen de la misión original: Cumpleaños"
       }
     },
@@ -260,7 +260,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-pq-09.jpg",
+        "src": "assets/preguntas/questions/add-pq-09.webp",
         "alt": "Imagen de la misión original: Mañana"
       }
     },
@@ -296,7 +296,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-pq-10.jpg",
+        "src": "assets/preguntas/questions/add-pq-10.webp",
         "alt": "Imagen de la misión original: Cordones"
       }
     }

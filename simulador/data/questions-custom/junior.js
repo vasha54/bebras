@@ -33,7 +33,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-jr-01.jpg",
+        "src": "assets/preguntas/questions/add-jr-01.webp",
         "alt": "Imagen de la misión original: Gato y ratón"
       }
     },
@@ -131,7 +131,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-jr-04.jpg",
+        "src": "assets/preguntas/questions/add-jr-04.webp",
         "alt": "Imagen de la misión original: Los guardaparque"
       }
     }

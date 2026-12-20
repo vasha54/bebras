@@ -157,7 +157,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-05.jpg",
+        "src": "assets/preguntas/questions/add-sn-05.webp",
         "alt": "Imagen de la misión original: Casa castor"
       }
     },
@@ -193,7 +193,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-06.jpg",
+        "src": "assets/preguntas/questions/add-sn-06.webp",
         "alt": "Imagen de la misión original: Lindas baldosas"
       }
     },
@@ -229,7 +229,7 @@
       "shuffleOptions": false,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-07.jpg",
+        "src": "assets/preguntas/questions/add-sn-07.webp",
         "alt": "Imagen de la misión original: Lenguaje castor"
       }
     },
@@ -307,7 +307,7 @@
       "options": [
         {
           "text": "Collar A",
-          "correct": false
+          "correct": true
         },
         {
           "text": "Collar B",
@@ -319,15 +319,15 @@
         },
         {
           "text": "Collar D",
-          "correct": true
+          "correct": false
         }
       ],
-      "explanation": "En el collar D las frutas rojas están entre grupos de agujas y la cantidad de semillas marrones es igual a la cantidad de agujas de pino. Los demás fallan en alguna de las dos condiciones.",
+      "explanation": "En el collar A las frutas rojas están entre grupos de agujas y la cantidad de semillas marrones es igual a la cantidad de agujas de pino. Los demás fallan en alguna de las dos condiciones.",
       "source": "Bebras Cuba · Collar de castor",
       "shuffleOptions": false,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-10.jpg",
+        "src": "assets/preguntas/questions/add-sn-10.webp",
         "alt": "Imagen de la misión original: Collar de castor"
       }
     },
@@ -363,7 +363,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-11.jpg",
+        "src": "assets/preguntas/questions/add-sn-11.webp",
         "alt": "Cinco tarjetas en fila: castor, canguro, castor, canguro y castor"
       }
     },
@@ -399,7 +399,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-12.jpg",
+        "src": "assets/preguntas/questions/add-sn-12.webp",
         "alt": "Imagen de la misión original: Gato y ratón"
       }
     },
@@ -435,7 +435,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-13.jpg",
+        "src": "assets/preguntas/questions/add-sn-13.webp",
         "alt": "Imagen de la misión original: Recorrido de Harry"
       }
     },
@@ -541,7 +541,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-19.jpg",
+        "src": "assets/preguntas/questions/add-sn-19.webp",
         "alt": "Imagen de la misión original: El juego de las caracolas"
       }
     },
@@ -585,7 +585,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-20.jpg",
+        "src": "assets/preguntas/questions/add-sn-20.webp",
         "alt": "Imagen de la misión original: Virus"
       }
     },
@@ -621,7 +621,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-21.jpg",
+        "src": "assets/preguntas/questions/add-sn-21.webp",
         "alt": "Imagen de la misión original: Película favorita"
       }
     },
@@ -661,7 +661,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-22.jpg",
+        "src": "assets/preguntas/questions/add-sn-22.webp",
         "alt": "Imagen de la misión original: Sigue cambiando"
       }
     },
@@ -697,7 +697,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-23.jpg",
+        "src": "assets/preguntas/questions/add-sn-23.webp",
         "alt": "Imagen de la misión original: El juego de la vida"
       }
     },
@@ -733,7 +733,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-24.jpg",
+        "src": "assets/preguntas/questions/add-sn-24.webp",
         "alt": "Imagen de la misión original: Gráficos de tortugas"
       }
     },
@@ -773,7 +773,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-25.jpg",
+        "src": "assets/preguntas/questions/add-sn-25.webp",
         "alt": "Imagen de la misión original: Luces encendidas"
       }
     },
@@ -805,7 +805,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-26.jpg",
+        "src": "assets/preguntas/questions/add-sn-26.webp",
         "alt": "Imagen de la misión original: El mapa de la comida"
       }
     },
@@ -841,7 +841,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-27.jpg",
+        "src": "assets/preguntas/questions/add-sn-27.webp",
         "alt": "Imagen de la misión original: Transportando manzanas"
       }
     },
@@ -877,7 +877,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sn-28.jpg",
+        "src": "assets/preguntas/questions/add-sn-28.webp",
         "alt": "Imagen de la misión original: Red ferroviaria"
       }
     }

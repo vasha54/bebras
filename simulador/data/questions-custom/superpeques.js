@@ -37,7 +37,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sp-01.jpg",
+        "src": "assets/preguntas/questions/add-sp-01.webp",
         "alt": "Imagen de la misión original: El frasco de miel"
       }
     },
@@ -73,7 +73,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sp-02.jpg",
+        "src": "assets/preguntas/questions/add-sp-02.webp",
         "alt": "Imagen de la misión original: Procesamiento de objetos"
       }
     },
@@ -109,7 +109,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sp-03.jpg",
+        "src": "assets/preguntas/questions/add-sp-03.webp",
         "alt": "Imagen de la misión original: Camino al hormiguero"
       }
     },
@@ -145,7 +145,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sp-04.jpg",
+        "src": "assets/preguntas/questions/add-sp-04.webp",
         "alt": "Imagen de la misión original: Descubre la moneda"
       }
     },
@@ -181,7 +181,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sp-05.jpg",
+        "src": "assets/preguntas/questions/add-sp-05.webp",
         "alt": "Imagen de la misión original: Zoológico de criaturas"
       }
     },
@@ -217,7 +217,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sp-06.jpg",
+        "src": "assets/preguntas/questions/add-sp-06.webp",
         "alt": "Imagen de la misión original: Pájaros coloridos"
       }
     },
@@ -253,7 +253,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sp-07.jpg",
+        "src": "assets/preguntas/questions/add-sp-07.webp",
         "alt": "Imagen de la misión original: Abejas voladoras"
       }
     },
@@ -289,7 +289,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sp-08.jpg",
+        "src": "assets/preguntas/questions/add-sp-08.webp",
         "alt": "Imagen de la misión original: Pinturas Bebras"
       }
     },
@@ -325,7 +325,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sp-09.jpg",
+        "src": "assets/preguntas/questions/add-sp-09.webp",
         "alt": "Imagen de la misión original: Huellas"
       }
     },
@@ -361,7 +361,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-sp-10.jpg",
+        "src": "assets/preguntas/questions/add-sp-10.webp",
         "alt": "Imagen de la misión original: Muñeca bailarina"
       }
     }

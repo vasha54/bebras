@@ -36,7 +36,7 @@
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-pq-12.jpg",
+        "src": "assets/preguntas/questions/add-pq-12.webp",
         "alt": "Estanque con números del 1 al 20 escondidos en el dibujo"
       }
     }

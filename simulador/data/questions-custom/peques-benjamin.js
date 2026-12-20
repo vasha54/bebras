@@ -35,7 +35,7 @@
             "shuffleOptions": true,
             "media": {
                 "type": "image",
-                "src": "assets/preguntas/questions/add-pq-02.jpg",
+                "src": "assets/preguntas/questions/add-pq-02.webp",
                 "alt": "Imagen de la misión original: Ticket dorado"
             }
         }
