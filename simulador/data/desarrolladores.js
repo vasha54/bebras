@@ -62,7 +62,14 @@ window.BEBRAS_TEAM = {
           "email": "",
           "avatar": "assets/avatares/gerardo-almira.svg",
           "role": "Encargado de correcciones"
-        }
+        },
+        {
+          "fullName": "Sofía Valdés La Rosa",
+          "phone": "+53 5 376 1315",
+          "email": "",
+          "avatar": "assets/avatares/sofia-valdes.svg",
+          "role": "Encargado de correcciones"
+        },
       ]
     },
     {
