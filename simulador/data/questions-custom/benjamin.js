@@ -485,42 +485,6 @@
       }
     },
     {
-      "id": "add-bn-16",
-      "categories": [
-        "benjamin"
-      ],
-      "difficulty": 3,
-      "title": "Abrir el paquete",
-      "prompt": "El pequeño castor Tobías recibió un paquete de regalo doblado en cinco partes. Cuando desdobló el regalo, vio que cada parte del paquete era igual en ambos lados. ¿Cómo se verá el paquete de regalo cuando Todd lo desdoble y mire desde abajo?",
-      "type": "single",
-      "options": [
-        {
-          "text": "Opción A",
-          "correct": false
-        },
-        {
-          "text": "Opción B",
-          "correct": true
-        },
-        {
-          "text": "Opción C",
-          "correct": false
-        },
-        {
-          "text": "Opción D",
-          "correct": false
-        }
-      ],
-      "explanation": "La parte cuadrada es la base , con rayas rojas y blancas con esto la opción A queda descartada. La opcion B es la correcta porque la cara triangular blanca queda la izquierda y la cara triangular azul queda arriba",
-      "source": "Bebras Cuba · Abrir el paquete",
-      "shuffleOptions": false,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-bn-16.webp",
-        "alt": "Paquete doblado en forma de pirámide y cuatro opciones de desarrollo A, B, C y D"
-      }
-    },
-    {
       "id": "add-bn-17",
       "categories": [
         "benjamin"
@@ -554,6 +518,50 @@
         "type": "image",
         "src": "assets/preguntas/questions/add-bn-17.webp",
         "alt": "Flor mágica con botones florales que se duplican cada día"
+      }
+    },
+    {
+      "id": "add-bn-19",
+      "categories": [
+        "benjamin"
+      ],
+      "difficulty": 3,
+      "title": "Rompecabezas",
+      "prompt": "Hay un castor al que le encantan los rompecabezas y actualmente tiene cuatro rompecabezas. Cada uno consta de 16 piezas dispuestas en una cuadrícula de 4×4. Mientras que las formas de las piezas son las mismas en los cuatro rompecabezas, algunas piezas están compuestas de diferentes colores. El castor va a viajar y quiere llevarse los cuatro rompecabezas, pero no hay espacio suficiente en su maleta. Así que pensó en llevarse las 16 piezas del rompecabezas 1 y piezas adicionales de diferentes colores para poder completar también los otros rompecabezas. ¿Cuántas piezas adicionales tiene que empacar el castor además de las piezas del rompecabezas 1?",
+      "type": "single",
+      "options": [
+        {
+          "text": "4",
+          "correct": false
+        },
+        {
+          "text": "8",
+          "correct": false
+        },
+        {
+          "text": "9",
+          "correct": false
+        },
+        {
+          "text": "10",
+          "correct": false
+        },
+        {
+          "text": "12",
+          "correct": true
+        },
+        {
+          "text": "15",
+          "correct": false
+        }
+      ],
+      "explanation": "Al comparar las cuatro cuadrículas posición por posición, se cuentan las variantes de color distintas que aparecen en cada posición. En total hacen falta 28 piezas diferentes para poder formar los cuatro rompecabezas. Como el castor ya lleva las 16 piezas del rompecabezas 1, necesita 28 − 16 = 12 piezas adicionales.",
+      "source": "Bebras Cuba · Rompecabezas",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-bn-19.webp",
+        "alt": "Cuatro rompecabezas de 4×4 con las mismas formas de piezas y distintos colores"
       }
     }
   ]

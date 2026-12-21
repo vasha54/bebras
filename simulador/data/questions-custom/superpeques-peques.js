@@ -78,7 +78,8 @@
     {
       "id": "add-sp-12",
       "categories": [
-        "superpeques"
+        "superpeques",
+          "peques"
       ],
       "difficulty": 2,
       "title": "Simón dice",
@@ -110,6 +111,43 @@
         "src": "assets/preguntas/questions/add-sp-12.webp",
         "alt": "Cuadrado con colores rojo, verde, azul y amarillo que se mueven al presionar un botón"
       }
-    }
+    },
+    {
+      "id": "add-pq-08",
+      "categories": [
+        "peques",
+        "superpeques",
+      ],
+      "difficulty": 2,
+      "title": "Cumpleaños",
+      "prompt": "En Beaverland solo existen los números 0 y 1. En la tabla de la imagen, 0000 es el 0, 0001 es el 1, 0010 es el 2, y así hasta 1101 que es el 13. Encender una vela significa 1 y apagarla significa 0. En el pastel hay cuatro velas: encendida, encendida, apagada, apagada. ¿Cuántos años tiene el castor?",
+      "type": "single",
+      "options": [
+        {
+          "text": "3 años",
+          "correct": false
+        },
+        {
+          "text": "10 años",
+          "correct": false
+        },
+        {
+          "text": "12 años",
+          "correct": true
+        },
+        {
+          "text": "13 años",
+          "correct": false
+        }
+      ],
+      "explanation": "Las velas forman el código 1100, que en la tabla corresponde al número 12.",
+      "source": "Bebras Cuba · Cumpleaños",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-pq-08.webp",
+        "alt": "Imagen de la misión original: Cumpleaños"
+      }
+    },
   ]
 );

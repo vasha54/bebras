@@ -72,6 +72,44 @@
         "src": "assets/preguntas/questions/add-cd-11.webp",
         "alt": "Cadena montañosa con once picos y el pico más alto en el centro"
       }
+    },
+    {
+      "id": "add-sn-27",
+      "categories": [
+        "cadetes",
+        "junior",
+        "senior"
+      ],
+      "difficulty": 2,
+      "title": "Transportando manzanas",
+      "prompt": "Un camión reparte manzanas desde la verdulería a tres tiendas. Al salir, un cartel con tres luces le indica el destino: si la estrella roja está encendida va a la tienda 1; si la luna amarilla está encendida va a la tienda 2; si el triángulo verde está encendido va a la tienda 3. Pueden encenderse varias luces a la vez. La tienda 1 tiene prioridad máxima, y las tiendas 2 y 3 tienen la misma prioridad. Después de cada entrega el camión regresa y las luces se apagan. En la primera salida el camión fue a la tienda 1, en la segunda a la tienda 2 y en la tercera a la tienda 1. En la imagen, cada opción muestra las tres señales vistas por el conductor, de arriba abajo en el orden de las salidas. ¿Cuáles fueron las tres señales?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Señales A",
+          "correct": true
+        },
+        {
+          "text": "Señales B",
+          "correct": false
+        },
+        {
+          "text": "Señales C",
+          "correct": false
+        },
+        {
+          "text": "Señales D",
+          "correct": false
+        }
+      ],
+      "explanation": "En la primera y en la tercera salida el camión fue a la tienda 1, así que la estrella roja debía estar encendida en ambas señales. En la segunda salida fue a la tienda 2, así que la estrella roja debía estar apagada y la luna amarilla encendida. Solo las señales A cumplen esto: roja; amarilla y verde; roja y verde. En B la segunda señal tiene la roja encendida, en C la tercera solo tiene la verde (llevaría a la tienda 3) y en D la primera solo tiene la verde (llevaría a la tienda 3). En la segunda señal de A también está la verde, pero como las tiendas 2 y 3 tienen la misma prioridad, el camión pudo elegir la tienda 2.",
+      "source": "Bebras Cuba · Transportando manzanas",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sn-27.webp",
+        "alt": "Imagen de la misión original: Transportando manzanas"
+      }
     }
   ]
 );
