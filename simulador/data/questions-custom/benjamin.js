@@ -341,42 +341,6 @@
       "shuffleOptions": true
     },
     {
-      "id": "add-bn-11",
-      "categories": [
-        "benjamin"
-      ],
-      "difficulty": 2,
-      "title": "Jugo de naranja",
-      "prompt": "El castor Kamal puede beber de una botella solo si hay una botella con menos jugo inmediatamente a su izquierda y una botella con más jugo inmediatamente a su derecha. ¿De cuál de estas botellas puede beber Kamal?",
-      "type": "single",
-      "options": [
-        {
-          "text": "Botella 2",
-          "correct": false
-        },
-        {
-          "text": "Botella 3",
-          "correct": false
-        },
-        {
-          "text": "Botella 4",
-          "correct": true
-        },
-        {
-          "text": "Botella 5",
-          "correct": false
-        }
-      ],
-      "explanation": "La botella 4 es la única que cumple las dos condiciones: a su izquierda, la botella 3 tiene menos jugo, y a su derecha, la botella 5 tiene más jugo. Las demás botellas fallan al menos una condición.",
-      "source": "Bebras Cuba · Jugo de naranja",
-      "shuffleOptions": true,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-bn-11.webp",
-        "alt": "Diez botellas con distintos niveles de jugo de naranja"
-      }
-    },
-    {
       "id": "add-bn-13",
       "categories": [
         "benjamin"
@@ -562,6 +526,86 @@
         "type": "image",
         "src": "assets/preguntas/questions/add-bn-19.webp",
         "alt": "Cuatro rompecabezas de 4×4 con las mismas formas de piezas y distintos colores"
+      }
+    },
+    {
+      "id": "add-bn-20",
+      "categories": [
+        "benjamin"
+      ],
+      "difficulty": 3,
+      "title": "Árbol familiar",
+      "prompt": "Mario desea tener el árbol familiar de todos los hombres de su familia. Se sabe que: Víctor es hijo de David; Igor tiene un solo hijo llamado Patricio; Miguel es hermano de Pedro; Gustavo es el padre de Juan; el padre de Mario se llama Carlos; Pedro es hijo de Mario; el tío de Mario se llama Juan; José, David y Julián son primos de Mario; y en la familia también está Pablo. Una flecha de A a B significa que A es el padre de B. ¿Quién es el abuelo paterno de Mario?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Carlos",
+          "correct": false
+        },
+        {
+          "text": "Juan",
+          "correct": false
+        },
+        {
+          "text": "Gustavo",
+          "correct": true
+        },
+        {
+          "text": "David",
+          "correct": false
+        }
+      ],
+      "explanation": "El padre de Mario es Carlos. El tío de Mario es Juan, que es hermano de Carlos. Como Gustavo es el padre de Juan, también es el padre de Carlos; por tanto, Gustavo es el abuelo paterno de Mario.",
+      "source": "Bebras Cuba · Árbol familiar",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-bn-20.webp",
+        "alt": "Árbol familiar incompleto con Mario y varios nodos vacíos"
+      }
+    },
+    {
+      "id": "add-bn-22",
+      "categories": [
+        "benjamin"
+      ],
+      "difficulty": 2,
+      "title": "Árboles",
+      "prompt": "Andrea quiere colocar árboles en su jardín y debe cercarlos de manera que todos los árboles queden dentro de la cerca. Si vemos los árboles desde arriba, la cerca forma el contorno exterior que rodea a todos los árboles. En el ejemplo con 6 árboles, solo 5 son tocados por la cerca porque uno queda en el interior. Ahora Andrea plantó más árboles, como se ve en la imagen. ¿Cuántos árboles tocará la cerca?",
+      "type": "single",
+      "options": [
+        {
+          "text": "4",
+          "correct": false
+        },
+        {
+          "text": "5",
+          "correct": false
+        },
+        {
+          "text": "6",
+          "correct": true
+        },
+        {
+          "text": "7",
+          "correct": false
+        },
+        {
+          "text": "8",
+          "correct": false
+        },
+        {
+          "text": "9",
+          "correct": false
+        }
+      ],
+      "explanation": "La cerca debe rodear todos los árboles y tocará los que quedan en el contorno exterior, es decir, los vértices del polígono convexo que envuelve a todos los árboles. En la imagen, los árboles que tocan la cerca son 6: el de arriba a la izquierda, el de arriba a la derecha, el de la derecha, el de abajo a la derecha, el de abajo al centro y el de abajo a la izquierda. Los árboles del centro y los intermedios quedan dentro y no son tocados por la cerca.",
+      "source": "Bebras Cuba · Árboles",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-bn-22.webp",
+        "alt": "Vista desde arriba de varios árboles verdes en un jardín"
       }
     }
   ]

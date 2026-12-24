@@ -2,47 +2,6 @@
 (window.BEBRAS_QUESTIONS = window.BEBRAS_QUESTIONS || []).push(
   ...[
     {
-      "id": "add-cd-10",
-      "categories": [
-        "cadetes",
-        "junior"
-      ],
-      "difficulty": 2,
-      "title": "Sigue cambiando",
-      "prompt": "En un tablero hay dos filas de 6 celdas. En la fila superior hay pilas de discos de alturas 1, 6, 4, 2, 5 y 3, de izquierda a derecha. En la fila inferior hay un marcador que apunta inicialmente a las dos primeras celdas. Se repiten estos movimientos: si la celda izquierda del marcador es más alta que la derecha, se intercambian las dos celdas y el marcador se mueve una celda a la izquierda si es posible; si la celda izquierda es más baja que la derecha, no se intercambia nada y el marcador se mueve una celda a la derecha. ¿Cómo se verá la fila superior cuando el marcador termine en la celda más a la derecha?",
-      "type": "single",
-      "options": [
-        {
-          "text": "1, 6, 4, 2, 5, 3",
-          "correct": false
-        },
-        {
-          "text": "3, 5, 2, 4, 6, 1",
-          "correct": false
-        },
-        {
-          "text": "1, 2, 3, 4, 5, 6",
-          "correct": true
-        },
-        {
-          "text": "6, 5, 4, 3, 2, 1",
-          "correct": false
-        },
-        {
-          "text": "No hay solución: el marcador nunca llega a la celda más a la derecha.",
-          "correct": false
-        }
-      ],
-      "explanation": "El procedimiento funciona como un ordenamiento burbuja: cuando la pila izquierda es más alta, se intercambia y la pila grande avanza hacia la derecha; cuando la izquierda es más baja, el marcador avanza. Repitiendo los movimientos, las pilas mayores empujan a las menores hacia la izquierda y la fila termina ordenada de menor a mayor: 1, 2, 3, 4, 5, 6.",
-      "source": "Bebras Cuba · Sigue cambiando",
-      "shuffleOptions": false,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-cd-10.webp",
-        "alt": "Tablero con pilas de discos de alturas 1, 6, 4, 2, 5 y 3 y un marcador inferior"
-      }
-    },
-    {
       "id": "add-jr-05",
       "categories": [
         "cadetes",

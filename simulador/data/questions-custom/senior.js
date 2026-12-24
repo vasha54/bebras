@@ -126,42 +126,6 @@
       "shuffleOptions": true
     },
     {
-      "id": "add-sn-05",
-      "categories": [
-        "senior"
-      ],
-      "difficulty": 3,
-      "title": "Casa castor",
-      "prompt": "Las ventanas de la casa están marcadas por (fila, columna), con filas 1 a 3 de abajo hacia arriba y columnas 1 a 6 de izquierda a derecha, como se ve en la imagen. El año pasado se reemplazaron las ventanas [1, 2], [1, 6], [2, 2] y [2, 5]. Este año se quieren reemplazar otras ventanas, pero solo las que tienen 4 vecinas: a la izquierda, derecha, arriba y abajo. ¿Cuántas ventanas se reemplazarán este año?",
-      "type": "single",
-      "options": [
-        {
-          "text": "0",
-          "correct": false
-        },
-        {
-          "text": "1",
-          "correct": true
-        },
-        {
-          "text": "2",
-          "correct": false
-        },
-        {
-          "text": "3",
-          "correct": false
-        }
-      ],
-      "explanation": "Las ventanas con 4 vecinas son [2, 2] y [2, 5], pero ya fueron reemplazadas el año pasado. La única ventana nueva con 4 vecinas es [2, 4].",
-      "source": "Bebras Cuba · Casa del castor",
-      "shuffleOptions": true,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-sn-05.webp",
-        "alt": "Imagen de la misión original: Casa castor"
-      }
-    },
-    {
       "id": "add-sn-06",
       "categories": [
         "senior"
@@ -699,42 +663,6 @@
         "type": "image",
         "src": "assets/preguntas/questions/add-sn-23.webp",
         "alt": "Imagen de la misión original: El juego de la vida"
-      }
-    },
-    {
-      "id": "add-sn-24",
-      "categories": [
-        "senior"
-      ],
-      "difficulty": 2,
-      "title": "Gráficos de tortugas",
-      "prompt": "El robot tortuga dibuja un círculo completo con el comando círculo(d), de tamaño d, y al terminar queda en el mismo punto y con la misma orientación con que empezó. La tortuga dibuja un círculo con d=1, después otro con d=2, luego con d=3, y así sucesivamente hasta d=30, sin moverse ni girar entre un círculo y el siguiente. ¿Cuál de los patrones de la imagen se produce?",
-      "type": "single",
-      "options": [
-        {
-          "text": "Patrón A",
-          "correct": false
-        },
-        {
-          "text": "Patrón B",
-          "correct": false
-        },
-        {
-          "text": "Patrón C",
-          "correct": true
-        },
-        {
-          "text": "Patrón D",
-          "correct": false
-        }
-      ],
-      "explanation": "Al completar cada círculo, la tortuga vuelve al mismo punto y con la misma orientación. Por eso todos los círculos pasan por ese punto y son tangentes allí; como el tamaño aumenta, quedan uno dentro de otro, apoyados en el mismo punto, como en el patrón C. El patrón B (círculos concéntricos) exigiría que la tortuga estuviera en el centro, y el patrón A requeriría girar entre círculos.",
-      "source": "Bebras Cuba · Gráficos de tortugas",
-      "shuffleOptions": true,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-sn-24.webp",
-        "alt": "Imagen de la misión original: Gráficos de tortugas"
       }
     },
     {

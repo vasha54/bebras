@@ -149,5 +149,42 @@
         "alt": "Imagen de la misión original: Cumpleaños"
       }
     },
+    {
+      "id": "add-sp-14",
+      "categories": [
+        "superpeques",
+        "peques"
+      ],
+      "difficulty": 1,
+      "title": "Pajarera",
+      "prompt": "Estás construyendo una pajarera para un amigo que te ha dado estas instrucciones: “Me gustaría una pajarera con dos ventanas y un corazón”. Observa las cuatro pajareras de la imagen. ¿Qué pajarera se ajusta a esas reglas?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Casa 1",
+          "correct": false
+        },
+        {
+          "text": "Casa 2",
+          "correct": false
+        },
+        {
+          "text": "Casa 3",
+          "correct": true
+        },
+        {
+          "text": "Casa 4",
+          "correct": false
+        }
+      ],
+      "explanation": "La Casa 3 tiene exactamente dos ventanas y un corazón. La Casa 1 tiene una ventana y dos corazones; la Casa 2 tiene dos ventanas pero ninguna corazón; y la Casa 4 tiene una ventana, un corazón y una estrella.",
+      "source": "Bebras Cuba · Pajarera",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sp-14.webp",
+        "alt": "Cuatro pajareras de colores con ventanas, corazones y estrellas"
+      }
+    }
   ]
 );

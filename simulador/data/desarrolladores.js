@@ -68,8 +68,8 @@ window.BEBRAS_TEAM = {
           "phone": "+53 5 376 1315",
           "email": "",
           "avatar": "assets/avatares/sofia-valdes.svg",
-          "role": "Encargado de correcciones"
-        },
+          "role": "Encargada de correcciones"
+        }
       ]
     },
     {

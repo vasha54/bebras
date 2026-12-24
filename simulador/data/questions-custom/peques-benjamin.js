@@ -76,7 +76,43 @@
                 "alt": "Paquete doblado en forma de pirámide y cuatro opciones de desarrollo A, B, C y D"
             }
         },
-
+        {
+            "id": "add-bn-11",
+            "categories": [
+                "benjamin",
+                "peques",
+            ],
+            "difficulty": 2,
+            "title": "Jugo de naranja",
+            "prompt": "El castor Kamal puede beber de una botella solo si hay una botella con menos jugo inmediatamente a su izquierda y una botella con más jugo inmediatamente a su derecha. ¿De cuál de estas botellas puede beber Kamal?",
+            "type": "single",
+            "options": [
+                {
+                    "text": "Botella 2",
+                    "correct": false
+                },
+                {
+                    "text": "Botella 3",
+                    "correct": false
+                },
+                {
+                    "text": "Botella 4",
+                    "correct": true
+                },
+                {
+                    "text": "Botella 5",
+                    "correct": false
+                }
+            ],
+            "explanation": "La botella 4 es la única que cumple las dos condiciones: a su izquierda, la botella 3 tiene menos jugo, y a su derecha, la botella 5 tiene más jugo. Las demás botellas fallan al menos una condición.",
+            "source": "Bebras Cuba · Jugo de naranja",
+            "shuffleOptions": true,
+            "media": {
+                "type": "image",
+                "src": "assets/preguntas/questions/add-bn-11.webp",
+                "alt": "Diez botellas con distintos niveles de jugo de naranja"
+            }
+        }
 
 
     ]

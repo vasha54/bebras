@@ -110,6 +110,123 @@
         "src": "assets/preguntas/questions/add-sn-27.webp",
         "alt": "Imagen de la misión original: Transportando manzanas"
       }
+    },
+    {
+      "id": "add-sn-24",
+      "categories": [
+        "senior",
+        "cadetes",
+        "junior",
+      ],
+      "difficulty": 2,
+      "title": "Gráficos de tortugas",
+      "prompt": "El robot tortuga dibuja un círculo completo con el comando círculo(d), de tamaño d, y al terminar queda en el mismo punto y con la misma orientación con que empezó. La tortuga dibuja un círculo con d=1, después otro con d=2, luego con d=3, y así sucesivamente hasta d=30, sin moverse ni girar entre un círculo y el siguiente. ¿Cuál de los patrones de la imagen se produce?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Patrón A",
+          "correct": false
+        },
+        {
+          "text": "Patrón B",
+          "correct": false
+        },
+        {
+          "text": "Patrón C",
+          "correct": true
+        },
+        {
+          "text": "Patrón D",
+          "correct": false
+        }
+      ],
+      "explanation": "Al completar cada círculo, la tortuga vuelve al mismo punto y con la misma orientación. Por eso todos los círculos pasan por ese punto y son tangentes allí; como el tamaño aumenta, quedan uno dentro de otro, apoyados en el mismo punto, como en el patrón C. El patrón B (círculos concéntricos) exigiría que la tortuga estuviera en el centro, y el patrón A requeriría girar entre círculos.",
+      "source": "Bebras Cuba · Gráficos de tortugas",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sn-24.webp",
+        "alt": "Imagen de la misión original: Gráficos de tortugas"
+      }
+    },
+    {
+      "id": "add-jr-06",
+      "categories": [
+        "junior",
+        "senior",
+        "cadetes",
+      ],
+      "difficulty": 3,
+      "title": "Adivina la ficha de dominó",
+      "prompt": "Alicia y Roque están jugando. Tienen 10 fichas de dominó sobre una mesa. Roque selecciona una pieza de dominó secreta que sólo él conoce. Luego, Alicia puede hacerle preguntas de sí o no a Roque para descubrir qué ficha eligió. Cada pregunta debe tener como respuesta un sí o no. Alicia debe formular sus preguntas de tal manera que, independientemente de la respuesta de Roque, tenga la menor cantidad de opciones posibles para el dominó secreto. ¿Qué pregunta debería hacer Alicia primero?",
+      "type": "single",
+      "options": [
+        {
+          "text": "¿La suma de los puntos de la pieza es mayor o igual a 7?",
+          "correct": false
+        },
+        {
+          "text": "¿El número de puntos en el extremo más grande de la pieza es mayor o igual a 4?",
+          "correct": false
+        },
+        {
+          "text": "¿El número de puntos en el extremo más pequeño de la pieza es mayor o igual a 2?",
+          "correct": true
+        },
+        {
+          "text": "¿Ambos extremos de la pieza tienen la misma cantidad de puntos?",
+          "correct": false
+        }
+      ],
+      "explanation": "La pregunta C es la que mejor equilibra las opciones: separa las fichas en dos grupos de 5, de modo que, sea cual sea la respuesta de Roque, Alicia se queda como máximo con 5 opciones posibles. Las otras preguntas dejan un grupo mayor: A deja hasta 6 opciones, B hasta 7 y D hasta 8.",
+      "source": "Bebras Cuba · Adivina la ficha de dominó",
+      "shuffleOptions": false,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-jr-06.webp",
+        "alt": "10 fichas de dominó sobre una mesa"
+      }
+    },
+    {
+      "id": "add-cd-10",
+      "categories": [
+        "cadetes",
+        "junior"
+      ],
+      "difficulty": 2,
+      "title": "Sigue cambiando",
+      "prompt": "En un tablero hay dos filas de 6 celdas. En la fila superior hay pilas de discos de alturas 1, 6, 4, 2, 5 y 3, de izquierda a derecha. En la fila inferior hay un marcador que apunta inicialmente a las dos primeras celdas. Se repiten estos movimientos: si la celda izquierda del marcador es más alta que la derecha, se intercambian las dos celdas y el marcador se mueve una celda a la izquierda si es posible; si la celda izquierda es más baja que la derecha, no se intercambia nada y el marcador se mueve una celda a la derecha. ¿Cómo se verá la fila superior cuando el marcador termine en la celda más a la derecha?",
+      "type": "single",
+      "options": [
+        {
+          "text": "1, 6, 4, 2, 5, 3",
+          "correct": false
+        },
+        {
+          "text": "3, 5, 2, 4, 6, 1",
+          "correct": false
+        },
+        {
+          "text": "1, 2, 3, 4, 5, 6",
+          "correct": true
+        },
+        {
+          "text": "6, 5, 4, 3, 2, 1",
+          "correct": false
+        },
+        {
+          "text": "No hay solución: el marcador nunca llega a la celda más a la derecha.",
+          "correct": false
+        }
+      ],
+      "explanation": "El procedimiento funciona como un ordenamiento burbuja: cuando la pila izquierda es más alta, se intercambia y la pila grande avanza hacia la derecha; cuando la izquierda es más baja, el marcador avanza. Repitiendo los movimientos, las pilas mayores empujan a las menores hacia la izquierda y la fila termina ordenada de menor a mayor: 1, 2, 3, 4, 5, 6.",
+      "source": "Bebras Cuba · Sigue cambiando",
+      "shuffleOptions": false,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-cd-10.webp",
+        "alt": "Tablero con pilas de discos de alturas 1, 6, 4, 2, 5 y 3 y un marcador inferior"
+      }
     }
   ]
 );
