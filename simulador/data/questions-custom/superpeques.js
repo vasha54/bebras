@@ -366,38 +366,6 @@
       }
     },
     {
-      "id": "add-sp-13",
-      "categories": [
-        "superpeques"
-      ],
-      "difficulty": 2,
-      "title": "Equilibrio",
-      "prompt": "Observa las dos balanzas. Sabemos que la primera situación es correcta: el castor pesa más que la impresora. En la segunda balanza, dos castores pesan más que la motocicleta. ¿Cuál de estas afirmaciones es correcta?",
-      "type": "single",
-      "options": [
-        {
-          "text": "El castor es más pesado que la impresora y la motocicleta es más pesada que el castor.",
-          "correct": true
-        },
-        {
-          "text": "El castor es más pesado que la impresora y la motocicleta es más liviana que el castor.",
-          "correct": false
-        },
-        {
-          "text": "El castor es más liviano que la impresora y la motocicleta es más pesada que el castor.",
-          "correct": false
-        }
-      ],
-      "explanation": "En la primera balanza, el lado del castor baja, así que el castor pesa más que la impresora. En la segunda, el lado de los dos castores baja, por lo que la motocicleta resulta más liviana que el castor. Por tanto, la afirmación correcta es la B.",
-      "source": "Bebras Cuba · Equilibrio",
-      "shuffleOptions": true,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-sp-13.webp",
-        "alt": "Dos balanzas: un castor frente a una impresora y dos castores frente a una motocicleta"
-      }
-    },
-    {
       "id": "add-sp-15",
       "categories": [
         "superpeques"

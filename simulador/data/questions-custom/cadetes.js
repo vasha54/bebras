@@ -198,42 +198,6 @@
       }
     },
     {
-      "id": "add-cd-07",
-      "categories": [
-        "cadetes"
-      ],
-      "difficulty": 3,
-      "title": "Las noticias viajan rápido",
-      "prompt": "Doce castores están conectados por cuerdas como se ve en la imagen. Cuando un castor escucha una noticia, la pasa inmediatamente a todos sus vecinos. Ya se sabe que si empieza F, en la siguiente ronda escuchan L, B y C. ¿A qué castor hay que informarle primero para que todos se enteren lo antes posible?",
-      "type": "single",
-      "options": [
-        {
-          "text": "Poste A",
-          "correct": false
-        },
-        {
-          "text": "Poste B",
-          "correct": true
-        },
-        {
-          "text": "Poste D",
-          "correct": false
-        },
-        {
-          "text": "Poste J",
-          "correct": false
-        }
-      ],
-      "explanation": "Si empieza B, en la primera ronda escuchan J, A y D; en la segunda, todos los demás quedan informados. Ningún otro poste consigue informar a los 12 en tan pocas rondas.",
-      "source": "Bebras Cuba · Las noticias viajan rápido",
-      "shuffleOptions": true,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-cd-07.webp",
-        "alt": "Imagen de la misión original: Las noticias viajan rápido"
-      }
-    },
-    {
       "id": "add-cd-08",
       "categories": [
         "cadetes"

@@ -39,6 +39,45 @@
         "src": "assets/preguntas/questions/add-pq-12.webp",
         "alt": "Estanque con números del 1 al 20 escondidos en el dibujo"
       }
+    },
+    {
+      "id": "add-bn-16",
+      "categories": [
+        "benjamin",
+        "peques",
+          "cadetes",
+          "superpeques"
+      ],
+      "difficulty": 3,
+      "title": "Abrir el paquete",
+      "prompt": "El pequeño castor Tobías recibió un paquete de regalo doblado en cinco partes. Cuando desdobló el regalo, vio que cada parte del paquete era igual en ambos lados. ¿Cómo se verá el paquete de regalo cuando Todd lo desdoble y mire desde abajo?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Opción A",
+          "correct": false
+        },
+        {
+          "text": "Opción B",
+          "correct": true
+        },
+        {
+          "text": "Opción C",
+          "correct": false
+        },
+        {
+          "text": "Opción D",
+          "correct": false
+        }
+      ],
+      "explanation": "La parte cuadrada es la base , con rayas rojas y blancas con esto la opción A queda descartada. La opcion B es la correcta porque la cara triangular blanca queda la izquierda y la cara triangular azul queda arriba",
+      "source": "Bebras Cuba · Abrir el paquete",
+      "shuffleOptions": false,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-bn-16.webp",
+        "alt": "Paquete doblado en forma de pirámide y cuatro opciones de desarrollo A, B, C y D"
+      }
     }
   ]
 );

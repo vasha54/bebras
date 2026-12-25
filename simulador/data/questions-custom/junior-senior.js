@@ -74,6 +74,43 @@
         "src": "assets/preguntas/questions/add-sn-05.webp",
         "alt": "Imagen de la misión original: Casa castor"
       }
+    },
+    {
+      "id": "add-sn-13",
+      "categories": [
+        "senior",
+         "junior",
+      ],
+      "difficulty": 3,
+      "title": "El recorrido de Harry",
+      "prompt": "La imagen muestra un mapa esquemático: los círculos son pueblos y las líneas con flecha, caminos de un solo sentido. Harry sale de su casa y, en cada viaje, sigue los caminos hasta terminar en el museo o en el bosque. El número sobre un camino indica cuántas veces lo recorrió en total; si no hay número, se olvidó de escribirlo. Se sabe que Harry llegó al museo 3 veces. ¿Cuántas veces pasó por el bosque?",
+      "type": "single",
+      "options": [
+        {
+          "text": "16 veces",
+          "correct": true
+        },
+        {
+          "text": "12 veces",
+          "correct": false
+        },
+        {
+          "text": "14 veces",
+          "correct": false
+        },
+        {
+          "text": "10 veces",
+          "correct": false
+        }
+      ],
+      "explanation": "En cada pueblo, el número de llegadas es igual al de salidas. En el pueblo superior, la entrada desde la casa debe valer lo mismo que la salida hacia el pueblo de la derecha. Ese pueblo recibe 2 por el camino central y entrega 4 por el camino marcado con 4, así que el camino desde la casa aporta 2. Por tanto, Harry hizo 2 + 9 + 8 = 19 viajes desde su casa. Como 3 terminaron en el museo, los otros 16 terminaron en el bosque.",
+      "source": "Bebras Cuba · Recorrido de Harry",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sn-13.webp",
+        "alt": "Imagen de la misión original: Recorrido de Harry"
+      }
     }
   ]
 );
