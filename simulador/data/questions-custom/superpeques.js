@@ -42,42 +42,6 @@
       }
     },
     {
-      "id": "add-sp-02",
-      "categories": [
-        "superpeques"
-      ],
-      "difficulty": 2,
-      "title": "Procesamiento de objetos",
-      "prompt": "Un brazo robótico toma objetos de las cintas A, B y C, en ese orden, y necesita un objeto de cada cinta para procesar. En la imagen hay 5 objetos en A, 3 en B y 3 en C, y no llegarán más. ¿Cuántos objetos moverá el brazo antes de detenerse?",
-      "type": "single",
-      "options": [
-        {
-          "text": "5",
-          "correct": false
-        },
-        {
-          "text": "6",
-          "correct": false
-        },
-        {
-          "text": "7",
-          "correct": false
-        },
-        {
-          "text": "9",
-          "correct": true
-        }
-      ],
-      "explanation": "El brazo completa 3 rondas con un objeto de cada cinta: 3 × 3 = 9 objetos. Después una cinta se queda sin objetos y el brazo espera.",
-      "source": "Bebras Cuba · Procesamiento de objetos",
-      "shuffleOptions": true,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-sp-02.webp",
-        "alt": "Imagen de la misión original: Procesamiento de objetos"
-      }
-    },
-    {
       "id": "add-sp-03",
       "categories": [
         "superpeques"
@@ -399,6 +363,42 @@
         "type": "image",
         "src": "assets/preguntas/questions/add-sp-15.webp",
         "alt": "Cuatro camisetas de fútbol A, B, C y D con distintos colores, rayas y cuellos"
+      }
+    },
+    {
+      "id": "add-sp-16",
+      "categories": [
+        "superpeques"
+      ],
+      "difficulty": 1,
+      "title": "Regalo de cumpleaños",
+      "prompt": "Fiona quiere una pelota para su cumpleaños. Ella quiere que la pelota no tenga rayas, tenga una estrella y no tenga una luna. Observa las cuatro pelotas de la imagen, de izquierda a derecha. ¿Qué pelota deberíamos comprarle a Fiona?",
+      "type": "single",
+      "options": [
+        {
+          "text": "La primera pelota: azul lisa con una estrella y sin luna",
+          "correct": true
+        },
+        {
+          "text": "La segunda pelota: azul lisa sin estrella ni luna",
+          "correct": false
+        },
+        {
+          "text": "La tercera pelota: azul con rayas y una estrella",
+          "correct": false
+        },
+        {
+          "text": "La cuarta pelota: azul con estrellas y una luna",
+          "correct": false
+        }
+      ],
+      "explanation": "La primera pelota cumple las tres condiciones: no tiene rayas, tiene una estrella y no tiene luna. La segunda no tiene estrella; la tercera tiene rayas; y la cuarta tiene una luna.",
+      "source": "Bebras Cuba · Regalo de cumpleaños",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sp-16.webp",
+        "alt": "Cuatro pelotas azules con diferentes dibujos: estrella, lisa, rayas y estrella con luna"
       }
     }
   ]

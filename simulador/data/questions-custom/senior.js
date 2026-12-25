@@ -701,43 +701,6 @@
         "src": "assets/preguntas/questions/add-sn-26.webp",
         "alt": "Imagen de la misión original: El mapa de la comida"
       }
-    },
-
-    {
-      "id": "add-sn-28",
-      "categories": [
-        "senior"
-      ],
-      "difficulty": 3,
-      "title": "Red ferroviaria",
-      "prompt": "En la tierra de Bebravia, varias ciudades están unidas por vías de ferrocarril. Cada vía tiene un número máximo de trenes que pueden circular por ella cada día: Quandaria→Pueblo Norte 8, Pueblo Norte→Ciudad Norte 2, Pueblo Norte→Pueblo Sur 3, Quandaria→Pueblo Sur 11, Pueblo Sur→Ciudad Norte 7, Pueblo Sur→Ciudad Sur 4, Ciudad Norte→Ciudad Sur 9, Ciudad Norte→Pixleton 12 y Ciudad Sur→Pixleton 10. Los trenes que van de Quandaria a Pixleton deben seguir siempre el sentido de las flechas. ¿Cuál es el número máximo de trenes que pueden salir de Quandaria y llegar a Pixleton cada día?",
-      "type": "single",
-      "options": [
-        {
-          "text": "13",
-          "correct": true
-        },
-        {
-          "text": "15",
-          "correct": false
-        },
-        {
-          "text": "19",
-          "correct": false
-        },
-        {
-          "text": "22",
-          "correct": false
-        }
-      ],
-      "explanation": "Si se separa el conjunto formado por Quandaria, Pueblo Norte y Pueblo Sur, solo tres vías lo comunican con el resto: Pueblo Norte→Ciudad Norte (2), Pueblo Sur→Ciudad Norte (7) y Pueblo Sur→Ciudad Sur (4). Esas tres vías suman 2 + 7 + 4 = 13 trenes, así que no pueden llegar más de 13 a Pixleton. Ese máximo se alcanza: 11 trenes salen de Quandaria hacia Pueblo Sur (7 siguen a Ciudad Norte y 4 a Ciudad Sur) y 2 van por Pueblo Norte hacia Ciudad Norte; Ciudad Norte recibe 9 y los envía a Pixleton, y Ciudad Sur recibe 4 y también los envía a Pixleton. Total: 13. Las vías hacia Pixleton permiten 22, pero el cuello de botella interior limita el flujo a 13.",
-      "source": "Bebras Cuba · Red ferroviaria",
-      "shuffleOptions": true,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-sn-28.webp",
-        "alt": "Imagen de la misión original: Red ferroviaria"
-      }
     }
   ]
 );

@@ -218,6 +218,43 @@
         "src": "assets/preguntas/questions/add-sp-13.webp",
         "alt": "Dos balanzas: un castor frente a una impresora y dos castores frente a una motocicleta"
       }
+    },
+    {
+      "id": "add-sp-02",
+      "categories": [
+        "superpeques",
+          "peques"
+      ],
+      "difficulty": 2,
+      "title": "Procesamiento de objetos",
+      "prompt": "Un brazo robótico toma objetos de las cintas A, B y C, en ese orden, y necesita un objeto de cada cinta para procesar. En la imagen hay 5 objetos en A, 3 en B y 3 en C, y no llegarán más. ¿Cuántos objetos moverá el brazo antes de detenerse?",
+      "type": "single",
+      "options": [
+        {
+          "text": "5",
+          "correct": false
+        },
+        {
+          "text": "6",
+          "correct": false
+        },
+        {
+          "text": "7",
+          "correct": false
+        },
+        {
+          "text": "9",
+          "correct": true
+        }
+      ],
+      "explanation": "El brazo completa 3 rondas con un objeto de cada cinta: 3 × 3 = 9 objetos. Después una cinta se queda sin objetos y el brazo espera.",
+      "source": "Bebras Cuba · Procesamiento de objetos",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sp-02.webp",
+        "alt": "Imagen de la misión original: Procesamiento de objetos"
+      }
     }
   ]
 );

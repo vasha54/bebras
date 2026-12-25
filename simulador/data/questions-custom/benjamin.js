@@ -607,6 +607,42 @@
         "src": "assets/preguntas/questions/add-bn-22.webp",
         "alt": "Vista desde arriba de varios árboles verdes en un jardín"
       }
+    },
+    {
+      "id": "add-bn-23",
+      "categories": [
+        "benjamin"
+      ],
+      "difficulty": 3,
+      "title": "Clara ama las flores",
+      "prompt": "A Clara le encanta armar un ramillete multicolor. En la florería hay gladiolos, lirios, tulipanes y rosas, y cada flor está disponible en azul, amarillo y blanco. Clara quiere un ramillete de 6 flores que cumpla estas pautas: a) cada color debe repetirse 2 veces; b) las flores del mismo tipo no deben tener el mismo color; c) cada tipo de flor debe repetirse como máximo 2 veces. ¿Qué ramillete se llevó Clara?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Ramillete A",
+          "correct": false
+        },
+        {
+          "text": "Ramillete B",
+          "correct": false
+        },
+        {
+          "text": "Ramillete C",
+          "correct": false
+        },
+        {
+          "text": "Ramillete D",
+          "correct": true
+        }
+      ],
+      "explanation": "El ramillete D cumple todas las reglas: tiene 6 flores con exactamente dos de cada color (azul, amarillo y blanco), no repite el mismo color dentro de un mismo tipo de flor y ningún tipo de flor aparece más de dos veces. Los ramilletes A, B y C incumplen al menos una de las condiciones.",
+      "source": "Bebras Cuba · Clara ama las flores",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-bn-23.jpg",
+        "alt": "Cuatro ramilletes de flores A, B, C y D con rosas, tulipanes, lirios y gladiolos en azul, amarillo y blanco"
+      }
     }
   ]
 );
