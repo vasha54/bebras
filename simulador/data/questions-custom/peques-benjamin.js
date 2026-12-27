@@ -75,6 +75,42 @@
                 "src": "assets/preguntas/questions/add-bn-11.webp",
                 "alt": "Diez botellas con distintos niveles de jugo de naranja"
             }
+        },
+        {
+            "id": "add-bn-24",
+            "categories": [
+                "benjamin"
+            ],
+            "difficulty": 3,
+            "title": "Plantando flores",
+            "prompt": "Sabrina, el robot plantador de flores, está programado para plantar tantas plantas como sea posible en el jardín de la imagen. Reglas: las plantas no deben plantarse en un cuadrado directamente al norte de un edificio o árbol; las flores rojas en forma de estrella deben plantarse en líneas de 3 o más (no en diagonal); las flores amarillas redondas deben plantarse en grupos de 4 formando cuadrados de 2×2; debe haber al menos un cuadrado de espacio entre cada grupo de flores amarillas; y debe haber igual número de plantas con flores rojas y amarillas. ¿Cuál es la mayor cantidad de plantas que Sabrina puede plantar?",
+            "type": "single",
+            "options": [
+                {
+                    "text": "8 plantas",
+                    "correct": false
+                },
+                {
+                    "text": "12 plantas",
+                    "correct": false
+                },
+                {
+                    "text": "16 plantas",
+                    "correct": true
+                },
+                {
+                    "text": "20 plantas",
+                    "correct": false
+                }
+            ],
+            "explanation": "Como las flores amarillas deben ir en grupos de 4 y debe haber igual número de flores rojas y amarillas, el total de plantas debe ser múltiplo de 8. En el jardín hay 17 casillas disponibles para plantar, así que como máximo se pueden usar 16 plantas (8 amarillas y 8 rojas). Ese máximo se alcanza colocando dos grupos de 4 flores amarillas en cuadrados de 2×2 separados por al menos una casilla, y 8 flores rojas en líneas de 3 o más. Por tanto, la mayor cantidad es 16 plantas.",
+            "source": "Bebras Cuba · Plantando flores",
+            "shuffleOptions": true,
+            "media": {
+                "type": "image",
+                "src": "assets/preguntas/questions/add-bn-24.webp",
+                "alt": "Jardín en cuadrícula con un edificio, dos árboles y flores rojas y amarillas"
+            }
         }
 
 

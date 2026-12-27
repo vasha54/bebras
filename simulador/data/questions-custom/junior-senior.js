@@ -111,6 +111,43 @@
         "src": "assets/preguntas/questions/add-sn-13.webp",
         "alt": "Imagen de la misión original: Recorrido de Harry"
       }
+    },
+    {
+      "id": "add-sn-07",
+      "categories": [
+        "senior",
+          "junior"
+      ],
+      "difficulty": 3,
+      "title": "Lenguaje castor",
+      "prompt": "Cada letra se forma con silbidos largos y cortos, con una pausa entre letras. En la imagen: A es corto-largo, S es tres cortos, R es corto-largo-corto, N es largo-corto, E es un corto y T es un largo. ¿Qué secuencia de silbidos forma la palabra BEBRAS?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Secuencia A",
+          "correct": true
+        },
+        {
+          "text": "Secuencia B",
+          "correct": false
+        },
+        {
+          "text": "Secuencia C",
+          "correct": false
+        },
+        {
+          "text": "Secuencia D",
+          "correct": false
+        }
+      ],
+      "explanation": "La secuencia A tiene: largo-corto (B), corto (E), largo-corto (B), corto-largo-corto (R), corto-largo (A) y tres cortos (S).",
+      "source": "Bebras Cuba · Lenguaje castor",
+      "shuffleOptions": false,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sn-07.webp",
+        "alt": "Imagen de la misión original: Lenguaje castor"
+      }
     }
   ]
 );

@@ -78,6 +78,49 @@
         "src": "assets/preguntas/questions/add-bn-16.webp",
         "alt": "Paquete doblado en forma de pirámide y cuatro opciones de desarrollo A, B, C y D"
       }
+    },
+    {
+      "id": "add-sp-17",
+      "categories": [
+        "benjamin",
+        "peques",
+        "cadetes",
+        "superpeques",
+      ],
+      "difficulty": 2,
+      "title": "Clase en línea",
+      "prompt": "La profesora Ava imparte una clase en línea desde su casa. En la pantalla de su computadora ve a 9 estudiantes: Emma, Maya, Bella, Lee, Raúl, Hannah, Diana, Alice y James. Cada uno está usando una computadora diferente en la biblioteca de la escuela. Como los estudiantes están sentados uno al lado del otro, Ava también puede ver en su pantalla con quién está sentado cada estudiante. ¿Cuál de los 9 estudiantes está sentado en el medio, es decir, en la 5ta posición?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Diana",
+          "correct": false
+        },
+        {
+          "text": "Raúl",
+          "correct": false
+        },
+        {
+          "text": "Lee",
+          "correct": false
+        },
+        {
+          "text": "Bella",
+          "correct": false
+        },
+        {
+          "text": "Hannah",
+          "correct": true
+        }
+      ],
+      "explanation": "Al reconstruir la fila usando las caras parciales que aparecen a los lados de cada estudiante, el orden es: Diana – Lee – Raúl – Maya – Hannah – Bella – Alice – James – Emma. El estudiante que ocupa la 5ta posición, justo en el medio, es Hannah.",
+      "source": "Bebras Cuba · Clase en línea",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sp-17.webp",
+        "alt": "Pantalla de videollamada con 9 estudiantes en una cuadrícula de 3×3"
+      }
     }
   ]
 );
