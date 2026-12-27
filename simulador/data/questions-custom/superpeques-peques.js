@@ -255,6 +255,43 @@
         "src": "assets/preguntas/questions/add-sp-02.webp",
         "alt": "Imagen de la misión original: Procesamiento de objetos"
       }
+    },
+    {
+      "id": "add-sp-08",
+      "categories": [
+        "superpeques",
+          "peques"
+      ],
+      "difficulty": 2,
+      "title": "Pinturas Bebras",
+      "prompt": "El rodillo mágico reemplaza cada forma por la siguiente según el ciclo de la imagen: círculo → rombo → triángulo → estrella → círculo. Por ejemplo, [círculo, triángulo] se convierte en [rombo, estrella]. Si se aplica a la pintura [triángulo, estrella, rombo, círculo, triángulo], ¿cómo queda?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Estrella, triángulo, rombo, círculo, estrella",
+          "correct": false
+        },
+        {
+          "text": "Estrella, círculo, triángulo, rombo, estrella",
+          "correct": true
+        },
+        {
+          "text": "Estrella, rombo, círculo, triángulo, estrella",
+          "correct": false
+        },
+        {
+          "text": "Estrella, círculo, rombo, triángulo, estrella",
+          "correct": false
+        }
+      ],
+      "explanation": "Triángulo pasa a estrella, estrella a círculo, rombo a triángulo, círculo a rombo y triángulo a estrella.",
+      "source": "Bebras Cuba · Pinturas Bebras",
+      "shuffleOptions": false,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sp-08.webp",
+        "alt": "Imagen de la misión original: Pinturas Bebras"
+      }
     }
   ]
 );

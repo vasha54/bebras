@@ -222,42 +222,6 @@
       }
     },
     {
-      "id": "add-sp-08",
-      "categories": [
-        "superpeques"
-      ],
-      "difficulty": 2,
-      "title": "Pinturas Bebras",
-      "prompt": "El rodillo mágico reemplaza cada forma por la siguiente según el ciclo de la imagen: círculo → rombo → triángulo → estrella → círculo. Por ejemplo, [círculo, triángulo] se convierte en [rombo, estrella]. Si se aplica a la pintura [triángulo, estrella, rombo, círculo, triángulo], ¿cómo queda?",
-      "type": "single",
-      "options": [
-        {
-          "text": "Estrella, triángulo, rombo, círculo, estrella",
-          "correct": false
-        },
-        {
-          "text": "Estrella, círculo, triángulo, rombo, estrella",
-          "correct": true
-        },
-        {
-          "text": "Estrella, rombo, círculo, triángulo, estrella",
-          "correct": false
-        },
-        {
-          "text": "Estrella, círculo, rombo, triángulo, estrella",
-          "correct": false
-        }
-      ],
-      "explanation": "Triángulo pasa a estrella, estrella a círculo, rombo a triángulo, círculo a rombo y triángulo a estrella.",
-      "source": "Bebras Cuba · Pinturas Bebras",
-      "shuffleOptions": true,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-sp-08.webp",
-        "alt": "Imagen de la misión original: Pinturas Bebras"
-      }
-    },
-    {
       "id": "add-sp-09",
       "categories": [
         "superpeques"
@@ -399,6 +363,38 @@
         "type": "image",
         "src": "assets/preguntas/questions/add-sp-16.webp",
         "alt": "Cuatro pelotas azules con diferentes dibujos: estrella, lisa, rayas y estrella con luna"
+      }
+    },
+    {
+      "id": "add-sp-18",
+      "categories": [
+        "superpeques"
+      ],
+      "difficulty": 2,
+      "title": "Banderas",
+      "prompt": "Durante un cumpleaños el salón se decoró con una secuencia de banderas. Observa la imagen y descubre el patrón. ¿Qué bandera debe añadirse a continuación?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Bandera 1: triángulo turquesa",
+          "correct": true
+        },
+        {
+          "text": "Bandera 2: bandera morada con forma de cola de golondrina",
+          "correct": false
+        },
+        {
+          "text": "Bandera 3: bandera rectangular verde con rayas verticales",
+          "correct": false
+        }
+      ],
+      "explanation": "El patrón se repite en grupos de cinco banderas: verde rayada, triángulo turquesa, triángulo turquesa, morada y morada. La última bandera visible es la verde rayada, así que la siguiente debe ser el triángulo turquesa, es decir, la bandera 1.",
+      "source": "Bebras Cuba · Banderas",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sp-18.webp",
+        "alt": "Secuencia de banderas verdes, turquesas y moradas colgadas de una cuerda"
       }
     }
   ]

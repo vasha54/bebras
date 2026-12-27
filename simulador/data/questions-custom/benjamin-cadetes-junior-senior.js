@@ -40,6 +40,45 @@
         "src": "assets/preguntas/questions/add-bn-13.webp",
         "alt": "Cuatro secuencias de pelotas rojas y azules marcadas A, B, C y D"
       }
+    },
+    {
+      "id": "add-bn-25",
+      "categories": [
+        "benjamin",
+        "cadetes",
+          "senior",
+          "junior",
+      ],
+      "difficulty": 3,
+      "title": "Por la diagonal",
+      "prompt": "Robogato se mueve en diagonal de acuerdo con estas instrucciones: si hay un ratón en el casillero, se mueve hacia la izquierda; si no hay ratón, se mueve hacia la derecha. Robogato ha seguido el camino de la imagen y ha capturado a todos los ratones. ¿Cuántos ratones capturó el gato?",
+      "type": "single",
+      "options": [
+        {
+          "text": "1 ratón",
+          "correct": false
+        },
+        {
+          "text": "2 ratones",
+          "correct": false
+        },
+        {
+          "text": "3 ratones",
+          "correct": false
+        },
+        {
+          "text": "4 ratones",
+          "correct": true
+        }
+      ],
+      "explanation": "La instrucción de izquierda o derecha es relativa al sentido de avance. En la secuencia de direcciones del camino hay 4 giros a la izquierda; cada giro a la izquierda indica que en ese casillero había un ratón. Por tanto, Robogato capturó 4 ratones.",
+      "source": "Bebras Cuba · Por la diagonal",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-bn-25.webp",
+        "alt": "Cuadrícula con el camino diagonal que sigue Robogato para atrapar ratones"
+      }
     }
   ]
 );

@@ -148,6 +148,117 @@
         "src": "assets/preguntas/questions/add-sn-07.webp",
         "alt": "Imagen de la misión original: Lenguaje castor"
       }
+    },
+    {
+      "id": "add-sn-10",
+      "categories": [
+        "senior",
+          "junior"
+      ],
+      "difficulty": 3,
+      "title": "Collar de castor",
+      "prompt": "La castora quiere un collar que cumpla dos condiciones: 1) las frutas rojas tienen que estar entre agujas de pino, y 2) el número de semillas marrones debe ser igual al número de agujas de pino. Observa los collares A, B, C y D de la imagen. ¿Qué collar le gustará?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Collar A",
+          "correct": true
+        },
+        {
+          "text": "Collar B",
+          "correct": false
+        },
+        {
+          "text": "Collar C",
+          "correct": false
+        },
+        {
+          "text": "Collar D",
+          "correct": false
+        }
+      ],
+      "explanation": "En el collar A las frutas rojas están entre grupos de agujas y la cantidad de semillas marrones es igual a la cantidad de agujas de pino. Los demás fallan en alguna de las dos condiciones.",
+      "source": "Bebras Cuba · Collar de castor",
+      "shuffleOptions": false,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sn-10.webp",
+        "alt": "Imagen de la misión original: Collar de castor"
+      }
+    },
+    {
+      "id": "add-sn-11",
+      "categories": [
+        "senior",
+          "junior",
+      ],
+      "difficulty": 2,
+      "title": "El cambio",
+      "prompt": "En una fila hay cinco tarjetas: castor, canguro, castor, canguro y castor. Puedes intercambiar dos tarjetas vecinas. ¿Cuántos intercambios se necesitan, como mínimo, para que todos los castores queden al comienzo y todos los canguros al final?",
+      "type": "single",
+      "options": [
+        {
+          "text": "2",
+          "correct": false
+        },
+        {
+          "text": "3",
+          "correct": true
+        },
+        {
+          "text": "4",
+          "correct": false
+        },
+        {
+          "text": "5",
+          "correct": false
+        }
+      ],
+      "explanation": "El canguro de la segunda posición debe pasar por delante de dos castores y el de la cuarta posición por delante de uno; en total hacen falta 3 intercambios, y con 3 es suficiente.",
+      "source": "Bebras Cuba · El cambio",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sn-11.webp",
+        "alt": "Cinco tarjetas en fila: castor, canguro, castor, canguro y castor"
+      }
+    },
+    {
+      "id": "add-jr-08",
+      "categories": [
+        "junior",
+        "senior"
+      ],
+      "difficulty": 3,
+      "title": "Leer alrededor",
+      "prompt": "Una rueda está programada para detenerse de acuerdo con las siguientes reglas: 1ª vez salta un casillero, 2ª vez salta dos casilleros, 3ª vez salta tres casilleros, y así sucesivamente. La primera letra de la palabra es P. La rueda gira en el sentido indicado por la flecha roja. ¿Cuál es la palabra?",
+      "type": "single",
+      "options": [
+        {
+          "text": "PROGRAMMER",
+          "correct": true
+        },
+        {
+          "text": "PROGRAMA",
+          "correct": false
+        },
+        {
+          "text": "PROGRAMAR",
+          "correct": false
+        },
+        {
+          "text": "PROMEDIO",
+          "correct": false
+        }
+      ],
+      "explanation": "Al aplicar los saltos sucesivos de 1, 2, 3, etc. casilleros en el sentido indicado por la flecha roja, se obtienen las letras P, R, O, G, R, A, M, M, E, R, que forman la palabra PROGRAMMER.",
+      "source": "Bebras Cuba · Leer alrededor",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-jr-07.webp",
+        "alt": "Rueda con letras alrededor y un castor frente a una computadora"
+      }
     }
   ]
 );
