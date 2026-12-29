@@ -266,6 +266,44 @@
         "src": "assets/preguntas/questions/add-sn-28.webp",
         "alt": "Imagen de la misión original: Red ferroviaria"
       }
+    },
+    {
+      "id": "add-cd-14",
+      "categories": [
+        "cadetes",
+        "junior",
+        "senior"
+      ],
+      "difficulty": 3,
+      "title": "Dominó",
+      "prompt": "Una ficha de dominó es una ficha rectangular con una línea que divide su cara en dos cuadrados. Cada cuadrado tiene 1, 2, 3, 4, 5 o 6 puntos blancos. Dos fichas se pueden colocar una al lado de la otra si los cuadrados conectados de cada ficha tienen el mismo número de puntos. Las siguientes 8 fichas de dominó no se pueden poner en una fila de 8 fichas usando la regla anterior. ¿Cuál de las siguientes fichas debe ser elegida, junto con las 8 fichas de dominó anteriores, para formar una fila de nueve fichas de dominó?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Ficha A",
+          "correct": false
+        },
+        {
+          "text": "Ficha B",
+          "correct": false
+        },
+        {
+          "text": "Ficha C",
+          "correct": false
+        },
+        {
+          "text": "Ficha D",
+          "correct": true
+        }
+      ],
+      "explanation": "Para poder formar una fila con todas las fichas, el grafo de números debe tener como máximo dos vértices de grado impar. En las 8 fichas iniciales los números impares son 1, 2, 5 y 6. La ficha D conecta el 5 con el 6, por lo que esos dos vértices pasan a tener grado par y solo quedan 1 y 2 como impares. Así existe un recorrido que usa todas las fichas. Las fichas A, B y C no reducen la cantidad de vértices impares a dos.",
+      "source": "Bebras Cuba · Dominó",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-cd-14.webp",
+        "alt": "Ocho fichas de dominó y cuatro opciones A, B, C y D"
+      }
     }
   ]
 );

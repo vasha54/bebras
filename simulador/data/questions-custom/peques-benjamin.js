@@ -111,6 +111,43 @@
                 "src": "assets/preguntas/questions/add-bn-24.webp",
                 "alt": "Jardín en cuadrícula con un edificio, dos árboles y flores rojas y amarillas"
             }
+        },
+        {
+            "id": "add-bn-05",
+            "categories": [
+                "benjamin",
+                "peques",
+            ],
+            "difficulty": 2,
+            "title": "Tortuga y liebre",
+            "prompt": "La tortuga y la liebre salen a la vez del punto S y siguen la pista de la imagen: fresa, gota, seta, piedras, uvas, flor, hoja, nido, campanilla y de vuelta a las piedras, formando un circuito. En un minuto la tortuga avanza un espacio y la liebre avanza dos espacios. ¿Dónde se encuentran por primera vez después de comenzar?",
+            "type": "single",
+            "options": [
+                {
+                    "text": "En la hoja",
+                    "correct": false
+                },
+                {
+                    "text": "En el nido",
+                    "correct": false
+                },
+                {
+                    "text": "En la flor",
+                    "correct": true
+                },
+                {
+                    "text": "En las piedras",
+                    "correct": false
+                }
+            ],
+            "explanation": "A los 6 minutos la tortuga llega a la flor y la liebre, tras dar una vuelta completa al circuito, también llega a la flor. Antes no habían coincidido.",
+            "source": "Bebras Cuba · Tortuga y liebre",
+            "shuffleOptions": true,
+            "media": {
+                "type": "image",
+                "src": "assets/preguntas/questions/add-bn-05.webp",
+                "alt": "Imagen de la misión original: Tortuga y liebre"
+            }
         }
 
 

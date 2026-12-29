@@ -115,6 +115,38 @@
         "src": "assets/preguntas/questions/add-cd-07.webp",
         "alt": "Imagen de la misión original: Las noticias viajan rápido"
       }
+    },
+    {
+      "id": "add-cd-13",
+      "categories": [
+        "cadetes"
+      ],
+      "difficulty": 3,
+      "title": "Apilar frutas",
+      "prompt": "Por la noche, el padre, la madre, Dorie y Ron Castor preparan sus cuatro cajas de desayuno. En cada caja entra una fruta diferente y luego se apilan las cajas. Por la mañana, quien sale de la madriguera simplemente agarra la caja superior del montón sin mirar. Los castores no saben exactamente en qué orden salen, pero la madre siempre va antes que Dorie y el padre siempre se va último. Quieren que las frutas se coloquen en la pila de cajas de tal manera que cada uno obtenga la fruta que le guste. Observa la tabla de frutas que le gustan a cada castor. ¿Cuál de estas pilas de frutas cumple con el orden correcto?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Pila A",
+          "correct": false
+        },
+        {
+          "text": "Pila B",
+          "correct": false
+        },
+        {
+          "text": "Pila C",
+          "correct": true
+        }
+      ],
+      "explanation": "El padre se va último, así que la caja inferior debe ser la única fruta que le gusta: naranja. Esto descarta la pila A. En la pila C, de arriba hacia abajo, las frutas son fresa, manzana, pera y naranja. Si la madre sale antes que Dorie y Ron puede estar en cualquiera de los tres primeros puestos, todas las combinaciones posibles funcionan: la madre acepta fresa o manzana, Dorie acepta manzana o pera y Ron acepta fresa, manzana o pera. La pila B falla porque la pera queda arriba y la madre no le gusta la pera. Por tanto, la pila correcta es la C.",
+      "source": "Bebras Cuba · Apilar frutas",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-cd-13.webp",
+        "alt": "Tabla de frutas que le gustan a cada castor y tres pilas de cajas A, B y C"
+      }
     }
   ]
 );

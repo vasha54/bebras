@@ -396,6 +396,42 @@
         "src": "assets/preguntas/questions/add-sp-18.webp",
         "alt": "Secuencia de banderas verdes, turquesas y moradas colgadas de una cuerda"
       }
+    },
+    {
+      "id": "add-sp-19",
+      "categories": [
+        "superpeques"
+      ],
+      "difficulty": 2,
+      "title": "Pintando las casas",
+      "prompt": "La gente de la calle Sekani pinta sus casas siguiendo estas reglas: todas las casas deben ser rojas, verde claro o azul oscuro; las casas contiguas no pueden ser del mismo color; y una casa no puede ser del mismo color que la casa directamente al otro lado de la calle. En la imagen, arriba de izquierda a derecha están: roja, ?, azul oscuro, ?, verde claro; abajo: azul oscuro, ?, ?, ?, roja. ¿Cuál es la coloración completa correcta de todas las casas, de izquierda a derecha?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Arriba: rojo, verde claro, azul oscuro, rojo, verde claro. Abajo: azul oscuro, rojo, verde claro, azul oscuro, rojo.",
+          "correct": true
+        },
+        {
+          "text": "Arriba: rojo, verde claro, azul oscuro, verde claro, verde claro. Abajo: azul oscuro, rojo, verde claro, rojo, rojo.",
+          "correct": false
+        },
+        {
+          "text": "Arriba: rojo, azul oscuro, azul oscuro, rojo, verde claro. Abajo: azul oscuro, rojo, verde claro, azul oscuro, rojo.",
+          "correct": false
+        },
+        {
+          "text": "Arriba: rojo, verde claro, azul oscuro, rojo, verde claro. Abajo: azul oscuro, verde claro, rojo, azul oscuro, rojo.",
+          "correct": false
+        }
+      ],
+      "explanation": "La segunda casa de arriba está entre rojo y azul oscuro, así que debe ser verde claro. La cuarta casa de arriba está entre azul oscuro y verde claro, así que debe ser roja. En la fila inferior, la segunda casa no puede ser azul oscuro por su vecina ni verde claro por la casa que tiene enfrente, así que es roja. La tercera casa de abajo no puede ser azul oscuro por la casa de enfrente ni roja por su vecina, así que es verde claro. Finalmente, la cuarta casa de abajo debe ser azul oscuro. La coloración completa correcta es: arriba rojo, verde claro, azul oscuro, rojo, verde claro; abajo azul oscuro, rojo, verde claro, azul oscuro, rojo.",
+      "source": "Bebras Cuba · Pintando las casas",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-pq-04.webp",
+        "alt": "Casas de una calle con algunas ya pintadas de rojo, azul oscuro y verde claro"
+      }
     }
   ]
 );

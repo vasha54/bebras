@@ -135,42 +135,6 @@
       }
     },
     {
-      "id": "add-bn-05",
-      "categories": [
-        "benjamin"
-      ],
-      "difficulty": 2,
-      "title": "Tortuga y liebre",
-      "prompt": "La tortuga y la liebre salen a la vez del punto S y siguen la pista de la imagen: fresa, gota, seta, piedras, uvas, flor, hoja, nido, campanilla y de vuelta a las piedras, formando un circuito. En un minuto la tortuga avanza un espacio y la liebre avanza dos espacios. ¿Dónde se encuentran por primera vez después de comenzar?",
-      "type": "single",
-      "options": [
-        {
-          "text": "En la hoja",
-          "correct": false
-        },
-        {
-          "text": "En el nido",
-          "correct": false
-        },
-        {
-          "text": "En la flor",
-          "correct": true
-        },
-        {
-          "text": "En las piedras",
-          "correct": false
-        }
-      ],
-      "explanation": "A los 6 minutos la tortuga llega a la flor y la liebre, tras dar una vuelta completa al circuito, también llega a la flor. Antes no habían coincidido.",
-      "source": "Bebras Cuba · Tortuga y liebre",
-      "shuffleOptions": true,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-bn-05.webp",
-        "alt": "Imagen de la misión original: Tortuga y liebre"
-      }
-    },
-    {
       "id": "add-bn-06",
       "categories": [
         "benjamin"
@@ -642,6 +606,42 @@
         "type": "image",
         "src": "assets/preguntas/questions/add-bn-23.jpg",
         "alt": "Cuatro ramilletes de flores A, B, C y D con rosas, tulipanes, lirios y gladiolos en azul, amarillo y blanco"
+      }
+    },
+    {
+      "id": "add-bn-26",
+      "categories": [
+        "benjamin"
+      ],
+      "difficulty": 3,
+      "title": "Robot flotante",
+      "prompt": "El pequeño castor creó un robot que nada de acuerdo con los siguientes comandos: 1) Nada hacia adelante; 2) Cuando es posible dobla a la izquierda. El castor puso a andar su robot en su casa, en el estanque A. ¿En qué estanque terminará su viaje?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Estanque A",
+          "correct": true
+        },
+        {
+          "text": "Estanque B",
+          "correct": false
+        },
+        {
+          "text": "Estanque G",
+          "correct": false
+        },
+        {
+          "text": "Estanque L",
+          "correct": false
+        }
+      ],
+      "explanation": "El robot sale del estanque A hacia la izquierda. Al llegar al canal vertical, como puede doblar a la izquierda, gira hacia abajo. En la unión inferior gira a la izquierda hacia la derecha, sube por el canal derecho, en la unión superior gira a la izquierda hacia la izquierda y baja por el canal izquierdo. Al llegar al ramal del estanque A, este queda a su izquierda, así que gira hacia él y termina su viaje en el estanque A.",
+      "source": "Bebras Cuba · Robot flotante",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-bn-26.webp",
+        "alt": "Red de canales con estanques A-L y un robot flotante en el estanque A"
       }
     }
   ]
