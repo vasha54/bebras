@@ -119,7 +119,8 @@
     {
       "id": "add-cd-13",
       "categories": [
-        "cadetes"
+        "cadetes",
+          "junior",
       ],
       "difficulty": 3,
       "title": "Apilar frutas",
@@ -146,6 +147,43 @@
         "type": "image",
         "src": "assets/preguntas/questions/add-cd-13.webp",
         "alt": "Tabla de frutas que le gustan a cada castor y tres pilas de cajas A, B y C"
+      }
+    },
+    {
+      "id": "add-cd-08",
+      "categories": [
+        "cadetes",
+          "junior",
+      ],
+      "difficulty": 3,
+      "title": "Tiendas de comestibles",
+      "prompt": "Cada ciudad (círculo verde) debe tener cerca una tienda. Una tienda solo puede abrirse en un cuadrado y está cerca de las ciudades directamente conectadas con ese cuadrado por un camino, sin pasar por otra ciudad. Observa el mapa de la imagen. ¿Cuál es el número mínimo de tiendas que hay que abrir para que todas las ciudades tengan una cerca?",
+      "type": "single",
+      "options": [
+        {
+          "text": "3 tiendas",
+          "correct": false
+        },
+        {
+          "text": "4 tiendas",
+          "correct": false
+        },
+        {
+          "text": "5 tiendas",
+          "correct": true
+        },
+        {
+          "text": "6 tiendas",
+          "correct": false
+        }
+      ],
+      "explanation": "Las dos ciudades de las esquinas inferiores obligan a abrir sus dos cuadrados extremos, y entre las ciudades restantes hacen falta tres cuadrados más que las cubran a todas. Con cinco tiendas alcanza y con cuatro no.",
+      "source": "Bebras Cuba · Tiendas de comestibles",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-cd-08.webp",
+        "alt": "Imagen de la misión original: Tiendas de comestibles"
       }
     }
   ]

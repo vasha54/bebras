@@ -198,39 +198,39 @@
       }
     },
     {
-      "id": "add-cd-08",
+      "id": "add-cd-15",
       "categories": [
         "cadetes"
       ],
-      "difficulty": 3,
-      "title": "Tiendas de comestibles",
-      "prompt": "Cada ciudad (círculo verde) debe tener cerca una tienda. Una tienda solo puede abrirse en un cuadrado y está cerca de las ciudades directamente conectadas con ese cuadrado por un camino, sin pasar por otra ciudad. Observa el mapa de la imagen. ¿Cuál es el número mínimo de tiendas que hay que abrir para que todas las ciudades tengan una cerca?",
+      "difficulty": 2,
+      "title": "Lee palabras",
+      "prompt": "Lee estas palabras usando el árbol de posibilidades: Tree, trek, tram, trap, teen, teem, team. Observa el árbol de la imagen y forma todas las palabras que permiten sus caminos. Falta una palabra de la lista. ¿Cuál es?",
       "type": "single",
       "options": [
         {
-          "text": "3 tiendas",
-          "correct": false
-        },
-        {
-          "text": "4 tiendas",
-          "correct": false
-        },
-        {
-          "text": "5 tiendas",
+          "text": "TEAR",
           "correct": true
         },
         {
-          "text": "6 tiendas",
+          "text": "TREEM",
+          "correct": false
+        },
+        {
+          "text": "TRAM",
+          "correct": false
+        },
+        {
+          "text": "TEEN",
           "correct": false
         }
       ],
-      "explanation": "Las dos ciudades de las esquinas inferiores obligan a abrir sus dos cuadrados extremos, y entre las ciudades restantes hacen falta tres cuadrados más que las cubran a todas. Con cinco tiendas alcanza y con cuatro no.",
-      "source": "Bebras Cuba · Tiendas de comestibles",
+      "explanation": "Siguiendo los caminos del árbol desde la T se forman las palabras TREE, TREK, TRAM, TRAP, TEEN, TEEM, TEAR y TEAM. De la lista dada faltaba TEAR.",
+      "source": "Bebras Cuba · Lee palabras",
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-cd-08.webp",
-        "alt": "Imagen de la misión original: Tiendas de comestibles"
+        "src": "assets/preguntas/questions/add-cd-15.webp",
+        "alt": "Árbol de letras que comienza con T y forma palabras en inglés"
       }
     }
   ]

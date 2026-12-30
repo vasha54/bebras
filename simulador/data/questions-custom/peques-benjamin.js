@@ -148,8 +148,89 @@
                 "src": "assets/preguntas/questions/add-bn-05.webp",
                 "alt": "Imagen de la misión original: Tortuga y liebre"
             }
+        },
+        {
+            "id": "add-bn-20",
+            "categories": [
+                "benjamin",
+                "peques",
+            ],
+            "difficulty": 3,
+            "title": "Árbol familiar",
+            "prompt": "Mario desea tener el árbol familiar de todos los hombres de su familia. Se sabe que: Víctor es hijo de David; Igor tiene un solo hijo llamado Patricio; Miguel es hermano de Pedro; Gustavo es el padre de Juan; el padre de Mario se llama Carlos; Pedro es hijo de Mario; el tío de Mario se llama Juan; José, David y Julián son primos de Mario; y en la familia también está Pablo. Una flecha de A a B significa que A es el padre de B. ¿Quién es el abuelo paterno de Mario?",
+            "type": "single",
+            "options": [
+                {
+                    "text": "Carlos",
+                    "correct": false
+                },
+                {
+                    "text": "Juan",
+                    "correct": false
+                },
+                {
+                    "text": "Gustavo",
+                    "correct": true
+                },
+                {
+                    "text": "David",
+                    "correct": false
+                }
+            ],
+            "explanation": "El padre de Mario es Carlos. El tío de Mario es Juan, que es hermano de Carlos. Como Gustavo es el padre de Juan, también es el padre de Carlos; por tanto, Gustavo es el abuelo paterno de Mario.",
+            "source": "Bebras Cuba · Árbol familiar",
+            "shuffleOptions": true,
+            "media": {
+                "type": "image",
+                "src": "assets/preguntas/questions/add-bn-20.webp",
+                "alt": "Árbol familiar incompleto con Mario y varios nodos vacíos"
+            }
+        },
+        {
+            "id": "add-bn-21",
+            "categories": [
+                "benjamin",
+                "peques",
+            ],
+            "difficulty": 3,
+            "title": "Estanque de cocodrilos",
+            "prompt": "Los cocodrilos Juancho y Carla pertenecen a la misma familia. Las familias se reconocen porque tienen la misma secuencia en sus escamas dorsales. A veces pueden perder alguna escama, pero esta se regenerará siempre con la misma forma. Observa las secuencias de escamas de Juancho y Carla y las de los cocodrilos A, B, C, D, E y F. ¿Qué cocodrilos son de la misma familia que Juancho y Carla? Selecciona todas las opciones correctas.",
+            "type": "multiple",
+            "options": [
+                {
+                    "text": "Cocodrilo A",
+                    "correct": false
+                },
+                {
+                    "text": "Cocodrilo B",
+                    "correct": false
+                },
+                {
+                    "text": "Cocodrilo C",
+                    "correct": false
+                },
+                {
+                    "text": "Cocodrilo D",
+                    "correct": false
+                },
+                {
+                    "text": "Cocodrilo E",
+                    "correct": true
+                },
+                {
+                    "text": "Cocodrilo F",
+                    "correct": true
+                }
+            ],
+            "explanation": "Al comparar las secuencias de Juancho y Carla se reconstruye la secuencia familiar: las escamas que faltan en uno aparecen en el otro. Los cocodrilos E y F conservan esa misma secuencia en el mismo orden, con a lo sumo una escama ausente que se regeneraría con la misma forma. Los cocodrilos A, B, C y D tienen escamas en orden distinto, escamas de más o formas que no encajan con la secuencia familiar.",
+            "source": "Bebras Cuba · Estanque de cocodrilos",
+            "shuffleOptions": true,
+            "media": {
+                "type": "image",
+                "src": "assets/preguntas/questions/add-bn-21.webp",
+                "alt": "Juancho y Carla con sus escamas dorsales y seis cocodrilos candidatos A-F"
+            }
         }
-
 
     ]
 );

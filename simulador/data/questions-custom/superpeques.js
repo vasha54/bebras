@@ -432,6 +432,46 @@
         "src": "assets/preguntas/questions/add-pq-04.webp",
         "alt": "Casas de una calle con algunas ya pintadas de rojo, azul oscuro y verde claro"
       }
+    },
+    {
+      "id": "add-sp-20",
+      "categories": [
+        "superpeques"
+      ],
+      "difficulty": 2,
+      "title": "Samba-castor",
+      "prompt": "La Samba-castor es un baile famoso en Castorlandia. El baile tiene 5 posiciones. Durante cada movimiento cambias la posición de una pierna o de un brazo. Ana recuerda que el baile solo tiene 5 posiciones, pero no recuerda el orden correcto. Teniendo en cuenta que la primera posición es la A, ¿cuál es la tercera posición?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Posición A",
+          "correct": false
+        },
+        {
+          "text": "Posición B",
+          "correct": false
+        },
+        {
+          "text": "Posición C",
+          "correct": false
+        },
+        {
+          "text": "Posición D",
+          "correct": true
+        },
+        {
+          "text": "Posición E",
+          "correct": false
+        }
+      ],
+      "explanation": "Cada movimiento debe cambiar exactamente la posición de una sola pierna o de un solo brazo. Partiendo de A, la secuencia válida es A → C → D → E → B: de A a C cambia un brazo; de C a D cambia una pierna; de D a E cambia un brazo; y de E a B cambia una pierna. Por tanto, la tercera posición es D.",
+      "source": "Bebras Cuba · Samba-castor",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sp-20.webp",
+        "alt": "Cinco posiciones de la Samba-castor marcadas A, B, C, D y E"
+      }
     }
   ]
 );

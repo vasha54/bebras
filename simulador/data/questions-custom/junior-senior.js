@@ -259,6 +259,43 @@
         "src": "assets/preguntas/questions/add-jr-07.webp",
         "alt": "Rueda con letras alrededor y un castor frente a una computadora"
       }
+    },
+    {
+      "id": "add-jr-09",
+      "categories": [
+        "junior",
+        "senior"
+      ],
+      "difficulty": 3,
+      "title": "Halla el error",
+      "prompt": "Una rueda está programada para detenerse de acuerdo con las siguientes reglas: 1ª vez salta un casillero, 2ª vez salta dos casilleros, 3ª vez salta tres casilleros, y así sucesivamente. La primera letra de la palabra es P. El castor leyó una palabra y encontró un error. ¿Cuál es el error?",
+      "type": "single",
+      "options": [
+        {
+          "text": "La letra I está donde debería estar la letra G.",
+          "correct": true
+        },
+        {
+          "text": "La letra O está donde debería estar la letra A.",
+          "correct": false
+        },
+        {
+          "text": "La letra M está donde debería estar la letra N.",
+          "correct": false
+        },
+        {
+          "text": "La letra R está donde debería estar la letra P.",
+          "correct": false
+        }
+      ],
+      "explanation": "Al seguir los saltos de 1, 2, 3, etc. casilleros en el sentido indicado, la palabra debería comenzar como P-R-O-G..., pero la rueda hace caer una I en el lugar donde corresponde una G. Por tanto, el error está en esa letra I, que debe cambiarse por G.",
+      "source": "Bebras Cuba · Halla el error",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-jr-09.webp",
+        "alt": "Rueda con letras y castor frente a una computadora"
+      }
     }
   ]
 );

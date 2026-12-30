@@ -493,42 +493,6 @@
       }
     },
     {
-      "id": "add-bn-20",
-      "categories": [
-        "benjamin"
-      ],
-      "difficulty": 3,
-      "title": "Árbol familiar",
-      "prompt": "Mario desea tener el árbol familiar de todos los hombres de su familia. Se sabe que: Víctor es hijo de David; Igor tiene un solo hijo llamado Patricio; Miguel es hermano de Pedro; Gustavo es el padre de Juan; el padre de Mario se llama Carlos; Pedro es hijo de Mario; el tío de Mario se llama Juan; José, David y Julián son primos de Mario; y en la familia también está Pablo. Una flecha de A a B significa que A es el padre de B. ¿Quién es el abuelo paterno de Mario?",
-      "type": "single",
-      "options": [
-        {
-          "text": "Carlos",
-          "correct": false
-        },
-        {
-          "text": "Juan",
-          "correct": false
-        },
-        {
-          "text": "Gustavo",
-          "correct": true
-        },
-        {
-          "text": "David",
-          "correct": false
-        }
-      ],
-      "explanation": "El padre de Mario es Carlos. El tío de Mario es Juan, que es hermano de Carlos. Como Gustavo es el padre de Juan, también es el padre de Carlos; por tanto, Gustavo es el abuelo paterno de Mario.",
-      "source": "Bebras Cuba · Árbol familiar",
-      "shuffleOptions": true,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-bn-20.webp",
-        "alt": "Árbol familiar incompleto con Mario y varios nodos vacíos"
-      }
-    },
-    {
       "id": "add-bn-22",
       "categories": [
         "benjamin"
