@@ -198,39 +198,147 @@
       }
     },
     {
-      "id": "add-cd-15",
+      "id": "add-cd-20",
       "categories": [
         "cadetes"
       ],
-      "difficulty": 2,
-      "title": "Lee palabras",
-      "prompt": "Lee estas palabras usando el árbol de posibilidades: Tree, trek, tram, trap, teen, teem, team. Observa el árbol de la imagen y forma todas las palabras que permiten sus caminos. Falta una palabra de la lista. ¿Cuál es?",
+      "difficulty": 3,
+      "title": "Hansel y Gretel",
+      "prompt": "Hansel y Gretel están jugando un juego. Hay 3 piedras negras y 7 piedras blancas. En cada turno, un jugador puede tomar hasta dos piedras negras o hasta tres piedras blancas. El jugador que toma la última piedra de cualquier color gana el juego. Gretel va primero. ¿Qué piedra o piedras necesita tomar en su primer turno para asegurarse de ganar el juego?",
       "type": "single",
       "options": [
         {
-          "text": "TEAR",
+          "text": "1 piedra blanca",
+          "correct": false
+        },
+        {
+          "text": "2 piedras negras",
+          "correct": false
+        },
+        {
+          "text": "3 piedras blancas",
           "correct": true
         },
         {
-          "text": "TREEM",
-          "correct": false
-        },
-        {
-          "text": "TRAM",
-          "correct": false
-        },
-        {
-          "text": "TEEN",
+          "text": "No importa cuántas piedras tome.",
           "correct": false
         }
       ],
-      "explanation": "Siguiendo los caminos del árbol desde la T se forman las palabras TREE, TREK, TRAM, TRAP, TEEN, TEEM, TEAR y TEAM. De la lista dada faltaba TEAR.",
-      "source": "Bebras Cuba · Lee palabras",
+      "explanation": "Gretel debe tomar 3 piedras blancas en su primer turno. Así quedan 3 piedras negras y 4 piedras blancas. Desde esa posición, cualquier jugada de Hansel puede ser respondida por Gretel de modo que se mantenga una posición ganadora hasta que ella tome la última piedra. Las otras cantidades iniciales permiten que Hansel fuerce la victoria.",
+      "source": "Bebras Cuba · Hansel y Gretel",
       "shuffleOptions": true,
       "media": {
         "type": "image",
-        "src": "assets/preguntas/questions/add-cd-15.webp",
-        "alt": "Árbol de letras que comienza con T y forma palabras en inglés"
+        "src": "assets/preguntas/questions/add-cd-20.webp",
+        "alt": "Tres piedras negras y siete piedras blancas sobre una superficie verde"
+      }
+    },
+    {
+      "id": "add-cd-19",
+      "categories": [
+        "cadetes"
+      ],
+      "difficulty": 3,
+      "title": "Bicicleta eléctrica",
+      "prompt": "Al darse cuenta de que el parque de atracciones está a punto de cerrar, el pequeño Castor se sube a su bicicleta eléctrica y se apresura hacia la salida. En el mapa hay tramos de camino azules y rojos. Puede cambiar una celda de batería en ciertos puntos y recargar instantáneamente la energía de la bicicleta en un 20 %. La bicicleta tiene dos modos de velocidad: lento y rápido. No puede cambiar de modo durante una sección de la ruta, pero puede cambiar de modo al final de una sección. La tabla muestra el tiempo y el porcentaje de energía necesarios para recorrer cada sección en ambos modos. La bicicleta está cargada al 20 % cuando arranca y tiene que llegar a la salida antes de que se acabe la energía. ¿Cuántos segundos necesita al menos Castor para llegar a la salida?",
+      "type": "single",
+      "options": [
+        {
+          "text": "100 segundos",
+          "correct": false
+        },
+        {
+          "text": "200 segundos",
+          "correct": false
+        },
+        {
+          "text": "150 segundos",
+          "correct": false
+        },
+        {
+          "text": "130 segundos",
+          "correct": true
+        }
+      ],
+      "explanation": "Para minimizar el tiempo hay que combinar los modos lento y rápido de manera que la batería alcance hasta la salida, aprovechando las recargas de 20 % en los puntos indicados. La mejor combinación posible consume la energía disponible de forma válida y recorre el trayecto en 130 segundos. No es posible lograrlo en 100 segundos porque la batería se agotaría antes, y las opciones de 150 y 200 segundos son más lentas que la ruta óptima.",
+      "source": "Bebras Cuba · Bicicleta eléctrica",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-cd-19.webp",
+        "alt": "Mapa del parque con tramos azules y rojos, puntos de recarga y la bicicleta eléctrica de Castor"
+      }
+    },
+    {
+      "id": "add-cd-18",
+      "categories": [
+        "cadetes"
+      ],
+      "difficulty": 3,
+      "title": "Mensaje secreto",
+      "prompt": "Los castores Diego y Oscar intercambian mensajes que consisten en 12 dígitos con 0 y 1. En el primer paso de codificación, reemplazan un par de dígitos consecutivos por un carácter A, B, C o D: 00 = A, 01 = B, 10 = C y 11 = D. En el segundo paso, reemplazan un par de caracteres consecutivos usando una tabla de equivalencias: AA = 0, AB = 1, AC = 2, AD = 3, BA = 4, BB = 5, BC = 6, BD = 7, CA = 8, CB = 9, CC = A, CD = B, DA = C, DB = D, DC = E y DD = F. Si el mensaje final de Diego y Oscar es C13, ¿cuál fue el mensaje inicial en los dígitos 0 y 1?",
+      "type": "single",
+      "options": [
+        {
+          "text": "11 00 00 01 00 11",
+          "correct": true
+        },
+        {
+          "text": "10 10 10 10 11 11",
+          "correct": false
+        },
+        {
+          "text": "10 10 10 11 10 11",
+          "correct": false
+        },
+        {
+          "text": "10 10 11 00 10 01",
+          "correct": false
+        }
+      ],
+      "explanation": "Se decodifica de atrás hacia adelante. En la segunda tabla: C = DA, 1 = AB y 3 = AD, así que las letras del primer paso fueron D A A B A D. En la primera tabla: D = 11, A = 00, A = 00, B = 01, A = 00 y D = 11. Por tanto, el mensaje inicial es 11 00 00 01 00 11.",
+      "source": "Bebras Cuba · Mensaje secreto",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-jr-02.webp",
+        "alt": "Dos castores intercambiando un mensaje codificado C13"
+      }
+    },
+    {
+      "id": "add-cd-17",
+      "categories": [
+        "cadetes"
+      ],
+      "difficulty": 3,
+      "title": "Escuela de magia",
+      "prompt": "La escuela de magia tiene dos plantas. Los suelos están exactamente uno encima del otro. Ambos están divididos en cuadrados y hay muros entre algunos cuadrados. El estudiante mago Rubén necesita 1 segundo para moverse de un cuadrado al siguiente en el mismo piso. Rubén ha olvidado cómo atravesar paredes, pero puede pasar de un piso al cuadrado correspondiente en el otro piso; le toma 5 segundos hacer esto. Rubén quiere llegar del cuadrado A al cuadrado B lo más rápido posible. ¿Cuántos segundos necesita Rubén al menos para hacer esto?",
+      "type": "single",
+      "options": [
+        {
+          "text": "6 segundos",
+          "correct": false
+        },
+        {
+          "text": "16 segundos",
+          "correct": false
+        },
+        {
+          "text": "18 segundos",
+          "correct": false
+        },
+        {
+          "text": "20 segundos",
+          "correct": true
+        }
+      ],
+      "explanation": "La ruta más rápida válida usa dos cambios de piso y 10 movimientos entre casillas vecinas. Desde A = L(2,2), se cambia al piso derecho en R(2,2) (5 s); luego se recorre R(2,2) → R(1,2) → R(1,3) → R(1,4) → R(2,4) → R(2,5) → R(3,5) → R(4,5) → R(4,6) → R(5,6) → R(5,5) (10 s); y finalmente se cambia al piso izquierdo en L(5,5) = B (5 s). Total: 5 + 10 + 5 = 20 segundos. Esta ruta no usa diagonales y respeta los muros.",
+      "source": "Bebras Cuba · Escuela de magia",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-cd-17.webp",
+        "alt": "Dos plantas de una escuela de magia con muros y los cuadrados A y B"
       }
     }
   ]

@@ -79,6 +79,45 @@
         "src": "assets/preguntas/questions/add-bn-25.webp",
         "alt": "Cuadrícula con el camino diagonal que sigue Robogato para atrapar ratones"
       }
+    },
+    {
+      "id": "add-cd-15",
+      "categories": [
+          "cadetes",
+          "benjamin",
+          "senior",
+          "junior"
+      ],
+      "difficulty": 2,
+      "title": "Lee palabras",
+      "prompt": "Lee estas palabras usando el árbol de posibilidades: Tree, trek, tram, trap, teen, teem, team. Observa el árbol de la imagen y forma todas las palabras que permiten sus caminos. Falta una palabra de la lista. ¿Cuál es?",
+      "type": "single",
+      "options": [
+        {
+          "text": "TEAR",
+          "correct": true
+        },
+        {
+          "text": "TREEM",
+          "correct": false
+        },
+        {
+          "text": "TRAM",
+          "correct": false
+        },
+        {
+          "text": "TEEN",
+          "correct": false
+        }
+      ],
+      "explanation": "Siguiendo los caminos del árbol desde la T se forman las palabras TREE, TREK, TRAM, TRAP, TEEN, TEEM, TEAR y TEAM. De la lista dada faltaba TEAR.",
+      "source": "Bebras Cuba · Lee palabras",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-cd-15.webp",
+        "alt": "Árbol de letras que comienza con T y forma palabras en inglés"
+      }
     }
   ]
 );

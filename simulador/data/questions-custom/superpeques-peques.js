@@ -292,6 +292,43 @@
         "src": "assets/preguntas/questions/add-sp-08.webp",
         "alt": "Imagen de la misión original: Pinturas Bebras"
       }
+    },
+    {
+      "id": "add-pq-09",
+      "categories": [
+        "peques",
+        "superpeques",
+      ],
+      "difficulty": 2,
+      "title": "Mañana",
+      "prompt": "Las acciones de la mañana están en una secuencia con un solo error: hay dos acciones en el orden equivocado. En la imagen se ve, de arriba abajo: despertarse, hacer ejercicio, peinarse, ducharse y desayunar. ¿Qué dos acciones están intercambiadas?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Peinarse y ducharse",
+          "correct": true
+        },
+        {
+          "text": "Despertarse y hacer ejercicio",
+          "correct": false
+        },
+        {
+          "text": "Ducharse y desayunar",
+          "correct": false
+        },
+        {
+          "text": "Peinarse y desayunar",
+          "correct": false
+        }
+      ],
+      "explanation": "No tiene sentido peinarse antes de ducharse, porque el agua deshace el peinado. Lo correcto es ducharse primero y peinarse después.",
+      "source": "Bebras Cuba · Mañana",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-pq-09.webp",
+        "alt": "Imagen de la misión original: Mañana"
+      }
     }
   ]
 );

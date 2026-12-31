@@ -230,6 +230,43 @@
                 "src": "assets/preguntas/questions/add-bn-21.webp",
                 "alt": "Juancho y Carla con sus escamas dorsales y seis cocodrilos candidatos A-F"
             }
+        },
+        {
+            "id": "add-bn-04",
+            "categories": [
+                "benjamin",
+                "peques",
+            ],
+            "difficulty": 3,
+            "title": "Vamos de compras",
+            "prompt": "Benjamin empieza y termina en su casa, marcada con la flecha roja en el mapa. Los números de los caminos son los minutos para ir de un lugar a otro. Hay cuatro negocios: la peluquería a la izquierda, el supermercado en el centro, la panadería arriba a la derecha y la verdulería a la derecha. ¿Cuál es el menor tiempo necesario para visitar los cuatro negocios y volver a casa?",
+            "type": "single",
+            "options": [
+                {
+                    "text": "50 minutos",
+                    "correct": false
+                },
+                {
+                    "text": "55 minutos",
+                    "correct": true
+                },
+                {
+                    "text": "60 minutos",
+                    "correct": false
+                },
+                {
+                    "text": "65 minutos",
+                    "correct": false
+                }
+            ],
+            "explanation": "La ruta más corta es: casa → supermercado (5), supermercado → verdulería (10), verdulería → panadería (10), panadería → peluquería (20) y peluquería → casa (10). Total: 55 minutos.",
+            "source": "Bebras Cuba · Vamos de compras",
+            "shuffleOptions": true,
+            "media": {
+                "type": "image",
+                "src": "assets/preguntas/questions/add-bn-04.webp",
+                "alt": "Imagen de la misión original: Vamos de compras"
+            }
         }
 
     ]

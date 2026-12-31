@@ -185,6 +185,43 @@
         "src": "assets/preguntas/questions/add-cd-08.webp",
         "alt": "Imagen de la misión original: Tiendas de comestibles"
       }
+    },
+    {
+      "id": "add-cd-16",
+      "categories": [
+        "cadetes",
+        "junior",
+      ],
+      "difficulty": 3,
+      "title": "Mapas de calor",
+      "prompt": "Una máquina de escribir puede reconocer cinco imágenes que representan las letras I, T, O, C y L. En el mapa de calor de una imagen, el color de un cuadrado indica la singularidad del color del píxel en esa posición en las otras imágenes: cuanto más claro es el color, más exclusivo es el píxel. ¿Qué imagen tiene el mapa de calor mostrado?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Imagen A: letra T",
+          "correct": false
+        },
+        {
+          "text": "Imagen B: letra O",
+          "correct": true
+        },
+        {
+          "text": "Imagen C: letra C",
+          "correct": false
+        },
+        {
+          "text": "Imagen D: letra L",
+          "correct": false
+        }
+      ],
+      "explanation": "El mapa de calor corresponde a la letra O: su centro blanco es único, el cuadrado central inferior negro es común y las posiciones restantes tienen la singularidad indicada por los colores del mapa. Por tanto, la imagen correcta es la B.",
+      "source": "Bebras Cuba · Mapas de calor",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-cd-16.webp",
+        "alt": "Cuatro imágenes de letras A, B, C y D y el mapa de calor correspondiente"
+      }
     }
   ]
 );
