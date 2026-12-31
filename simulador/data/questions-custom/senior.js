@@ -593,6 +593,42 @@
         "src": "assets/preguntas/questions/add-sn-26.webp",
         "alt": "Imagen de la misión original: El mapa de la comida"
       }
+    },
+    {
+      "id": "add-sn-30",
+      "categories": [
+        "senior"
+      ],
+      "difficulty": 3,
+      "title": "Pilas de fichas",
+      "prompt": "Santiago colocó siete pilas de fichas (ocho blancas y ocho rojas) sobre la mesa, como se muestra en la imagen: A, B, C, D, E, F y G. Quiere organizar las fichas en dos pilas de forma tal que queden idénticas. Las dos pilas resultantes deben tener la misma secuencia de colores, de abajo hacia arriba. ¿Cómo quedan las dos pilas una vez que Santiago termina de organizar las fichas?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Blanco, Rojo, Blanco, Blanco, Rojo, Rojo, Blanco, Rojo",
+          "correct": true
+        },
+        {
+          "text": "Blanco, Rojo, Blanco, Rojo, Blanco, Rojo, Blanco, Rojo",
+          "correct": false
+        },
+        {
+          "text": "Rojo, Blanco, Blanco, Rojo, Rojo, Blanco, Rojo, Blanco",
+          "correct": false
+        },
+        {
+          "text": "Blanco, Blanco, Rojo, Rojo, Blanco, Rojo, Blanco, Rojo",
+          "correct": false
+        }
+      ],
+      "explanation": "Las dos pilas idénticas se forman, por ejemplo, con B + A + E y F + D + G + C. En ambos casos la secuencia de abajo hacia arriba es: Blanco, Rojo, Blanco, Blanco, Rojo, Rojo, Blanco, Rojo.",
+      "source": "Bebras Cuba · Pilas de fichas",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sn-30.webp",
+        "alt": "Siete pilas de fichas blancas y rojas marcadas A, B, C, D, E, F y G"
+      }
     }
   ]
 );

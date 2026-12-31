@@ -472,6 +472,42 @@
         "src": "assets/preguntas/questions/add-sp-20.webp",
         "alt": "Cinco posiciones de la Samba-castor marcadas A, B, C, D y E"
       }
+    },
+    {
+      "id": "add-sp-21",
+      "categories": [
+        "superpeques"
+      ],
+      "difficulty": 2,
+      "title": "Papá castor",
+      "prompt": "Papá castor está eligiendo una foto donde: 1) el personaje de la foto no tenga un palo y 2) todos los botones de la capa estén cerrados. Observa las cuatro fotos A, B, C y D. ¿Cuál es la foto correcta?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Foto A",
+          "correct": false
+        },
+        {
+          "text": "Foto B",
+          "correct": false
+        },
+        {
+          "text": "Foto C",
+          "correct": true
+        },
+        {
+          "text": "Foto D",
+          "correct": false
+        }
+      ],
+      "explanation": "La foto C es la única que cumple las dos condiciones: el personaje no tiene un palo y todos los botones de la capa están cerrados. Las demás fotos incumplen al menos una de las reglas.",
+      "source": "Bebras Cuba · Papá castor",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sp-21.webp",
+        "alt": "Cuatro fotos de Papá Castor marcadas A, B, C y D"
+      }
     }
   ]
 );

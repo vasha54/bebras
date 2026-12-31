@@ -222,6 +222,43 @@
         "src": "assets/preguntas/questions/add-cd-16.webp",
         "alt": "Cuatro imágenes de letras A, B, C y D y el mapa de calor correspondiente"
       }
+    },
+    {
+      "id": "add-cd-20",
+      "categories": [
+        "cadetes",
+          "junior",
+      ],
+      "difficulty": 3,
+      "title": "Hansel y Gretel",
+      "prompt": "Hansel y Gretel están jugando un juego. Hay 3 piedras negras y 7 piedras blancas. En cada turno, un jugador puede tomar hasta dos piedras negras o hasta tres piedras blancas. El jugador que toma la última piedra de cualquier color gana el juego. Gretel va primero. ¿Qué piedra o piedras necesita tomar en su primer turno para asegurarse de ganar el juego?",
+      "type": "single",
+      "options": [
+        {
+          "text": "1 piedra blanca",
+          "correct": false
+        },
+        {
+          "text": "2 piedras negras",
+          "correct": false
+        },
+        {
+          "text": "3 piedras blancas",
+          "correct": true
+        },
+        {
+          "text": "No importa cuántas piedras tome.",
+          "correct": false
+        }
+      ],
+      "explanation": "Gretel debe tomar 3 piedras blancas en su primer turno. Así quedan 3 piedras negras y 4 piedras blancas. Desde esa posición, cualquier jugada de Hansel puede ser respondida por Gretel de modo que se mantenga una posición ganadora hasta que ella tome la última piedra. Las otras cantidades iniciales permiten que Hansel fuerce la victoria.",
+      "source": "Bebras Cuba · Hansel y Gretel",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-cd-20.webp",
+        "alt": "Tres piedras negras y siete piedras blancas sobre una superficie verde"
+      }
     }
   ]
 );

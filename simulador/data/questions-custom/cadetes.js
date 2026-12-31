@@ -198,42 +198,6 @@
       }
     },
     {
-      "id": "add-cd-20",
-      "categories": [
-        "cadetes"
-      ],
-      "difficulty": 3,
-      "title": "Hansel y Gretel",
-      "prompt": "Hansel y Gretel están jugando un juego. Hay 3 piedras negras y 7 piedras blancas. En cada turno, un jugador puede tomar hasta dos piedras negras o hasta tres piedras blancas. El jugador que toma la última piedra de cualquier color gana el juego. Gretel va primero. ¿Qué piedra o piedras necesita tomar en su primer turno para asegurarse de ganar el juego?",
-      "type": "single",
-      "options": [
-        {
-          "text": "1 piedra blanca",
-          "correct": false
-        },
-        {
-          "text": "2 piedras negras",
-          "correct": false
-        },
-        {
-          "text": "3 piedras blancas",
-          "correct": true
-        },
-        {
-          "text": "No importa cuántas piedras tome.",
-          "correct": false
-        }
-      ],
-      "explanation": "Gretel debe tomar 3 piedras blancas en su primer turno. Así quedan 3 piedras negras y 4 piedras blancas. Desde esa posición, cualquier jugada de Hansel puede ser respondida por Gretel de modo que se mantenga una posición ganadora hasta que ella tome la última piedra. Las otras cantidades iniciales permiten que Hansel fuerce la victoria.",
-      "source": "Bebras Cuba · Hansel y Gretel",
-      "shuffleOptions": true,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-cd-20.webp",
-        "alt": "Tres piedras negras y siete piedras blancas sobre una superficie verde"
-      }
-    },
-    {
       "id": "add-cd-19",
       "categories": [
         "cadetes"
@@ -339,6 +303,38 @@
         "type": "image",
         "src": "assets/preguntas/questions/add-cd-17.webp",
         "alt": "Dos plantas de una escuela de magia con muros y los cuadrados A y B"
+      }
+    },
+    {
+      "id": "add-cd-21",
+      "categories": [
+        "cadetes"
+      ],
+      "difficulty": 2,
+      "title": "Auto lunar",
+      "prompt": "El auto lunar controlado por el castor se está moviendo de un punto a otro usando el mapa de la imagen. El camino del auto lunar es: (1,1), (1,3), (4,3), (4,6), (5,6). El primer número es la fila y el segundo es el número de columna. ¿Con cuál de estos objetos se encontrará el auto lunar: colina, cráter o rocas?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Colina",
+          "correct": false
+        },
+        {
+          "text": "Cráter",
+          "correct": true
+        },
+        {
+          "text": "Rocas",
+          "correct": false
+        }
+      ],
+      "explanation": "El camino baja por la columna 3 hasta la posición (4,3), donde se encuentra el cráter. Luego sigue por la fila 4 hasta la columna 6 y baja hasta (5,6). La colina y las rocas quedan fuera del recorrido.",
+      "source": "Bebras Cuba · Auto lunar",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-cd-21.webp",
+        "alt": "Mapa lunar con una colina, un cráter y rocas sobre una cuadrícula numerada"
       }
     }
   ]

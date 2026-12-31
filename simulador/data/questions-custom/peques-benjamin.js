@@ -267,6 +267,43 @@
                 "src": "assets/preguntas/questions/add-bn-04.webp",
                 "alt": "Imagen de la misión original: Vamos de compras"
             }
+        },
+        {
+            "id": "add-bn-07",
+            "categories": [
+                "benjamin",
+                "peques"
+            ],
+            "difficulty": 3,
+            "title": "Relleno de hamburguesas",
+            "prompt": "La tabla de la imagen muestra hamburguesas y sus rellenos con letras: hamburguesa 1 (lechuga y carne) = C, F; hamburguesa 2 (tomate, relleno amarillo deshilachado y queso) = A, B, E; hamburguesa 3 (queso, relleno deshilachado y lechuga) = B, E, F; hamburguesa 4 (cebolla, queso y carne) = B, C, D. Comparando las capas se deduce qué letra es cada relleno. ¿Qué hamburguesa de abajo tiene los rellenos A, E y F?",
+            "type": "single",
+            "options": [
+                {
+                    "text": "Hamburguesa A",
+                    "correct": true
+                },
+                {
+                    "text": "Hamburguesa B",
+                    "correct": false
+                },
+                {
+                    "text": "Hamburguesa C",
+                    "correct": false
+                },
+                {
+                    "text": "Hamburguesa D",
+                    "correct": false
+                }
+            ],
+            "explanation": "A es el tomate, E es el relleno deshilachado amarillo y F es la lechuga. La hamburguesa A tiene lechuga, tomate y relleno deshilachado: A, E y F.",
+            "source": "Bebras Cuba · Relleno de hamburguesas",
+            "shuffleOptions": false,
+            "media": {
+                "type": "image",
+                "src": "assets/preguntas/questions/add-bn-07.webp",
+                "alt": "Imagen de la misión original: Relleno de hamburguesas"
+            }
         }
 
     ]
