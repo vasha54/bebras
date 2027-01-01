@@ -118,6 +118,108 @@
         "src": "assets/preguntas/questions/add-cd-15.webp",
         "alt": "Árbol de letras que comienza con T y forma palabras en inglés"
       }
+    },
+    {
+      "id": "add-bn-27",
+      "categories": [
+        "benjamin",
+        "cadetes",
+          "senior",
+          "junior",
+      ],
+      "difficulty": 2,
+      "title": "Choza de castor",
+      "prompt": "El programador Beaver está clasificando los palos de una choza usando estas reglas: si el tronco es más corto que el que está a su derecha, se usará para pisos; si es más largo, se usará para el techo. El castor toma los palos en orden y compara cada tronco con el que está inmediatamente a su derecha. En la imagen hay once troncos, T1 a T11, de izquierda a derecha, con estas relaciones de altura: T1 < T2, T2 < T3, T3 > T4, T4 > T5, T5 > T6, T6 < T7, T7 < T8, T8 > T9, T9 > T10 y T10 < T11. ¿Qué troncos se utilizan para el techo? Selecciona todos los correctos.",
+      "type": "multiple",
+      "options": [
+        {
+          "text": "Tronco 1",
+          "correct": false
+        },
+        {
+          "text": "Tronco 2",
+          "correct": false
+        },
+        {
+          "text": "Tronco 3",
+          "correct": true
+        },
+        {
+          "text": "Tronco 4",
+          "correct": true
+        },
+        {
+          "text": "Tronco 5",
+          "correct": true
+        },
+        {
+          "text": "Tronco 6",
+          "correct": false
+        },
+        {
+          "text": "Tronco 7",
+          "correct": false
+        },
+        {
+          "text": "Tronco 8",
+          "correct": true
+        },
+        {
+          "text": "Tronco 9",
+          "correct": true
+        },
+        {
+          "text": "Tronco 10",
+          "correct": false
+        },
+        {
+          "text": "Tronco 11",
+          "correct": false
+        }
+      ],
+      "explanation": "Se usa para el techo todo tronco que sea más largo que el que está inmediatamente a su derecha. Según las relaciones dadas: T3 > T4, T4 > T5, T5 > T6, T8 > T9 y T9 > T10. Por tanto, los troncos usados para el techo son T3, T4, T5, T8 y T9. T11 no tiene tronco a su derecha, por lo que no se clasifica con esta regla.",
+      "source": "Bebras Cuba · Choza de castor",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-bn-27.webp",
+        "alt": "Once troncos numerados del 1 al 11 con diferentes alturas"
+      }
+    },
+    {
+      "id": "add-cd-21",
+      "categories": [
+        "cadetes",
+        "benjamin",
+        "senior",
+        "junior"
+      ],
+      "difficulty": 2,
+      "title": "Auto lunar",
+      "prompt": "El auto lunar controlado por el castor se está moviendo de un punto a otro usando el mapa de la imagen. El camino del auto lunar es: (1,1), (1,3), (4,3), (4,6), (5,6). El primer número es la fila y el segundo es el número de columna. ¿Con cuál de estos objetos se encontrará el auto lunar: colina, cráter o rocas?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Colina",
+          "correct": false
+        },
+        {
+          "text": "Cráter",
+          "correct": true
+        },
+        {
+          "text": "Rocas",
+          "correct": false
+        }
+      ],
+      "explanation": "El camino baja por la columna 3 hasta la posición (4,3), donde se encuentra el cráter. Luego sigue por la fila 4 hasta la columna 6 y baja hasta (5,6). La colina y las rocas quedan fuera del recorrido.",
+      "source": "Bebras Cuba · Auto lunar",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-cd-21.webp",
+        "alt": "Mapa lunar con una colina, un cráter y rocas sobre una cuadrícula numerada"
+      }
     }
   ]
 );

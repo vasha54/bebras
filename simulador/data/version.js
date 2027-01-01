@@ -4,5 +4,5 @@
    para nombrar su caché. */
 (function (root) {
   "use strict";
-  root.BEBRAS_APP_VERSION = "1.1.2";
+  root.BEBRAS_APP_VERSION = "1.2.1";
 })(typeof window !== "undefined" ? window : self);

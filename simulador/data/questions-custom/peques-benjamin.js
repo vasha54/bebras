@@ -304,7 +304,52 @@
                 "src": "assets/preguntas/questions/add-bn-07.webp",
                 "alt": "Imagen de la misión original: Relleno de hamburguesas"
             }
-        }
+        },
+        {
+            "id": "add-bn-22",
+            "categories": [
+                "benjamin",
+                "peques",
+            ],
+            "difficulty": 2,
+            "title": "Árboles",
+            "prompt": "Andrea quiere colocar árboles en su jardín y debe cercarlos de manera que todos los árboles queden dentro de la cerca. Si vemos los árboles desde arriba, la cerca forma el contorno exterior que rodea a todos los árboles. En el ejemplo con 6 árboles, solo 5 son tocados por la cerca porque uno queda en el interior. Ahora Andrea plantó más árboles, como se ve en la imagen. ¿Cuántos árboles tocará la cerca?",
+            "type": "single",
+            "options": [
+                {
+                    "text": "4",
+                    "correct": false
+                },
+                {
+                    "text": "5",
+                    "correct": false
+                },
+                {
+                    "text": "6",
+                    "correct": true
+                },
+                {
+                    "text": "7",
+                    "correct": false
+                },
+                {
+                    "text": "8",
+                    "correct": false
+                },
+                {
+                    "text": "9",
+                    "correct": false
+                }
+            ],
+            "explanation": "La cerca debe rodear todos los árboles y tocará los que quedan en el contorno exterior, es decir, los vértices del polígono convexo que envuelve a todos los árboles. En la imagen, los árboles que tocan la cerca son 6: el de arriba a la izquierda, el de arriba a la derecha, el de la derecha, el de abajo a la derecha, el de abajo al centro y el de abajo a la izquierda. Los árboles del centro y los intermedios quedan dentro y no son tocados por la cerca.",
+            "source": "Bebras Cuba · Árboles",
+            "shuffleOptions": true,
+            "media": {
+                "type": "image",
+                "src": "assets/preguntas/questions/add-bn-22.webp",
+                "alt": "Vista desde arriba de varios árboles verdes en un jardín"
+            }
+        },
 
     ]
 );

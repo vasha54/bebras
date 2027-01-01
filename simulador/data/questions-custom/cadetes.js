@@ -305,37 +305,5 @@
         "alt": "Dos plantas de una escuela de magia con muros y los cuadrados A y B"
       }
     },
-    {
-      "id": "add-cd-21",
-      "categories": [
-        "cadetes"
-      ],
-      "difficulty": 2,
-      "title": "Auto lunar",
-      "prompt": "El auto lunar controlado por el castor se está moviendo de un punto a otro usando el mapa de la imagen. El camino del auto lunar es: (1,1), (1,3), (4,3), (4,6), (5,6). El primer número es la fila y el segundo es el número de columna. ¿Con cuál de estos objetos se encontrará el auto lunar: colina, cráter o rocas?",
-      "type": "single",
-      "options": [
-        {
-          "text": "Colina",
-          "correct": false
-        },
-        {
-          "text": "Cráter",
-          "correct": true
-        },
-        {
-          "text": "Rocas",
-          "correct": false
-        }
-      ],
-      "explanation": "El camino baja por la columna 3 hasta la posición (4,3), donde se encuentra el cráter. Luego sigue por la fila 4 hasta la columna 6 y baja hasta (5,6). La colina y las rocas quedan fuera del recorrido.",
-      "source": "Bebras Cuba · Auto lunar",
-      "shuffleOptions": true,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-cd-21.webp",
-        "alt": "Mapa lunar con una colina, un cráter y rocas sobre una cuadrícula numerada"
-      }
-    }
   ]
 );

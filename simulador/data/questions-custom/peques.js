@@ -2,37 +2,6 @@
 (window.BEBRAS_QUESTIONS = window.BEBRAS_QUESTIONS || []).push(
   ...[
     {
-      "id": "add-pq-01",
-      "categories": [
-        "peques"
-      ],
-      "difficulty": 2,
-      "title": "Álbum de fotos",
-      "prompt": "Luna acomodó los 12 álbumes mensuales en orden alfabético por el nombre del mes, no en orden cronológico. El orden alfabético empieza: Abril, Agosto, Diciembre, Enero… ¿En qué posición quedó el álbum con las fotos de enero?",
-      "type": "single",
-      "options": [
-        {
-          "text": "1.º",
-          "correct": false
-        },
-        {
-          "text": "2.º",
-          "correct": false
-        },
-        {
-          "text": "3.º",
-          "correct": false
-        },
-        {
-          "text": "4.º",
-          "correct": true
-        }
-      ],
-      "explanation": "Al ordenar los nombres de los meses alfabéticamente, Enero queda en cuarto lugar, después de Abril, Agosto y Diciembre.",
-      "source": "Bebras Cuba · Álbum de fotos",
-      "shuffleOptions": true
-    },
-    {
       "id": "add-pq-03",
       "categories": [
         "peques"

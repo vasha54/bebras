@@ -258,42 +258,6 @@
       }
     },
     {
-      "id": "add-sp-10",
-      "categories": [
-        "superpeques"
-      ],
-      "difficulty": 2,
-      "title": "Muñeca bailarina",
-      "prompt": "Cada vestido debe estar hecho con cuatro materiales de patrones diferentes. Observa los vestidos de las cuatro muñecas de la imagen, de izquierda a derecha. ¿Qué muñeca lleva un vestido que NO tiene cuatro patrones diferentes?",
-      "type": "single",
-      "options": [
-        {
-          "text": "La primera",
-          "correct": false
-        },
-        {
-          "text": "La segunda",
-          "correct": false
-        },
-        {
-          "text": "La tercera",
-          "correct": true
-        },
-        {
-          "text": "La cuarta",
-          "correct": false
-        }
-      ],
-      "explanation": "En la tercera muñeca el patrón verde con cruces se repite: está en la parte superior y también en el borde inferior. Su vestido solo tiene tres patrones diferentes.",
-      "source": "Bebras Cuba · Muñeca bailarina",
-      "shuffleOptions": true,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-sp-10.webp",
-        "alt": "Imagen de la misión original: Muñeca bailarina"
-      }
-    },
-    {
       "id": "add-sp-15",
       "categories": [
         "superpeques"

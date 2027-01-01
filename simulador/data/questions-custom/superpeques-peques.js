@@ -329,6 +329,80 @@
         "src": "assets/preguntas/questions/add-pq-09.webp",
         "alt": "Imagen de la misión original: Mañana"
       }
+    },
+    {
+      "id": "add-sp-10",
+      "categories": [
+        "superpeques",
+        "peques"
+      ],
+      "difficulty": 2,
+      "title": "Muñeca bailarina",
+      "prompt": "Cada vestido debe estar hecho con cuatro materiales de patrones diferentes. Observa los vestidos de las cuatro muñecas de la imagen, de izquierda a derecha. ¿Qué muñeca lleva un vestido que NO tiene cuatro patrones diferentes?",
+      "type": "single",
+      "options": [
+        {
+          "text": "La primera",
+          "correct": false
+        },
+        {
+          "text": "La segunda",
+          "correct": false
+        },
+        {
+          "text": "La tercera",
+          "correct": true
+        },
+        {
+          "text": "La cuarta",
+          "correct": false
+        }
+      ],
+      "explanation": "En la tercera muñeca el patrón verde con cruces se repite: está en la parte superior y también en el borde inferior. Su vestido solo tiene tres patrones diferentes.",
+      "source": "Bebras Cuba · Muñeca bailarina",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sp-10.webp",
+        "alt": "Imagen de la misión original: Muñeca bailarina"
+      }
+    },
+    {
+      "id": "add-sp-22",
+      "categories": [
+        "superpeques",
+        "peques",
+      ],
+      "difficulty": 2,
+      "title": "Álbum de fotos",
+      "prompt": "El castor Teodoro tiene muchísimas fotos del año 2000 y le pidió a su nieta Luna que las acomodara en 12 álbumes, uno por mes. Pero Luna quiere hacerle un chiste a su abuelo, así que ordenó los meses alfabéticamente y no cronológicamente. El orden alfabético empieza: Abril, Agosto, Diciembre, Enero… ¿En qué álbum va a encontrar Teodoro las fotos de mayo?",
+      "type": "single",
+      "options": [
+        {
+          "text": "7.º",
+          "correct": false
+        },
+        {
+          "text": "8.º",
+          "correct": false
+        },
+        {
+          "text": "9.º",
+          "correct": true
+        },
+        {
+          "text": "10.º",
+          "correct": false
+        }
+      ],
+      "explanation": "Al ordenar los nombres de los meses alfabéticamente quedan: Abril, Agosto, Diciembre, Enero, Febrero, Julio, Junio, Marzo, Mayo, Noviembre, Octubre y Septiembre. Por tanto, Mayo queda en el 9.º lugar.",
+      "source": "Bebras Cuba · Álbum de fotos",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sp-22.webp",
+        "alt": "Doce álbumes mensuales ordenados alfabéticamente"
+      }
     }
   ]
 );

@@ -342,6 +342,44 @@
         "src": "assets/preguntas/questions/add-sn-13.webp",
         "alt": "Imagen de la misión original: Recorrido de Harry"
       }
-    }
+    },
+    {
+      "id": "add-cd-09",
+      "categories": [
+        "junior",
+        "senior",
+        "cadetes",
+      ],
+      "difficulty": 2,
+      "title": "Habitaciones y puertas",
+      "prompt": "En un castillo hay ocho habitaciones y seis tipos de puertas. Al cruzar una puerta, entras en una habitación que tiene una puerta del mismo tipo que la que utilizaste para entrar. Por ejemplo, la habitación A tiene una puerta azul, por lo que puedes desplazarte tanto a la habitación D como a la E, que también tienen una puerta azul. Yendo de la habitación A a la habitación C, ¿cuántas puertas abrirías, pasando por el menor número de habitaciones?",
+      "type": "single",
+      "options": [
+        {
+          "text": "1 puerta",
+          "correct": false
+        },
+        {
+          "text": "2 puertas",
+          "correct": true
+        },
+        {
+          "text": "3 puertas",
+          "correct": false
+        },
+        {
+          "text": "4 puertas",
+          "correct": false
+        }
+      ],
+      "explanation": "El camino más corto es A → E → C: se sale de A por la puerta azul hasta E, que también tiene puerta azul, y desde E se usa la puerta naranja hasta C. Son 2 puertas. No se puede en 1 sola puerta porque A y C no comparten el mismo tipo de puerta.",
+      "source": "Bebras · Habitaciones y puertas",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-cd-09.webp",
+        "alt": "Castillo con ocho habitaciones A-H y puertas de distintos colores"
+      }
+    },
   ]
 );

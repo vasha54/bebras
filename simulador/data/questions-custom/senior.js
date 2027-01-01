@@ -2,68 +2,6 @@
 (window.BEBRAS_QUESTIONS = window.BEBRAS_QUESTIONS || []).push(
   ...[
     {
-      "id": "add-sn-01",
-      "categories": [
-        "senior"
-      ],
-      "difficulty": 2,
-      "title": "Cifrado",
-      "prompt": "Los castores usan un cifrado que desplaza cada letra dos posiciones en el alfabeto: A→C, B→D, …, Y→A, Z→B. Recibieron este mensaje: JGNNQ VJGTG. ¿Qué escribió el castor?",
-      "type": "single",
-      "options": [
-        {
-          "text": "HELLO THERE",
-          "correct": true
-        },
-        {
-          "text": "HELLO BEAVER",
-          "correct": false
-        },
-        {
-          "text": "GOOD MORNING",
-          "correct": false
-        },
-        {
-          "text": "HELLO WORLD",
-          "correct": false
-        }
-      ],
-      "explanation": "Al desplazar cada letra dos posiciones hacia atrás: JGNNQ se convierte en HELLO y VJGTG en THERE.",
-      "source": "Bebras Cuba · Cifrado",
-      "shuffleOptions": true
-    },
-    {
-      "id": "add-sn-02",
-      "categories": [
-        "senior"
-      ],
-      "difficulty": 2,
-      "title": "A lavar",
-      "prompt": "Un castor tiene dos máquinas separadas, una para lavar y otra para secar. Cada ciclo dura media hora. Dos castores necesitan lavar y secar su ropa lo más rápido posible. ¿Cuánto tardarán en total en lavar y secar la ropa de los dos?",
-      "type": "single",
-      "options": [
-        {
-          "text": "60 minutos",
-          "correct": false
-        },
-        {
-          "text": "75 minutos",
-          "correct": false
-        },
-        {
-          "text": "90 minutos",
-          "correct": true
-        },
-        {
-          "text": "120 minutos",
-          "correct": false
-        }
-      ],
-      "explanation": "Mientras el primero seca, el segundo puede lavar. Primero lava de 0 a 30 minutos y seca de 30 a 60; el segundo lava de 30 a 60 y seca de 60 a 90. Total: 90 minutos.",
-      "source": "Bebras Cuba · A lavar",
-      "shuffleOptions": true
-    },
-    {
       "id": "add-sn-03",
       "categories": [
         "senior"
@@ -592,42 +530,6 @@
         "type": "image",
         "src": "assets/preguntas/questions/add-sn-26.webp",
         "alt": "Imagen de la misión original: El mapa de la comida"
-      }
-    },
-    {
-      "id": "add-sn-30",
-      "categories": [
-        "senior"
-      ],
-      "difficulty": 3,
-      "title": "Pilas de fichas",
-      "prompt": "Santiago colocó siete pilas de fichas (ocho blancas y ocho rojas) sobre la mesa, como se muestra en la imagen: A, B, C, D, E, F y G. Quiere organizar las fichas en dos pilas de forma tal que queden idénticas. Las dos pilas resultantes deben tener la misma secuencia de colores, de abajo hacia arriba. ¿Cómo quedan las dos pilas una vez que Santiago termina de organizar las fichas?",
-      "type": "single",
-      "options": [
-        {
-          "text": "Blanco, Rojo, Blanco, Blanco, Rojo, Rojo, Blanco, Rojo",
-          "correct": true
-        },
-        {
-          "text": "Blanco, Rojo, Blanco, Rojo, Blanco, Rojo, Blanco, Rojo",
-          "correct": false
-        },
-        {
-          "text": "Rojo, Blanco, Blanco, Rojo, Rojo, Blanco, Rojo, Blanco",
-          "correct": false
-        },
-        {
-          "text": "Blanco, Blanco, Rojo, Rojo, Blanco, Rojo, Blanco, Rojo",
-          "correct": false
-        }
-      ],
-      "explanation": "Las dos pilas idénticas se forman, por ejemplo, con B + A + E y F + D + G + C. En ambos casos la secuencia de abajo hacia arriba es: Blanco, Rojo, Blanco, Blanco, Rojo, Rojo, Blanco, Rojo.",
-      "source": "Bebras Cuba · Pilas de fichas",
-      "shuffleOptions": true,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-sn-30.webp",
-        "alt": "Siete pilas de fichas blancas y rojas marcadas A, B, C, D, E, F y G"
       }
     }
   ]

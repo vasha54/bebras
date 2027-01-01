@@ -2,43 +2,6 @@
 (window.BEBRAS_QUESTIONS = window.BEBRAS_QUESTIONS || []).push(
   ...[
     {
-      "id": "add-cd-09",
-      "categories": [
-        "junior",
-        "senior"
-      ],
-      "difficulty": 2,
-      "title": "Habitaciones y puertas",
-      "prompt": "En un castillo hay ocho habitaciones y seis tipos de puertas. Al cruzar una puerta, entras en una habitación que tiene una puerta del mismo tipo que la que utilizaste para entrar. Por ejemplo, la habitación A tiene una puerta azul, por lo que puedes desplazarte tanto a la habitación D como a la E, que también tienen una puerta azul. Yendo de la habitación A a la habitación C, ¿cuántas puertas abrirías, pasando por el menor número de habitaciones?",
-      "type": "single",
-      "options": [
-        {
-          "text": "1 puerta",
-          "correct": false
-        },
-        {
-          "text": "2 puertas",
-          "correct": true
-        },
-        {
-          "text": "3 puertas",
-          "correct": false
-        },
-        {
-          "text": "4 puertas",
-          "correct": false
-        }
-      ],
-      "explanation": "El camino más corto es A → E → C: se sale de A por la puerta azul hasta E, que también tiene puerta azul, y desde E se usa la puerta naranja hasta C. Son 2 puertas. No se puede en 1 sola puerta porque A y C no comparten el mismo tipo de puerta.",
-      "source": "Bebras · Habitaciones y puertas",
-      "shuffleOptions": true,
-      "media": {
-        "type": "image",
-        "src": "assets/preguntas/questions/add-cd-09.webp",
-        "alt": "Castillo con ocho habitaciones A-H y puertas de distintos colores"
-      }
-    },
-    {
       "id": "add-sn-05",
       "categories": [
         "senior",
@@ -258,6 +221,149 @@
         "type": "image",
         "src": "assets/preguntas/questions/add-jr-09.webp",
         "alt": "Rueda con letras y castor frente a una computadora"
+      }
+    },
+    {
+      "id": "add-sn-02",
+      "categories": [
+        "senior",
+        "junior",
+      ],
+      "difficulty": 2,
+      "title": "A lavar",
+      "prompt": "Un castor tiene dos máquinas separadas, una para lavar y otra para secar. Cada ciclo dura media hora. Dos castores necesitan lavar y secar su ropa lo más rápido posible. ¿Cuánto tardarán en total en lavar y secar la ropa de los dos?",
+      "type": "single",
+      "options": [
+        {
+          "text": "60 minutos",
+          "correct": false
+        },
+        {
+          "text": "75 minutos",
+          "correct": false
+        },
+        {
+          "text": "90 minutos",
+          "correct": true
+        },
+        {
+          "text": "120 minutos",
+          "correct": false
+        }
+      ],
+      "explanation": "Mientras el primero seca, el segundo puede lavar. Primero lava de 0 a 30 minutos y seca de 30 a 60; el segundo lava de 30 a 60 y seca de 60 a 90. Total: 90 minutos.",
+      "source": "Bebras Cuba · A lavar",
+      "shuffleOptions": true
+    },
+    {
+      "id": "add-sn-30",
+      "categories": [
+        "senior",
+        "junior",
+      ],
+      "difficulty": 3,
+      "title": "Pilas de fichas",
+      "prompt": "Santiago colocó siete pilas de fichas (ocho blancas y ocho rojas) sobre la mesa, como se muestra en la imagen: A, B, C, D, E, F y G. Quiere organizar las fichas en dos pilas de forma tal que queden idénticas. Las dos pilas resultantes deben tener la misma secuencia de colores, de abajo hacia arriba. ¿Cómo quedan las dos pilas una vez que Santiago termina de organizar las fichas?",
+      "type": "single",
+      "options": [
+        {
+          "text": "Blanco, Rojo, Blanco, Blanco, Rojo, Rojo, Blanco, Rojo",
+          "correct": true
+        },
+        {
+          "text": "Blanco, Rojo, Blanco, Rojo, Blanco, Rojo, Blanco, Rojo",
+          "correct": false
+        },
+        {
+          "text": "Rojo, Blanco, Blanco, Rojo, Rojo, Blanco, Rojo, Blanco",
+          "correct": false
+        },
+        {
+          "text": "Blanco, Blanco, Rojo, Rojo, Blanco, Rojo, Blanco, Rojo",
+          "correct": false
+        }
+      ],
+      "explanation": "Las dos pilas idénticas se forman, por ejemplo, con B + A + E y F + D + G + C. En ambos casos la secuencia de abajo hacia arriba es: Blanco, Rojo, Blanco, Blanco, Rojo, Rojo, Blanco, Rojo.",
+      "source": "Bebras Cuba · Pilas de fichas",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sn-30.webp",
+        "alt": "Siete pilas de fichas blancas y rojas marcadas A, B, C, D, E, F y G"
+      }
+    },
+    {
+      "id": "add-jr-10",
+      "categories": [
+        "junior",
+        "senior"
+      ],
+      "difficulty": 2,
+      "title": "Año nuevo del programador",
+      "prompt": "El castor programador decoró un árbol de Navidad especialmente en la víspera de Año Nuevo. Una bombilla encendida significa 1 y apagada significa 0. Cada fila del árbol representa un número de cuatro bits, como en la tabla: 0000 = 0, 0001 = 1, 0010 = 2, etc. Observa las cuatro filas de bombillas del árbol, de arriba hacia abajo. ¿Qué año nuevo celebran?",
+      "type": "single",
+      "options": [
+        {
+          "text": "2017",
+          "correct": true
+        },
+        {
+          "text": "2107",
+          "correct": false
+        },
+        {
+          "text": "2016",
+          "correct": false
+        },
+        {
+          "text": "2007",
+          "correct": false
+        }
+      ],
+      "explanation": "Las filas de bombillas, de arriba hacia abajo, forman los códigos 0010, 0000, 0001 y 0111. En binario: 0010 = 2, 0000 = 0, 0001 = 1 y 0111 = 7. Por tanto, el año que celebran es 2017.",
+      "source": "Bebras Cuba · Año nuevo del programador",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sn-08.webp",
+        "alt": "Árbol de Navidad con filas de bombillas encendidas y apagadas y tabla de números binarios"
+      }
+    },
+    {
+      "id": "add-jr-11",
+      "categories": [
+        "junior",
+        "senior"
+      ],
+      "difficulty": 2,
+      "title": "Cifrado",
+      "prompt": "Los castores envían mensajes secretos con un cifrado específico: cada letra del alfabeto se desplaza dos letras. Por ejemplo, A → C, B → D, …, Y → A, Z → B. El mensaje recibido es: JGNNQ VJGTG. ¿Qué escribió el castor?",
+      "type": "single",
+      "options": [
+        {
+          "text": "HELLO THERE",
+          "correct": true
+        },
+        {
+          "text": "HELLO BEAVER",
+          "correct": false
+        },
+        {
+          "text": "GOOD MORNING",
+          "correct": false
+        },
+        {
+          "text": "HELLO WORLD",
+          "correct": false
+        }
+      ],
+      "explanation": "Para descifrar hay que desplazar cada letra dos posiciones hacia atrás en el alfabeto. Así, JGNNQ se convierte en HELLO y VJGTG se convierte en THERE. Por tanto, el mensaje escrito fue HELLO THERE.",
+      "source": "Bebras Cuba · Cifrado",
+      "shuffleOptions": true,
+      "media": {
+        "type": "image",
+        "src": "assets/preguntas/questions/add-sn-01.webp",
+        "alt": "Cifrado con un anillo de letras desplazadas dos posiciones"
       }
     }
   ]
